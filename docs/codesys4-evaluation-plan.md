@@ -217,6 +217,11 @@ nothing builds for the P2CDS-622. Porting the MQTT fork to a CODESYS 4 library w
 optimization work is done. Until then, check each CODESYS 4 release note for a Cortex-M generator and
 do nothing else here.
 
+Checked 2026-11-17: CODESYS 4 is still 1.0.0.0; 1.1.0.0 is planned for 2026-11-26 and 1.2.0.0 for
+2027-02-25. The roadmap tags Code Generator Cortex M3 (still 4.0.2.0, 2025-07-14) as CODESYS 3 only, with
+no CODESYS 4 date; ARM64 is tagged for both. codesys.com returns 429 to scripted fetches; read it through a
+real browser (the debug Chrome on port 9222 works).
+
 ## Results
 
 ### Phase 0 (2026-10-21): installed, and the IDE backend is scriptable

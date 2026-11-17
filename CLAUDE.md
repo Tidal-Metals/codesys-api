@@ -91,6 +91,8 @@ CODESYS_PROFILE = "CODESYS V3.5 SP22 Patch 1"
 - Stored in `api_keys.json`
 - Default key: "admin"
 - Header format: `Authorization: ApiKey YOUR_API_KEY`
+- From the Claude VM or the LAN: `http://192.168.50.108:8081/api/v1/`, no tunnel needed; fetching the key over
+  `ssh bench` is in `docs/modbus-bench.md`
 
 ## API Endpoints Structure
 

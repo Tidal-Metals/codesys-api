@@ -37,9 +37,18 @@ PLC P2CDS-622-DEV  ETH1 .123 carries all traffic. ETH2 (.125) is unplugged.
 |---|---|
 | PC LAN (API server, TCP sim `.108`) | Realtek, `192.168.50.108` |
 | PC USB Ethernet (bench test source) | ASIX, `192.168.50.155` DHCP |
-| API | `serve_on_port.py --port 8081`; `Authorization: ApiKey <key from api_keys.json>` |
+| API | `serve_on_port.py --port 8081`, listening on all interfaces: `http://192.168.50.108:8081/api/v1/` from the LAN, including the Claude VM, which needs no tunnel. Port 8080 on this PC is a Windows service, not the API |
+| API key | Header `Authorization: ApiKey <key>`. The key is the JSON key in `api_keys.json` at this repo's root on the desktop (`C:\Users\KevinTritz\projects\codesys-api\api_keys.json`), which is gitignored, so other checkouts don't have it. From the VM, see below |
 | PLC project | `../codesys_projects/modbus_tcp_bench/modbus_tcp_bench.project` |
 | Unit values | COM18: `examples/modbusfb_single_connection/rtu_devices.json` (unit 1 = `[1234,5678]`, unit 2 = `[2222,3333]`, unit *n* = `[n01,n02]`); COM11 unit 11 = `[1101,1102]`. Units 2 and 11 also serve coils 0–9 = `1,0,1,1,0,0,0,1,0,1` (FC01 bytes `16#8D 16#02`), coils 10–47 = 0 and discrete inputs 0–9 = `0,1,1,0,1,0,0,0,1,1` (`16#16 16#03`); `temp/coil_proof/apply_buses.py` applies them |
+
+An agent on the Claude VM fetches the key over SSH for each session and keeps it in a shell variable, not
+in files or logs:
+
+```bash
+K=$(ssh bench "powershell -NoProfile -Command \"(Get-Content C:\\Users\\KevinTritz\\projects\\codesys-api\\api_keys.json -Raw | ConvertFrom-Json).PSObject.Properties.Name\"" | tr -d '\r\n')
+curl -H "Authorization: ApiKey $K" http://192.168.50.108:8081/api/v1/session/status
+```
 
 Until 2026-09-25, COM11 shared the NE2's bus as a second multidrop responder.
 
