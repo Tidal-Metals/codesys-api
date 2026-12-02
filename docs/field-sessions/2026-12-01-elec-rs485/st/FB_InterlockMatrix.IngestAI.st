@@ -1,0 +1,78 @@
+
+// ---- implementation ----
+// ===== IngestAI - from PPL_ELEC_IO_CHECKLIST_D5_Map_11_24_26 (IO Checklist 5.0) =====
+// Analog/THM channels are mapped by NAME to GVL.M2_AI[n] / M3_AI / M4_AI / M11_TC / M12_TC (P2_15B_GVL_mapping.csv).
+// Array index = channel number. Converts DWORD counts -> DINT _RAW (DWORD_TO_DINT), THM REAL -> _T.
+
+// --- Module_2 = PLC-AI1, P2-16AD-1 (16-bit, ADC Bits = 16) ---
+IC_4105_RAW   := DWORD_TO_DINT(GVL.M2_AI[1]);
+VT_4105_RAW   := DWORD_TO_DINT(GVL.M2_AI[2]);
+PT_4020_RAW   := DWORD_TO_DINT(GVL.M2_AI[3]);
+PT_4800_RAW   := DWORD_TO_DINT(GVL.M2_AI[4]);
+PT_4120_RAW   := DWORD_TO_DINT(GVL.M2_AI[5]);
+PT_4021_RAW   := DWORD_TO_DINT(GVL.M2_AI[6]);
+PT_4809_RAW   := DWORD_TO_DINT(GVL.M2_AI[7]);
+PT_4810_RAW   := DWORD_TO_DINT(GVL.M2_AI[8]);
+PT_4022_RAW   := DWORD_TO_DINT(GVL.M2_AI[9]);
+PT_4023_RAW   := DWORD_TO_DINT(GVL.M2_AI[10]);
+PT_4121_RAW   := DWORD_TO_DINT(GVL.M2_AI[11]);
+PT_4221_RAW   := DWORD_TO_DINT(GVL.M2_AI[12]);
+PT_4400_RAW   := DWORD_TO_DINT(GVL.M2_AI[13]);
+PT_4600_RAW   := DWORD_TO_DINT(GVL.M2_AI[14]);
+PT_4560_RAW   := DWORD_TO_DINT(GVL.M2_AI[15]);
+// M2.16: spare
+
+// --- Module_3 = PLC-AI2, P2-16ADL-1 (13-bit) ---
+PT_4500_RAW   := DWORD_TO_DINT(GVL.M3_AI[1]);
+PT_4503_RAW   := DWORD_TO_DINT(GVL.M3_AI[2]);
+PT_4506_RAW   := DWORD_TO_DINT(GVL.M3_AI[3]);
+PT_4509_RAW   := DWORD_TO_DINT(GVL.M3_AI[4]);
+PT_4512_RAW   := DWORD_TO_DINT(GVL.M3_AI[5]);
+PT_4513_RAW   := DWORD_TO_DINT(GVL.M3_AI[6]);
+PT_4517_RAW   := DWORD_TO_DINT(GVL.M3_AI[7]);
+FIT_4703_RAW  := DWORD_TO_DINT(GVL.M3_AI[8]);
+// M3.9: spare
+IC_4100_RAW   := DWORD_TO_DINT(GVL.M3_AI[10]);
+IC_4111_RAW   := DWORD_TO_DINT(GVL.M3_AI[11]);
+IC_4200_RAW   := DWORD_TO_DINT(GVL.M3_AI[12]);
+IC_4011_RAW   := DWORD_TO_DINT(GVL.M3_AI[13]);
+IC_4010_RAW   := DWORD_TO_DINT(GVL.M3_AI[14]);
+// M3.15: spare
+MC_4500_RAW   := DWORD_TO_DINT(GVL.M3_AI[16]);
+
+// --- Module_4 = PLC-AI3, P2-16ADL-1 (13-bit) ---
+MC_4701_RAW   := DWORD_TO_DINT(GVL.M4_AI[1]);
+MC_4509_RAW   := DWORD_TO_DINT(GVL.M4_AI[2]);
+PT_4808_RAW   := DWORD_TO_DINT(GVL.M4_AI[3]);
+PT_4550_RAW   := DWORD_TO_DINT(GVL.M4_AI[4]);
+PT_4220_RAW   := DWORD_TO_DINT(GVL.M4_AI[5]);
+PT_4803_RAW   := DWORD_TO_DINT(GVL.M4_AI[6]);
+PT_4801_RAW   := DWORD_TO_DINT(GVL.M4_AI[7]);
+PT_4802_RAW   := DWORD_TO_DINT(GVL.M4_AI[8]);
+// M4.9: MC-4600 - no _RAW in 11_24_26 (mcp-ct-p2)
+// M4.10: WB-CT-A - no _RAW in 11_24_26
+// M4.11: WB-CT-B - no _RAW in 11_24_26
+PT_4362_RAW   := DWORD_TO_DINT(GVL.M4_AI[12]);
+AIT_4710_RAW  := DWORD_TO_DINT(GVL.M4_AI[13]);   // Scrubber clone (SC-4700 Cl2), 0-10 ppm assumed
+AIT_4713_RAW  := DWORD_TO_DINT(GVL.M4_AI[14]);   // GAS-1, 0-10 ppm assumed
+AIT_4708_RAW  := DWORD_TO_DINT(GVL.M4_AI[15]);   // GAS-2, 0-25 ppm
+AIT_4709_RAW  := DWORD_TO_DINT(GVL.M4_AI[16]);   // GAS-3, 0-10 ppm
+
+// --- Module_11 = PLC-THM2, P2-08THM (Ch1-6 not listed in D5) ---
+TE_4502_T     := GVL.M11_TC[7];
+TE_4515_T     := GVL.M11_TC[8];
+
+// --- Module_12 = PLC-THM3, P2-08THM ---
+TE_MCP_T      := GVL.M12_TC[1];
+TE_HCP_T      := GVL.M12_TC[2];
+TE_PLC_T      := GVL.M12_TC[3];
+// M12.4: spare
+// M12.5: spare
+// M12.6: spare
+// M12.7: spare
+// M12.8: spare
+
+// --- Declared 4-20 mA tags not on D5 (no channel): ---
+// PT_4561 FIT_4122 MC_4106 VT_4133 VT_4134 AIT_4807
+// AIT_4714 / AIT_4715 / AIT_4716 (0-10 ppm, ADC Bits 13): channel not assigned yet. Free 13-bit channels: M3.9, M3.15 (only 2).
+//   e.g. AIT_4714_RAW := DWORD_TO_DINT(GVL.M3_AI[9]);

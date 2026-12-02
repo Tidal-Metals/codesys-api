@@ -8,8 +8,10 @@ here too.
 
 ## Ground rules for a real PLC
 
-- Diagnose read-only first: inspect the project offline, then log in with `OnlineChangeOption.Keep` (no
-  download) and read. The user decides every download, application start or stop, and when to do it.
+- Diagnose read-only first: inspect the project offline, then log in with `OnlineChangeOption.Keep` and
+  read, but only while the PLC runs the same build as your project (see "Connecting to the site PLC": `Keep`
+  downloads when the application differs). The user decides every download, application start or stop, and
+  when to do it.
 - Report the application state you find at login (`on.application_state`); it may already be stopped.
 - A download (`OnlineChangeOption.Try` falls back to one when an online change isn't possible) resets
   non-retained values, including setpoints that arrive over MQTT. Say so before downloading.
@@ -47,8 +49,17 @@ inline-script guard blocks multi-line `python -c`. API stubs: `ScriptLib/Stubs/s
   `plc_device.set_gateway_and_ip_address(gateway, "<ip>", 11740)` with `gateway` from
   `scriptengine.online.gateways` (here `Gateway-1`), then save.
 - Login: `on = scriptengine.online.create_online_application(app)`;
-  `on.login(OnlineChangeOption.Keep, False)`. `Keep` never downloads. If `read_value` on project variables
-  works afterwards, the PLC's application matches the project.
+  `on.login(OnlineChangeOption.Keep, False)`.
+- **`Keep` is not safe when the PLC's application differs from your project.** It is documented as "do not
+  download", but on ELEC (2026-12-01) two headless (`--noUI`) `Keep` logins made right after an engineer had
+  downloaded his own build each did a full download: every variable reset to 0, all slaves `UNDEFINED`, the
+  application stopped, and his build was replaced. Logins while the application matched downloaded nothing.
+  So log in by script only when you know the PLC runs exactly your project (you downloaded it, or a `Keep`
+  login earlier in the same hour showed matching live values and nobody else has logged in since). When
+  someone else is working on the PLC, don't log in; ask them to read the values.
+- Signs that a login downloaded: in the first sample every program variable is 0 (including `Heartbeat`),
+  every slave reads `UNDEFINED`, and the application is stopped. A `read_value` that succeeds proves nothing;
+  symbols resolve after a download too.
 
 ## Reading Modbus state online
 
@@ -60,7 +71,15 @@ inline-script guard blocks multi-line `python -c`. API stubs: `ScriptLib/Stubs/s
 - **Unmapped channels are readable as raw input words:** `on.read_value("%IW12")`. Get each channel's
   address from `device.export_io_mappings_as_csv(path)` (columns: mapped variable, parameter, unit,
   description, IEC address, device). An empty first column means the channel is mapped to nothing, and the
-  program never sees its data.
+  program never sees its data. A channel mapped to an existing variable reads 0 at its `%IW` address (seen on
+  ELEC, 2026-12-01); read the mapped variable instead.
+- To log in without switching the IDE's primary project, run a second headless CODESYS
+  that opens the copy as primary, rebinds it, logs in with `Keep`, reads and logs out
+  (`tools/field_plc/run_headless.py online_read_ide.py`; `dump_project_ide.py` + `summarize_modbus.py` do the
+  offline dump). Pass paths through environment variables and launch it with one command string:
+  `"<CODESYS.exe>" --Profile="CODESYS V3.5 SP22 Patch 1" --noUI --runscript="<script.py>"` (subprocess's
+  list form quotes the profile wrongly and CODESYS exits 1). No dialog appears, which also means no warning
+  when the application differs: see the `Keep` warning above.
 - The Modbus master keeps polling and `%IW` keeps updating while the application is stopped.
 - `parameter.read_online_value()` fails with "Gateway not configured properly" even while logged in; read the
   instance variables instead.
@@ -94,4 +113,5 @@ struct fields by index (`p[i].value`). Serial Modbus parameter IDs:
 
 | Site PLC | Address | Notes |
 |---|---|---|
+| ELEC (P2CDS-622, `PLC_ELEC_*.project`) | 10.2.40.10 | Reachable from the office desktop. COM_TB 9600 8N1: Ebyte NT28B16 TC modules THM1–3 (41–43), PID1–5 (31–35), ORPH 21, ORPH2 22, gas 11. 2026-12-01: with the build of `PLC_ELEC_12_1_2026.project` (SP22 Patch 1) running, THM 41/42 data reached `TE_RAW_41/42` and the scaled tags; with the engineer's build from another patch, `TE_RAW_41` read 0. Cause (patch vs project difference) was still being tested. Two of our headless `Keep` logins downloaded over his build (see above). Open work: [field-sessions/2026-12-01-elec-rs485.md](field-sessions/2026-12-01-elec-rs485.md). |
 | DEH (P2CDS-622, `PLC_DEH_*.project`) | 10.2.40.30 (ETH1), .31 (ETH2) | Reachable from the office desktop. COM_TB: pH controllers 41–49, GA-180 gas 111–112, 9600 8N1. Since 2026-11-10 it runs `PLC_DEH_11_10_2026_comtb_fix.project` (see the report). |

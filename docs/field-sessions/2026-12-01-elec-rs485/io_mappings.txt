@@ -1,0 +1,163 @@
+== THM1
+  %IW65    CH1-8 x 2          Read Input Registers     -> Application.POU1.call_statemachine.TE_RAW_41
+  %IW65    CH1-8 x 2[0]       0x0190                   -> -
+  %IW66    CH1-8 x 2[1]       0x0191                   -> -
+  %IW67    CH1-8 x 2[2]       0x0192                   -> -
+  %IW68    CH1-8 x 2[3]       0x0193                   -> -
+  %IW69    CH1-8 x 2[4]       0x0194                   -> -
+  %IW70    CH1-8 x 2[5]       0x0195                   -> -
+  %IW71    CH1-8 x 2[6]       0x0196                   -> -
+  %IW72    CH1-8 x 2[7]       0x0197                   -> -
+== THM2
+  %IW73    CH1-8 x 2          Read Input Registers     -> Application.POU1.call_statemachine.TE_RAW_42
+  %IW73    CH1-8 x 2[0]       0x0190                   -> -
+  %IW74    CH1-8 x 2[1]       0x0191                   -> -
+  %IW75    CH1-8 x 2[2]       0x0192                   -> -
+  %IW76    CH1-8 x 2[3]       0x0193                   -> -
+  %IW77    CH1-8 x 2[4]       0x0194                   -> -
+  %IW78    CH1-8 x 2[5]       0x0195                   -> -
+  %IW79    CH1-8 x 2[6]       0x0196                   -> -
+  %IW80    CH1-8 x 2[7]       0x0197                   -> -
+== THM3
+  %IW81    CH1-6 x 2          Read Input Registers     -> -
+  %IW81    CH1-6 x 2[0]       0x0190                   -> -
+  %IW82    CH1-6 x 2[1]       0x0191                   -> -
+  %IW83    CH1-6 x 2[2]       0x0192                   -> -
+  %IW84    CH1-6 x 2[3]       0x0193                   -> -
+  %IW85    CH1-6 x 2[4]       0x0194                   -> -
+  %IW86    CH1-6 x 2[5]       0x0195                   -> -
+== PID1
+  %IW30    Temp Read          Read Holding Registers   -> -
+  %IW30    Temp Read[0]       0x1000                   -> Application.POU1.call_statemachine.TE_4102_T_RAW
+  %IW31    SV SP R            Read Holding Registers   -> -
+  %IW31    SV SP R[0]         0x1001                   -> -
+  %QX36.0  SV SP W            Trigger variable         -> Application.POU1.call_statemachine.SP_4100_TRIGGER
+  %QW19    SV SP W@1          Write Single Register    -> -
+  %QW19    SV SP W[0]         0x1001                   -> Application.POU1.call_statemachine.SP_4100_V_RAW
+  %IW32    AL SP R            Read Holding Registers   -> -
+  %IW32    AL SP R[0]         0x1027                   -> -
+  %QX40.0  AL SP W            Trigger variable         -> Application.POU1.call_statemachine.TE_4102_H_SP_TRIGGER
+  %QW21    AL SP W@1          Write Single Register    -> -
+  %QW21    AL SP W[0]         0x1027                   -> Application.POU1.call_statemachine.TE_4102_H_SP_RAW
+  %IB66    Runmode_Read       Read Coils               -> -
+  %IB66    Runmode_Read[0]    Read Coils               -> -
+  %QX44.0  Runmode_Write      Trigger variable         -> Application.POU1.call_statemachine.TIC_4100_RUN_TRIGGER
+  %QB45    Runmode_Write@1    Write Single Coil        -> -
+  %QB45    Runmode_Write[0]   Write Single Coil        -> -
+  %IW34    Ctrl_Mode_Read     Read Holding Registers   -> -
+  %IW34    Ctrl_Mode_Read[0]  0x1005                   -> -
+== PID2
+  %IW35    Temp Read          Read Holding Registers   -> -
+  %IW35    Temp Read[0]       0x1000                   -> Application.POU1.call_statemachine.TE_4112_T_RAW
+  %IW36    SV SP R            Read Holding Registers   -> -
+  %IW36    SV SP R[0]         0x1001                   -> -
+  %QX46.0  SV SP W            Trigger variable         -> Application.POU1.call_statemachine.SP_4111_TRIGGER
+  %QW24    SV SP W@1          Write Single Register    -> -
+  %QW24    SV SP W[0]         0x1001                   -> Application.POU1.call_statemachine.SP_4111_V_RAW
+  %IW37    AL SP R            Read Holding Registers   -> -
+  %IW37    AL SP R[0]         0x1027                   -> -
+  %QX50.0  AL SP W            Trigger variable         -> Application.POU1.call_statemachine.TE_4112_H_SP_TRIGGER
+  %QW26    AL SP W@1          Write Single Register    -> -
+  %QW26    AL SP W[0]         0x1027                   -> Application.POU1.call_statemachine.TE_4112_H_SP_RAW
+  %IB76    Runmode_Read       Read Coils               -> -
+  %IB76    Runmode_Read[0]    Read Coils               -> -
+  %QX54.0  Runmode_Write      Trigger variable         -> Application.POU1.call_statemachine.TIC_4111_RUN_TRIGGER
+  %QB55    Runmode_Write@1    Write Single Coil        -> -
+  %QB55    Runmode_Write[0]   Write Single Coil        -> -
+  %IW39    Ctrl_Mode_Read     Read Holding Registers   -> -
+  %IW39    Ctrl_Mode_Read[0]  0x1005                   -> -
+== PID3
+  %IW40    Temp Read          Read Holding Registers   -> -
+  %IW40    Temp Read[0]       0x1000                   -> Application.POU1.call_statemachine.TE_4204_T_RAW
+  %IW41    SV SP R            Read Holding Registers   -> -
+  %IW41    SV SP R[0]         0x1001                   -> -
+  %QX56.0  SV SP W            Trigger variable         -> Application.POU1.call_statemachine.SP_4200_TRIGGER
+  %QW29    SV SP W@1          Write Single Register    -> -
+  %QW29    SV SP W[0]         0x1001                   -> Application.POU1.call_statemachine.SP_4200_V_RAW
+  %IW42    AL SP R            Read Holding Registers   -> -
+  %IW42    AL SP R[0]         0x1027                   -> -
+  %QX60.0  AL SP W            Trigger variable         -> Application.POU1.call_statemachine.TE_4204_H_SP_TRIGGER
+  %QW31    AL SP W@1          Write Single Register    -> -
+  %QW31    AL SP W[0]         0x1027                   -> Application.POU1.call_statemachine.TE_4204_H_SP_RAW
+  %IB86    Runmode_Read       Read Coils               -> -
+  %IB86    Runmode_Read[0]    Read Coils               -> -
+  %QX64.0  Runmode_Write      Trigger variable         -> Application.POU1.call_statemachine.TIC_4200_RUN_TRIGGER
+  %QB65    Runmode_Write@1    Write Single Coil        -> -
+  %QB65    Runmode_Write[0]   Write Single Coil        -> -
+  %IW44    Ctrl_Mode_Read     Read Holding Registers   -> -
+  %IW44    Ctrl_Mode_Read[0]  0x1005                   -> -
+== PID4
+  %IW45    Temp Read          Read Holding Registers   -> -
+  %IW45    Temp Read[0]       0x1000                   -> Application.POU1.call_statemachine.TE_4012_T_RAW
+  %IW46    SV SP R            Read Holding Registers   -> -
+  %IW46    SV SP R[0]         0x1001                   -> -
+  %QX66.0  SV SP W            Trigger variable         -> Application.POU1.call_statemachine.SP_4011_TRIGGER
+  %QW34    SV SP W@1          Write Single Register    -> -
+  %QW34    SV SP W[0]         0x1001                   -> Application.POU1.call_statemachine.SP_4011_V_RAW
+  %IW47    AL SP R            Read Holding Registers   -> -
+  %IW47    AL SP R[0]         0x1027                   -> -
+  %QX70.0  AL SP W            Trigger variable         -> Application.POU1.call_statemachine.TE_4012_H_SP_TRIGGER
+  %QW36    AL SP W@1          Write Single Register    -> -
+  %QW36    AL SP W[0]         0x1027                   -> Application.POU1.call_statemachine.TE_4012_H_SP_RAW
+  %IB96    Runmode_Read       Read Coils               -> -
+  %IB96    Runmode_Read[0]    Read Coils               -> -
+  %QX74.0  Runmode_Write      Trigger variable         -> Application.POU1.call_statemachine.TIC_4011_RUN_TRIGGER
+  %QB75    Runmode_Write@1    Write Single Coil        -> -
+  %QB75    Runmode_Write[0]   Write Single Coil        -> -
+  %IW49    Ctrl_Mode_Read     Read Holding Registers   -> -
+  %IW49    Ctrl_Mode_Read[0]  0x1005                   -> -
+== PID5
+  %IW50    Temp Read          Read Holding Registers   -> -
+  %IW50    Temp Read[0]       0x1000                   -> Application.POU1.call_statemachine.TE_4011_T_RAW
+  %IW51    SV SP R            Read Holding Registers   -> -
+  %IW51    SV SP R[0]         0x1001                   -> -
+  %QX76.0  SV SP W            Trigger variable         -> Application.POU1.call_statemachine.SP_4010_TRIGGER
+  %QW39    SV SP W@1          Write Single Register    -> -
+  %QW39    SV SP W[0]         0x1001                   -> Application.POU1.call_statemachine.SP_4010_V_RAW
+  %IW52    AL SP R            Read Holding Registers   -> -
+  %IW52    AL SP R[0]         0x1027                   -> -
+  %QX80.0  AL SP W            Trigger variable         -> Application.POU1.call_statemachine.TE_4011_H_SP_TRIGGER
+  %QW41    AL SP W@1          Write Single Register    -> -
+  %QW41    AL SP W[0]         0x1027                   -> Application.POU1.call_statemachine.TE_4011_H_SP_RAW
+  %IB106   Runmode_Read       Read Coils               -> -
+  %IB106   Runmode_Read[0]    Read Coils               -> -
+  %QX84.0  Runmode_Write      Trigger variable         -> Application.POU1.call_statemachine.TIC_4010_RUN_TRIGGER
+  %QB85    Runmode_Write@1    Write Single Coil        -> -
+  %QB85    Runmode_Write[0]   Write Single Coil        -> -
+  %IW54    Ctrl_Mode_Read     Read Holding Registers   -> -
+  %IW54    Ctrl_Mode_Read[0]  0x1005                   -> -
+== ORPH
+  %IW12    Temp Read          Read Holding Registers   -> Application.POU1.call_statemachine.TE_4514_T_RAW
+  %IW12    Temp Read[0]       0x0000                   -> -
+  %IW13    pH Read            Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4514_V_RAW
+  %IW13    pH Read[0]         0x0001                   -> -
+== ORPH2
+  %IW14    ORP_Val            Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4807_V_RAW
+  %IW14    ORP_Val[0]         0x2008                   -> -
+  %IW15    ORP_Val[1]         0x2009                   -> -
+  %IW16    ORP_Temp           Read Holding Registers   -> Application.POU1.call_statemachine.TE_4807_T_RAW
+  %IW16    ORP_Temp[0]        0x2016                   -> -
+  %IW17    ORP_Temp[1]        0x2017                   -> -
+  %IW18    PH_Val             Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4516_V_RAW
+  %IW18    PH_Val[0]          0x2026                   -> -
+  %IW19    PH_Val[1]          0x2027                   -> -
+  %IW20    PH_Temp            Read Holding Registers   -> Application.POU1.call_statemachine.TE_4516_T_RAW
+  %IW20    PH_Temp[0]         0x2034                   -> -
+  %IW21    PH_Temp[1]         0x2035                   -> -
+== GasMonitor
+  %IW22    1                  Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4702_V_RAW
+  %IW22    1[0]               0x0001                   -> -
+  %IW23    2                  Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4701_V_RAW
+  %IW23    2[0]               0x0002                   -> -
+  %IW24    3                  Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4700_V_RAW
+  %IW24    3[0]               0x0003                   -> -
+  %IW25    4                  Read Holding Registers   -> Application.POU1.call_statemachine.AIT_4704_V_RAW
+  %IW25    4[0]               0x0004                   -> -
+  %IW26    PPM1 Alarm H       Read Holding Registers   -> -
+  %IW26    PPM1 Alarm H[0]    0x0051                   -> -
+  %IW27    PPM2 Alarm H       Read Holding Registers   -> -
+  %IW27    PPM2 Alarm H[0]    0x0052                   -> -
+  %IW28    PPM3 Alarm H       Read Holding Registers   -> -
+  %IW28    PPM3 Alarm H[0]    0x0053                   -> -
+  %IW29    PPM4 Alarm H       Read Holding Registers   -> -
+  %IW29    PPM4 Alarm H[0]    0x0054                   -> -

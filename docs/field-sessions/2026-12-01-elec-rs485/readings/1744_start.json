@@ -1,0 +1,111 @@
+{
+ "loggedOutOk": true, 
+ "success": true, 
+ "atLogin": {
+  "loggedIn": true, 
+  "app": "stop", 
+  "op": "4097"
+ }, 
+ "afterStart": {
+  "app": "run", 
+  "op": "4097"
+ }, 
+ "rounds": [
+  {
+   "POU1.call_statemachine.TE_4223_T": "REAL#15.6", 
+   "POU1.call_statemachine.TE_RAW_42[1]": "INT#158", 
+   "POU1.call_statemachine.TE_4011_T_RAW": "WORD#202", 
+   "POU1.commsInit": "TRUE", 
+   "appState": "run", 
+   "opState": "4097", 
+   "POU1.call_statemachine.TE_RAW_41[1]": "INT#156", 
+   "POU1.call_statemachine.AIT_4516_V": "REAL#6.76", 
+   "POU1.call_statemachine.TE_4203_T": "REAL#15.8", 
+   "POU1.call_statemachine.TE_4011_T": "REAL#20.2", 
+   "POU1.call_statemachine.WATCHDOG_PULSE": "TRUE", 
+   "t": "17:44:43", 
+   "POU1.call_statemachine.Heartbeat": "DINT#1"
+  }, 
+  {
+   "POU1.call_statemachine.TE_4223_T": "REAL#15.5", 
+   "POU1.call_statemachine.TE_RAW_42[1]": "INT#158", 
+   "POU1.call_statemachine.TE_4011_T_RAW": "WORD#202", 
+   "POU1.commsInit": "TRUE", 
+   "appState": "run", 
+   "opState": "4097", 
+   "POU1.call_statemachine.TE_RAW_41[1]": "INT#155", 
+   "POU1.call_statemachine.AIT_4516_V": "REAL#6.76", 
+   "POU1.call_statemachine.TE_4203_T": "REAL#15.8", 
+   "POU1.call_statemachine.TE_4011_T": "REAL#20.2", 
+   "POU1.call_statemachine.WATCHDOG_PULSE": "TRUE", 
+   "t": "17:44:48", 
+   "POU1.call_statemachine.Heartbeat": "DINT#5"
+  }, 
+  {
+   "POU1.call_statemachine.TE_4223_T": "REAL#15.5", 
+   "POU1.call_statemachine.TE_RAW_42[1]": "INT#158", 
+   "POU1.call_statemachine.TE_4011_T_RAW": "WORD#202", 
+   "POU1.commsInit": "TRUE", 
+   "appState": "run", 
+   "opState": "4097", 
+   "POU1.call_statemachine.TE_RAW_41[1]": "INT#155", 
+   "POU1.call_statemachine.AIT_4516_V": "REAL#6.76", 
+   "POU1.call_statemachine.TE_4203_T": "REAL#15.8", 
+   "POU1.call_statemachine.TE_4011_T": "REAL#20.2", 
+   "POU1.call_statemachine.WATCHDOG_PULSE": "FALSE", 
+   "t": "17:44:53", 
+   "POU1.call_statemachine.Heartbeat": "DINT#10"
+  }, 
+  {
+   "POU1.call_statemachine.TE_4223_T": "REAL#15.6", 
+   "POU1.call_statemachine.TE_RAW_42[1]": "INT#158", 
+   "POU1.call_statemachine.TE_4011_T_RAW": "WORD#202", 
+   "POU1.commsInit": "TRUE", 
+   "appState": "run", 
+   "opState": "4097", 
+   "POU1.call_statemachine.TE_RAW_41[1]": "INT#156", 
+   "POU1.call_statemachine.AIT_4516_V": "REAL#6.76", 
+   "POU1.call_statemachine.TE_4203_T": "REAL#15.8", 
+   "POU1.call_statemachine.TE_4011_T": "REAL#20.2", 
+   "POU1.call_statemachine.WATCHDOG_PULSE": "FALSE", 
+   "t": "17:44:58", 
+   "POU1.call_statemachine.Heartbeat": "DINT#14"
+  }, 
+  {
+   "POU1.call_statemachine.TE_4223_T": "REAL#15.6", 
+   "POU1.call_statemachine.TE_RAW_42[1]": "INT#158", 
+   "POU1.call_statemachine.TE_4011_T_RAW": "WORD#202", 
+   "POU1.commsInit": "TRUE", 
+   "appState": "run", 
+   "opState": "4097", 
+   "POU1.call_statemachine.TE_RAW_41[1]": "INT#156", 
+   "POU1.call_statemachine.AIT_4516_V": "REAL#6.76", 
+   "POU1.call_statemachine.TE_4203_T": "REAL#15.8", 
+   "POU1.call_statemachine.TE_4011_T": "REAL#20.2", 
+   "POU1.call_statemachine.WATCHDOG_PULSE": "TRUE", 
+   "t": "17:45:03", 
+   "POU1.call_statemachine.Heartbeat": "DINT#19"
+  }
+ ], 
+ "steps": [
+  "open", 
+  "bound", 
+  "login", 
+  "logged_in", 
+  "started", 
+  "round0", 
+  "round1", 
+  "round2", 
+  "round3", 
+  "round4", 
+  "logged_out"
+ ], 
+ "deviceBefore": {
+  "gateway": "d1299ce2-10ec-4065-bb39-6a57b1fe49b6", 
+  "address": "0003.064B.1000.2DDC.0A02.280A"
+ }, 
+ "deviceAfter": {
+  "gateway": "abc929eb-d193-403f-94d6-57625035a10e", 
+  "address": "0003.064B.1000.2DDC.0A02.280A"
+ }
+}

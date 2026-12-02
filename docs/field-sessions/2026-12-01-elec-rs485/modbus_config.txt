@@ -1,0 +1,306 @@
+
+== /P2CDS622  enabled=True alwaysUpdate=AlwaysInBusCycle task=None
+   9001 Module Rev. Level = ''
+   9002 Date Code = ''
+   9005 Repair Date = ''
+   9001 Module Rev. Level = ''
+   9002 Date Code = ''
+   9005 Repair Date = ''
+   8000 RJ12 Serial Port Options = 16#0003
+   8001 TB Serial Port Options = 16#0003
+   9001 ETH1: IP Address = ''
+   9002 ETH1: Subnet Mask = ''
+   9005 ETH1: Adjust Settings = 'See NetConfig Device'
+
+== /P2CDS622/Modbus_COM_TB  enabled=True alwaysUpdate=Disabled task=None
+   9200 Baudrate = 9600
+   9202 Parity = 'NONE'
+   9203 DataBits = 8
+   9204 StopBits = 1
+   9206 ComPort = 2
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port  enabled=True alwaysUpdate=Disabled task=None
+   8000 ExtendedChannelConfig = true
+   9001 ResponseTimeout = 200
+   9002 TimeBetweenFrames = 5
+   9005 Auto-restart communication = TRUE
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID4  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 34
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'false', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID5  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 35
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/THM2  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 42
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 CH1-8 x 2: ['4', '16#0190', '8', '0', '0', '5', '1000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/ORPH  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 21
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0000', '1', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 pH Read: ['3', '16#0001', '1', '0', '0', '5', '1000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/GasMonitor  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 11
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 1: ['3', '16#0001', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x2100000 2: ['3', '16#0002', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x3100000 3: ['3', '16#0003', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x4100000 4: ['3', '16#0004', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x5100000 PPM1 Alarm H: ['3', '16#0051', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x6100000 PPM2 Alarm H: ['3', '16#0052', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x7100000 PPM3 Alarm H: ['3', '16#0053', '1', '0', '0', '5', '2000', 'true', '']
+   ch 0x8100000 PPM4 Alarm H: ['3', '16#0054', '1', '0', '0', '5', '2000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/ORPH2  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 22
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 ORP_Val: ['3', '16#2008', '2', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 ORP_Temp: ['3', '16#2016', '2', '0', '0', '5', '1000', 'true', '']
+   ch 0x3100000 PH_Val: ['3', '16#2026', '2', '0', '0', '5', '1000', 'true', '']
+   ch 0x4100000 PH_Temp: ['3', '16#2034', '2', '0', '0', '5', '1000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID3  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 33
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/THM1  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 41
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 CH1-8 x 2: ['4', '16#0190', '8', '0', '0', '5', '1000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PS7  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 51
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 PS7 Gas: ['3', '16#0000', '2', '0', '0', '5', '1000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID7  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 37
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'false', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID6  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 36
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'false', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/THM3  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 43
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 CH1-6 x 2: ['4', '16#0190', '6', '0', '0', '5', '1000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID1  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 31
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'false', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID2  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 32
+   9101 ResponseTimeout = 1000
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x2100000 SV SP R: ['3', '16#1001', '1', '0', '0', '5', '500', 'true', '']
+   ch 0x3100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x4100000 AL SP R: ['3', '16#1027', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x5100000 AL SP W: ['6', '0', '0', '16#1027', '1', '6', '100', 'true', '']
+   ch 0x6100000 Runmode_Read: ['1', '16#0814', '1', '0', '0', '5', '10000', 'true', '']
+   ch 0x7100000 Runmode_Write: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+   ch 0x8100000 Ctrl_Mode_Read: ['3', '16#1005', '1', '0', '0', '5', '10000', 'true', '']
+
+== /P2CDS622/Modbus_COM_VFD  enabled=False alwaysUpdate=Disabled task=None
+   9200 Baudrate = 9600
+   9202 Parity = 'NONE'
+   9203 DataBits = 8
+   9204 StopBits = 1
+   9206 ComPort = 1
+
+== /P2CDS622/Modbus_COM_VFD/Modbus_Master_COM_Port_1  enabled=True alwaysUpdate=Disabled task=None
+   8000 ExtendedChannelConfig = true
+   9001 ResponseTimeout = 1000
+   9002 TimeBetweenFrames = 10
+   9005 Auto-restart communication = TRUE
+
+== /P2CDS622/Modbus_COM_RJ12  enabled=False alwaysUpdate=Disabled task=None
+   9200 Baudrate = 9600
+   9202 Parity = 'NONE'
+   9203 DataBits = 8
+   9204 StopBits = 1
+   9206 ComPort = 1
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2  enabled=True alwaysUpdate=Disabled task=None
+   8000 ExtendedChannelConfig = true
+   9001 ResponseTimeout = 200
+   9002 TimeBetweenFrames = 1
+   9005 Auto-restart communication = TRUE
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3001_92  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 92
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x3100000 Runmode Wire: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3002_93  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 93
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x3100000 Runmode Wire: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3003_94  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 94
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x3100000 Runmode Wire: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3004_95  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 95
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x3100000 Runmode Wire: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/Mixer_3  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 96
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '1000', 'false', '']
+   ch 0x2100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x3100000 Runmode Wire: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3406_91  enabled=True alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 91
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#1000', '1', '0', '0', '5', '1000', 'true', '']
+   ch 0x2100000 SV SP W: ['6', '0', '0', '16#1001', '1', '6', '100', 'true', '']
+   ch 0x3100000 Runmode Wire: ['5', '0', '0', '16#0814', '1', '6', '100', 'true', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3023_101  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 101
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0017', '1', '0', '0', '5', '1000', 'false', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3200_104  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 104
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0017', '1', '0', '0', '5', '1000', 'false', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3103_103  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 101
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0017', '1', '0', '0', '5', '1000', 'false', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3024_102  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 101
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0017', '1', '0', '0', '5', '1000', 'false', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3500_105  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 105
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0017', '1', '0', '0', '5', '1000', 'false', '']
+
+== /P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3800_106  enabled=False alwaysUpdate=Disabled task=None
+   8000 NewChannelConfig = true
+   9100 SlaveAddress = 106
+   9101 ResponseTimeout = 50
+   9200 Server Diag = {1, , , , , {, -1, 16#FF}}
+   ch 0x1100000 Temp Read: ['3', '16#0017', '1', '0', '0', '5', '1000', 'false', '']
