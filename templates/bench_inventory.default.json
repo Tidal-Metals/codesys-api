@@ -2,21 +2,29 @@
   "plc": {
     "model": "P2CDS-622 (CODESYS V3.5 SP22 Patch 1)",
     "ETH1": {
-      "ip": "192.168.50.123",
+      "ip": "192.168.50.124",
+      "mac": "60-52-D0-08-05-83",
       "wired": true,
-      "notes": "Carries all PLC traffic: IDE, Modbus TCP, MQTT"
+      "notes": "DHCP (HQ uses DHCP/reservations only; the address has been .123 and .124). Find the unit by MAC, not by IP. Carries all PLC traffic: IDE, Modbus TCP, MQTT"
     },
     "ETH2": {
-      "ip": "192.168.50.125",
+      "ip": null,
+      "mac": "60-52-D0-08-05-84",
       "wired": false,
-      "notes": "Unplugged; no answer to ping is expected"
+      "notes": "Normally unplugged. Two ports on the same subnet confused CODESYS connections on 2026-12-02"
+    },
+    "USB": {
+      "ip": "169.254.102.37",
+      "mac": "60-52-D0-08-05-85",
+      "wired": true,
+      "notes": "USB RNDIS link to the bench PC ('Ethernet 3', PC side 169.254.102.38/30). Works when Ethernet doesn't: log in with FIELD_IP=169.254.102.37"
     },
     "COM1": {
       "connector": "RJ12 jack (RS485: pin 3 TXRX+, pin 4 TXRX-, pins 1/6 GND)",
       "deviceParameter": 8000,
       "option": "16#0003 = RS485",
       "wired": true,
-      "wiredTo": "USB-RS485 adapter BG041BD0 (PC COM12) and the Ebyte ME31 (9600 8N1, unit 1), in parallel",
+      "wiredTo": "USB-RS485 adapter BG041BD0 (PC COM12) and an Ebyte thermocouple module (9600 8N1, unit 1; FC4 0x0190 x8 = channels x0.1 degC, -999 open; same register map as the ELEC THM modules), in parallel",
       "polarity": "RJ12 pin 3 (TXRX+) to the adapter TX+ and the ME31 A; pin 4 to TX- and B",
       "verified": "2026-10-20: transmits and receives. Native Modbus_COM master on ComPort 1 polls the ME31 every ~140 ms, RESPONSE_SUCCESS. Use this port for serial work on the bench."
     },
@@ -41,7 +49,7 @@
       "notes": "FTDI latency timer 1 ms (default 16 ms adds ~16 ms per request): bench/set_ftdi_latency.ps1"
     },
     "BG041BD0": {
-      "label": "RS485 adapter on the PLC's RJ12 port (PLC COM1), with the Ebyte ME31, 9600 8N1",
+      "label": "RS485 adapter on the PLC's RJ12 port (PLC COM1), with the Ebyte thermocouple module (unit 1), 9600 8N1",
       "notes": "Simulates the PLC's own serial devices (examples/plc_architecture/bench/bus_sim.py) or listens (bench/sniff_serial.py) when no simulator owns it. TX+ = the + line. FTDI latency timer 1 ms: bench/set_ftdi_latency.ps1."
     }
   },

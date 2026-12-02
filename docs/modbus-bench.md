@@ -21,13 +21,23 @@ Other references: [Go RTU simulator](../tools/modbus-rtu-sim/README.md),
 [remote IDE access](../FIELD_ACCESS.md). The README's "P2CDS-622 Modbus bench" section is history;
 its addresses and baud rates are out of date.
 
-## Topology (last verified 2026-10-20)
+## Topology (last verified 2026-10-20; PLC addresses 2026-12-02)
+
+**Find the PLC by MAC, not IP.** HQ uses DHCP/reservations only. ETH1 `60-52-D0-08-05-83` (was `.123`,
+`192.168.50.124` on 2026-12-02), ETH2 `60-52-D0-08-05-84` (keep unplugged), USB RNDIS `60-52-D0-08-05-85` at
+`169.254.102.37` (always reachable from the bench PC; `FIELD_IP=169.254.102.37`). The unit-1 device on the RJ12 bus is
+an **Ebyte thermocouple module** (FC4 `0x0190` ×8, ×0.1 °C, −999 = open), the same map as the ELEC THM modules, not an ME31.
+Downloading a site project here needs a bench copy (`tools/field_plc/make_bench_variant_ide.py`): a site project's
+NetConfig device applies the site's static IPs on download (2026-12-02 the unit took ELEC's `10.2.40.10` and fell off
+the LAN; a download with NetConfig on DHCP and "Adjust Ethernet Settings" TRUE brought it back), and its local rack
+modules must be unplugged or Start times out. A login refused with "Login failed" because another project's application
+is on the PLC needs `FIELD_LOGIN=replace`.
 
 ```
-PLC P2CDS-622-DEV  ETH1 .123 carries all traffic. ETH2 (.125) is unplugged.
+PLC P2CDS-622-DEV  ETH1 (DHCP, see MACs above) carries all traffic. ETH2 is unplugged.
  ├─ Modbus TCP → NA111-E            192.168.50.67:502
  │                  └─ RS485 115200 8N1 → COM11 (FTDI BG00XX03) Go worker, units 11–40 (bench/bus_sim.py)
- ├─ COM1 RJ12, 2-wire RS485 9600 8N1 → Ebyte ME31 (unit 1) + COM12 (FTDI BG041BD0) Go worker, units 2–10
+ ├─ COM1 RJ12, 2-wire RS485 9600 8N1 → Ebyte thermocouple module (unit 1) + COM12 (FTDI BG041BD0) Go worker, units 2–10
  ├─ COM2 terminal block: receiver faulty on this unit, not used
  └─ (2026-09-28 setup, NE2 not on the network on 2026-10-20) Modbus TCP → NE2-D11P 192.168.50.153
                     └─ RS485 115200 8N1 → COM18 (FTDI BG01GGR2) Go worker, units 1–10

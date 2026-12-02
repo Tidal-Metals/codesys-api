@@ -10,7 +10,8 @@
 #   FIELD_NAMES (text file, one expression per line: "POU1.fb.var", "Slave.byModbusError", "%IW12"),
 #   FIELD_ROUNDS (samples, default 3), FIELD_GAP_S (seconds between samples, default 3),
 #   FIELD_GATEWAY (local gateway name, default Gateway-1),
-#   FIELD_START=1 also starts the application (the user's decision on a site PLC).
+#   FIELD_START=1 also starts the application (the user's decision on a site PLC),
+#   FIELD_LOGIN=replace: full download that deletes any other application on the PLC (bench PLC only).
 # Writes FIELD_OUT/report.json after every step, so a run killed by a hidden dialog still shows how far it got.
 import json
 import os
@@ -56,7 +57,12 @@ try:
     app = [o for o in proj.get_children(True) if hasattr(o, "create_boot_application") and hasattr(o, "build")][0]
     on = scriptengine.online.create_online_application(app)
     step("login")
-    on.login(OnlineChangeOption.Keep, False)
+    if os.environ.get("FIELD_LOGIN") == "replace":
+        # Full download that also deletes other applications on the PLC (bench use: the PLC holds another
+        # project's application, which a Keep login without delete_foreign_apps refuses with "Login failed").
+        on.login(OnlineChangeOption.Never, True)
+    else:
+        on.login(OnlineChangeOption.Keep, False)
     report["atLogin"] = {"app": str(on.application_state), "op": str(on.operation_state)}
     step("logged_in")
     if os.environ.get("FIELD_START") == "1":

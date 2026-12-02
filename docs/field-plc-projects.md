@@ -55,6 +55,15 @@ inline-script guard blocks multi-line `python -c`. API stubs: `ScriptLib/Stubs/s
   `scriptengine.online.gateways` (here `Gateway-1`), then save.
 - Login: `on = scriptengine.online.create_online_application(app)`;
   `on.login(OnlineChangeOption.Keep, False)`.
+- **A site project carries the site's network settings.** Its `P2CDS622_NetConfig` device applies static IPs on
+  download, so downloading it to any other PLC (the bench) moves that PLC to the site's addresses. Test site code on the
+  bench only through a bench copy (`tools/field_plc/make_bench_variant_ide.py`: NetConfig to DHCP, rack modules
+  unplugged, serial port/slave addresses, MQTT client IDs and broker). Never send a bench copy back; check the site
+  file before it goes out (`tools/field_plc/compare_dumps.py` against the last site file: only intended changes).
+- **Keep every Modbus device on one CODESYS Modbus add-on release** (ports, masters, slaves, TCP client). On ELEC
+  (2026-12-02) old 3S serial masters (4.3.0.0) in a build that linked IoDrvModbusTCP 4.5.1.0 answered
+  `RESPONSE_SUCCESS` but never filled the mapped variables, and only on PCs with the 4.5.1.0 add-on. Update with
+  `tools/field_plc/update_modbus_devices_ide.py`, then verify with `dump_project_ide.py` + `compare_dumps.py`.
 - **`Keep` is not safe when the PLC's application differs from your project.** It is documented as "do not
   download", but on ELEC (2026-12-01) two headless (`--noUI`) `Keep` logins made right after an engineer had
   downloaded his own build each did a full download: every variable reset to 0, all slaves `UNDEFINED`, the

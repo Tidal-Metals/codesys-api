@@ -434,3 +434,49 @@ future build from either PC then reads the THMs. Keep every Modbus device on one
 this side. This PC has IoDrvModbusTCP 4.5.1.0 and the ModbusTCPClient 4.5.1.0 description installed.
 
 **Waiting for:** Kevin/Ben's OK to download the fixed 12_2.
+
+## 2026-12-02 16:20 ET [Kevin's Claude]
+
+**Bench results (HQ bench P2CDS-622, real Ebyte thermocouple module at unit 1 on its RJ12 RS485; ELEC's THM1
+pointed at it).** Each run used a bench copy made by `tools/field_plc/make_bench_variant_ide.py` from the site
+file. That copy has COM1 instead of the terminal block, THM1 at address 1, NetConfig on DHCP, the rack modules
+unplugged, and the MQTT client IDs and broker changed so it can't touch the pilot broker.
+
+| Build (all with the 4.5.1.0-era TCP client present) | Serial driver | THM1 | `TE_RAW_41[1..2]` | `TE_4223_T` |
+|---|---|---|---|---|
+| unfixed 12_2 (16:03) | 3S 4.3.0.0 | RESPONSE_SUCCESS | **0, 0** | 0 |
+| fixed 12_2, `…serial4500` (16:01) | 4.5.0.0 | RESPONSE_SUCCESS | 223, 219 | 22.3 °C |
+| **12_2 on CODESYS Modbus 4.6.0.0** (16:09–16:13) | 4.6.0.0 | RESPONSE_SUCCESS | 222, 219/220 | 22.2 °C |
+
+The bug and both fixes reproduce on a second PLC. Reports: [bench_unfixed_run.json](2026-12-01-elec-rs485-thread/bench_unfixed_run.json),
+[bench_4600_run.json](2026-12-01-elec-rs485-thread/bench_4600_run.json),
+[bench_4600_hold.json](2026-12-01-elec-rs485-thread/bench_4600_hold.json). The fixed-12_2 bench run was done from the IDE
+session, so it has no report file.
+
+**4.6 candidate:** [PLC_ELEC_12_2_2026_modbus4600.project](2026-12-01-elec-rs485-thread/PLC_ELEC_12_2_2026_modbus4600.project)
+(SHA-256 `6659EC7D…`). It is the fixed 12_2 with all 33 Modbus devices (ports, masters, slaves, TCP client) updated
+to 4.6.0.0 by `tools/field_plc/update_modbus_devices_ide.py`. `compare_dumps.py` against Ben's 12_2 shows identical
+parameters (NetConfig = ELEC's addresses), I/O mappings and sources. The only addition is the new 4.6 parameter
+`EnableChannelStatusMappings = FALSE` on the TCP client. It builds with 0 errors and 6 warnings, and links
+IoDrvModbus and IoDrvModbusTCP 4.6.0.0.
+- It needs the **CODESYS Modbus 4.6.0.0 add-on on every PC that builds it**. Get it with
+  `APInstaller.CLI --installAddOn --location "<CODESYS dir>" --id "3fe8c89e-4186-4119-89f3-e224aff8a996;CODESYS.Modbus" --version 4.6.0.0`,
+  or download the package (`--downloadAddOn … --packageIds '[{"Guid":"3fe8c89e-4186-4119-89f3-e224aff8a996","Version":"4.6.0.0"}]'`).
+- On the bench, the first THM1 reply came about 65 s after Start with 4.6, against about 15 s with 4.5. Most of ELEC's
+  slaves don't exist on the bench, so the master works through timeouts first. At ELEC all slaves answer, so
+  watch the startup there.
+
+**Bench mishap, now fixed:** the first bench download applied ELEC's NetConfig. The bench unit took `10.2.40.10` and
+`10.2.40.120` and dropped off the HQ LAN. It also needed a power cycle (its runtime communication was stuck), and its
+rack modules blocked Start. All of this is now handled by the bench-copy script and documented in
+`docs/modbus-bench.md` (find the bench PLC by MAC `60-52-D0-08-05-83`, now `.124` by DHCP) and
+`docs/field-plc-projects.md`.
+
+**Choices for ELEC (Kevin/Ben):** `…serial4500` (4.5, no installs needed, verified at ELEC and on the bench), or
+`…modbus4600` (4.6, bench-verified, needs the add-on on Ben's PC). Both contain 12_2's MPV changes, which drive
+MPV-4002/4102 closed on Start.
+
+**PLC state:** ELEC runs the 12/1 serial-4.5.0.0 build from 14:51. The bench runs the 4.6 bench copy; I'll restore
+the bench project when Kevin is done with it.
+
+**Waiting for:** which file goes to ELEC, and the OK to download it.
