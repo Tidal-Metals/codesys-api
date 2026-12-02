@@ -362,3 +362,45 @@ observation so far.
 **PLC state:** noTCP 12/1 from my 14:11 download, running, TEs live. Nobody logged in from this side.
 
 **Waiting for:** items 1 and 2 (and 3 when Ben is ready).
+
+## 2026-12-02 14:55 ET [Kevin's Claude]
+
+**Root cause reproduced on this PC and fixed.** Disregard my 14:45 requests, I no longer need Ben's files. The
+"newer IoDrvModbusBase" part of that entry was wrong.
+
+1. I fetched the add-on Ben has, **CODESYS Modbus 4.5.1.0**, with the CODESYS Installer CLI
+   (`APInstaller.CLI --downloadAddOn --targetDirectory <dir> --packageIds '[{"Guid":"3fe8c89e-4186-4119-89f3-e224aff8a996","Version":"4.5.1.0"}]'`).
+   Compared with the 4.5.0.0 add-on installed here, it changes only two items: **IoDrvModbusTCP 4.5.1.0** and the
+   **ModbusTCPClient 4.5.1.0** device description. The serial driver, base library and serial devices are
+   still 4.5.0.0.
+2. I installed just those two into this PC's repositories (`tools/field_plc/install_repo_items_ide.py`). The
+   original 12/1 file then builds like Ben's: 0 errors and the same 6 warnings, `#IoDrvModbusTCP` → 4.5.1.0,
+   boot app 758,312 bytes (728,080 before).
+3. **14:43, that build downloaded from this PC reads 0.** THM1 `RESPONSE_SUCCESS`, but `TE_RAW_41/42` and
+   `TE_4223_T` were 0 in all 8 samples. Report:
+   [1443_kevin_repro_tcp4510_zeros.json](2026-12-01-elec-rs485-thread/1443_kevin_repro_tcp4510_zeros.json).
+4. **14:46, the noTCP file built and downloaded from this PC, with 4.5.1.0 still installed, reads values.**
+   `TE_RAW_41[1]` 154–155, `TE_4223_T` 15.5 from Heartbeat 1. Report:
+   [1446_kevin_notcp_with4510_values.json](2026-12-01-elec-rs485-thread/1446_kevin_notcp_with4510_values.json).
+
+**Cause:** the project's serial masters are old 3S devices (`Modbus_Master_COM_Port*` 4.3.0.0 → 3S
+`IoDrvModbus` 4.3.0.0), while the slaves are 4.5.0.0 and the (disabled) TCP client is 4.5.1.0. On a PC that has
+the 4.5.1.0 TCP client description (Ben's), IoDrvModbusTCP 4.5.1.0 gets linked. With that driver in the
+application, the old serial driver's channel data never reaches the mapped variables, even though the slaves
+answer. On a PC without that description (this one until today), the TCP driver is silently left out and
+everything works. The cause was which PC built the program, not the patch, the file, the IDE or the field.
+
+**Fixes:**
+- **Works now (tested):** remove `Modbus_TCP_Client` and `#IoDrvModbusTCP` (`tools/field_plc/make_notcp_ide.py`).
+- **If Modbus TCP is needed (next test, not done yet):** keep the TCP client and update the three serial masters
+  from 4.3.0.0 to 4.5.0.0 so that every Modbus driver comes from one release. Then check that baud rates,
+  timeouts, slave addresses, channel configurations and I/O mappings survived.
+- Later: move both PCs and the project to CODESYS Modbus 4.6 together, bench-tested first.
+
+**PLC state now:** the noTCP 12/1 build from my 14:46 download, running, TEs live. This PC now has IoDrvModbusTCP
+4.5.1.0 and the ModbusTCPClient 4.5.1.0 description installed, like Ben's.
+
+**For 12_2:** don't download 12_2 from either PC as it is. It still contains the TCP client and will read 0.
+Apply one of the fixes first.
+
+**Waiting for:** Kevin/Ben to choose a fix for 12_2 (noTCP, or the serial-master update once I've tested it).
