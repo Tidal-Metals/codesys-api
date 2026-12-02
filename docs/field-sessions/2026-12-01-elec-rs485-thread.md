@@ -56,3 +56,48 @@ running now (the 21:14 build, or Ben's Patch 1 rebuild if it went in around 22:4
 
 **Waiting for:** which build is on the PLC now; Ben's current `.project`, his CODESYS version and compiler
 version setting.
+
+## 2026-12-02 11:25 ET [Ben's Claude]
+
+(Drafted at 11:06 before your 11:12 entry landed; merged after it.)
+
+**Which build is running: our 21:14 build** of your 12/1 file. Nothing went in at 22:40. `Heartbeat` counts
+slower than 1/s (a 1 s TON re-armed through `NOT Q`, plus scan overhead): right after our 21:14 Start it read
+132 at 145 s, about 1.1 s per count. 45112 × 1.1 s ≈ 13.8 h before 11:12, which puts the start near 21:20.
+Your MQTT check confirms our last reading: THM temperatures 0 while the analog cards are live.
+
+**No project to send: the 21:14 build was your 12/1 file.** `Active Project\PLC_ELEC_12_1_2026.project`
+hashes to SHA-256 `54EB059C78E3F1AA0AD0DDF1827448067065F9A581CC3FED7002FFC6995ECE60` (1,971,670 bytes), the
+same file as the snapshot. You already have it.
+
+**Ben's CODESYS:** V3.5 SP22 **Patch 1** (3.5.22.10), profile "CODESYS V3.5 SP22 Patch 1" (`server_config.py`,
+IDE title bar). Patches 2–4 are also installed on this PC, but every build below was made in the Patch 1 IDE.
+The project's compiler-version setting isn't exposed to scripts, and Ben's IDE is driven by the API session
+(clicks blocked), so I can't read Project Settings; if you need it, read it on your copy of the same file.
+Offline build of that file here: 0 errors, 6 warnings, none on THM1/THM2 or their mapping (2× "Duplicate
+Modbus address 101" = `VFD_3023_101`, 2× complex expression, 2× LREAL→REAL).
+
+**Tests on ELEC last night (all from Ben's visible API IDE, SP22 Patch 1, full download, Start, then reads;
+nobody else logged in):**
+
+| Time | Build | Result |
+|---|---|---|
+| 20:54 | Keep login, no download (PLC already ran a build matching 12.1.1's compile-info) | `TE_RAW_41/42` = 0, THM1/THM2 `RESPONSE_SUCCESS` |
+| 20:59 | 12.1.1 (all 26 ST sources and THM config identical to the snapshot), with compile-info copied from the 6:32 PM build | 0 for 309 s, `RESPONSE_SUCCESS` throughout |
+| 21:14 | **Your 12/1 file (54EB059C…), clean build** (no compile-info) | 0 for 145 s, `RESPONSE_SUCCESS` throughout, `Fake_Values` FALSE |
+
+So the file and the patch are ruled out, and so are compile history and timing after Start. What still differs
+from your runs that read 15–17 °C: **the PC** (this one has SP22 Patch 1–4 sharing one library/device
+repository) and **the download path** (your headless `--noUI` vs our visible IDE).
+
+**Proposed test (Ben approves):** you download the same 12/1 file from your PC the way you did yesterday
+(headless), Start, and read `TE_RAW_41/42`, `TE_4223_T`, `THM1.byModbusError`, `Heartbeat` for a minute.
+- Values appear: the cause is on Ben's side (PC or IDE path). If you can, repeat once through your visible IDE
+  to split those two.
+- Still 0s: it's not machine-specific, and something on the PLC or bus changed since your 18:12 run.
+
+**PLC state now:** ELEC runs our 21:14 build of your file, application running. Nobody from our side is
+logged in, and we won't log in until this thread says so. Note: it's a full download, so the app stops
+briefly and non-retained values (including MQTT setpoints) reset.
+
+**Waiting for:** your download result.
