@@ -29,6 +29,11 @@ here too.
 so keep objects there (`session.my_online = on`). Write scripts as files (under `tmp/`, gitignored); the
 inline-script guard blocks multi-line `python -c`. API stubs: `ScriptLib/Stubs/scriptengine/`.
 
+- **On a fresh machine:** `pip install -r requirements.txt`; set `CODESYS_PATH` / `CODESYS_PROFILE` if the
+  install isn't SP22 Patch 1 (profile names are in `<CODESYS>\Profiles\*.profile.xml`); start the server
+  (`python HTTP_SERVER.py`), then `POST /api/v1/session/start` with `Authorization: ApiKey admin` (key created
+  on first start). `run_ide_script.py` then works. The local gateway may not be named `Gateway-1`: list
+  `scriptengine.online.gateways` and use what's there (`FIELD_GATEWAY` for `tools/field_plc`).
 - **Open without disturbing the user's project:** `projects.open(path, primary=False)` opens a background
   project for offline inspection, export and edits.
 - **Only the primary project can go online** ("Online application must be of primary project"). Switching

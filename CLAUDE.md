@@ -86,6 +86,9 @@ SERVER_PORT = 8080
 CODESYS_PATH = r"C:\Program Files\CODESYS 3.5.22.10\CODESYS\Common\CODESYS.exe"
 CODESYS_PROFILE = "CODESYS V3.5 SP22 Patch 1"
 ```
+On a machine with another CODESYS install, set the `CODESYS_PATH` and `CODESYS_PROFILE` environment variables
+before starting the server instead of editing the file (`tools/field_plc/` takes `FIELD_CODESYS` /
+`FIELD_PROFILE`).
 
 ### API Keys
 - Stored in `api_keys.json`

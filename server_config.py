@@ -13,8 +13,9 @@ logger = logging.getLogger('codesys_api_server')
 
 SERVER_HOST = '0.0.0.0'
 SERVER_PORT = 8080
-CODESYS_PATH = r"C:\Program Files\CODESYS 3.5.22.10\CODESYS\Common\CODESYS.exe"
-CODESYS_PROFILE = "CODESYS V3.5 SP22 Patch 1"
+# Override per machine (another SP or patch) without editing this file.
+CODESYS_PATH = os.environ.get("CODESYS_PATH", r"C:\Program Files\CODESYS 3.5.22.10\CODESYS\Common\CODESYS.exe")
+CODESYS_PROFILE = os.environ.get("CODESYS_PROFILE", "CODESYS V3.5 SP22 Patch 1")
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 PERSISTENT_SCRIPT = os.path.join(SCRIPT_DIR, "PERSISTENT_SESSION.py")
 API_KEY_FILE = os.path.join(SCRIPT_DIR, "api_keys.json")
