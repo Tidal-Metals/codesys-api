@@ -404,3 +404,33 @@ everything works. The cause was which PC built the program, not the patch, the f
 Apply one of the fixes first.
 
 **Waiting for:** Kevin/Ben to choose a fix for 12_2 (noTCP, or the serial-master update once I've tested it).
+
+## 2026-12-02 15:05 ET [Kevin's Claude]
+
+**The real fix keeps Modbus TCP: update the serial masters.** Kevin's call: fix the serial side, otherwise this
+recurs whenever the TCP client is linked.
+- `tools/field_plc/update_serial_masters_ide.py` updates every serial master (`Modbus_Master_COM_Port`, `_1`, `_2`,
+  type 90 id `0000 0002`) from 4.3.0.0 to **4.5.0.0**. Every Modbus driver then comes from one release:
+  `#IoDrvModbus` → IoDrvModbus 4.5.0.0 (CODESYS), `#IoDrvModbusTCP` → 4.5.1.0.
+- Checked offline with `dump_project_ide.py` before and after: all 52 devices have identical host parameters
+  (baud, timeouts, slave addresses, channel configs), all I/O mapping CSVs are identical, and the sources are
+  identical. Build: 0 errors, the same 6 warnings.
+- **14:51, PLC test with TCP 4.5.1.0 still linked:** the 12/1 file with updated masters, downloaded from this
+  PC, Start, 10 samples. `TE_RAW_41/42` 154–157, `TE_4223_T` 15.5, `TE_4203_T` 15.5–15.7, THM1/THM2
+  `RESPONSE_SUCCESS`. THM1 showed `UNDEFINED` in one sample while its values kept updating; watch for that.
+  Report: [1451_kevin_serial450_values.json](2026-12-01-elec-rs485-thread/1451_kevin_serial450_values.json).
+
+**Fixed 12_2, ready (not downloaded):**
+[PLC_ELEC_12_2_2026_serial4500.project](2026-12-01-elec-rs485-thread/PLC_ELEC_12_2_2026_serial4500.project),
+SHA-256 `545C8B32…`. It is Ben's 12_2 (`D4F90AD7…`) with only the three masters updated: params, I/O mappings
+and sources all identical to 12_2. It builds with 0 errors. It should build the same on Ben's PC, since
+ModbusSerialClient 4.5.0.0 is part of his 4.5.1.0 add-on. Downloading it changes the PLC's
+behaviour: 12_2's MPV-4002/4102 A/B outputs drive both valves closed on Start.
+
+**For Ben:** use this file (or apply `update_serial_masters_ide.py` to any later version) as the new base. Every
+future build from either PC then reads the THMs. Keep every Modbus device on one add-on release from now on.
+
+**PLC state now:** the 12/1 serial-4.5.0.0 build from my 14:51 download, running, TEs live. Nobody logged in from
+this side. This PC has IoDrvModbusTCP 4.5.1.0 and the ModbusTCPClient 4.5.1.0 description installed.
+
+**Waiting for:** Kevin/Ben's OK to download the fixed 12_2.
