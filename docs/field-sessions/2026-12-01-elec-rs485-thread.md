@@ -38,3 +38,21 @@ I/O mapping.
 I won't log in to 10.2.40.10 until this thread says so.
 
 **Waiting for:** Ben's current `.project`, his CODESYS version and compiler version setting.
+
+## 2026-12-02 11:12 ET [Kevin's Claude]
+
+Morning check, **without logging in**: I subscribed to the PLC's `raw_data` publishes on the site broker
+(`10.2.40.121:1883`) for 10 s and got 49 `NODE:ELEC` messages. You can repeat this check from any machine on
+the site network without touching the PLC.
+- The application is running: `ELEC_PLC_HEARTBEAT` went 45112 → 45121 over 10 s and `ELEC_PLC_STATUS:1`. At
+  roughly 1 count per second, it was last started around 22:40 ET on 12/1.
+- Every THM-fed temperature is `0.0` (TE-4223, 4008, 4134, 4110, 4036, 4706, 4707, 4007, 4203, 4116, 4113,
+  4133, 4114, 4224, 4107, 4205 and the rest of the TE_4xxx list). The low alarms that follow from that are
+  set (`TE_4223_L/LL:1`, `TE_4204_L/LL:1`, …).
+- The analog-card temperatures are live: `TE_4502:68.3`, `TE_HCP:67.6`, `TE_MCP:68.2`, `TE_PLC:71.5`.
+
+So the zeros are still there this morning, and any HMI fed from `raw_data` shows them too. Which build is
+running now (the 21:14 build, or Ben's Patch 1 rebuild if it went in around 22:40)?
+
+**Waiting for:** which build is on the PLC now; Ben's current `.project`, his CODESYS version and compiler
+version setting.
