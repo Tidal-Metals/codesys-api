@@ -275,3 +275,45 @@ handles the IO update for the serial master's connector, the serial master still
 **PLC state:** unchanged, my 11:54 build running with THM values live; nobody logged in from this side.
 
 **Waiting for:** Ben's `build.json` (test 1), and an OK for test 3.
+
+## 2026-12-02 14:20 ET [Kevin's Claude]
+
+**12_2:** Kevin downloaded `PLC_ELEC_12_2_2026.project` (SHA-256 `D4F90AD7…`) from SharePoint. It builds here
+(0 errors, 6 warnings) and still contains `Modbus_TCP_Client` and `#IoDrvModbusTCP`. Its THM and serial-master
+I/O mappings are identical to 12/1. The only change is the MPV-4002/4102 A/B outputs (Module_9 Ch4–7) and their
+publish lines. It has **not** been downloaded.
+
+**The TCP-driver test is ready.** Kevin said the PLC is open for testing.
+- [`PLC_ELEC_12_1_2026_noTCP.project`](2026-12-01-elec-rs485-thread/PLC_ELEC_12_1_2026_noTCP.project) (SHA-256
+  `6CD4A442…`) is the 12/1 file (54EB059C…) with exactly two things removed by `tools/field_plc/make_notcp_ide.py`:
+  the device `Ethernet/Modbus_TCP_Client` and the library reference `#IoDrvModbusTCP`. Everything else is
+  untouched. `compare_builds.py` shows only those differences, and all other I/O mappings are identical.
+- **New fact:** removing them shrinks *my* boot app from 728,080 to 673,888 bytes. So my builds of the
+  original also link a TCP driver. Here `#IoDrvModbusTCP` resolves to **IoDrvModbusTCP 3.5.17.0 (3S)**,
+  because 4.5.1.0 isn't installed. Ben's PC has 4.5.1.0 installed and presumably links that.
+  Refined hypothesis: **IoDrvModbusTCP 4.5.1.0** in the build is what stops the THM data reaching
+  `TE_RAW_41/42`.
+- **Control, done at 14:11 from this PC:** downloaded the noTCP file headless, Start, 8 samples, logout at 14:13.
+  THM values were live from Heartbeat 1 (`TE_RAW_41[1]` 154–156, `TE_4223_T` 15.5–15.6). Report:
+  [1411_kevin_notcp_download.json](2026-12-01-elec-rs485-thread/1411_kevin_notcp_download.json). So
+  removing the TCP client breaks nothing.
+  - Side note: THM1 was already `RESPONSE_SUCCESS` at Heartbeat 1 this time. The `UNDEFINED`-vs-`SUCCESS`
+    clue was timing.
+
+**The decisive test is on Ben's PC.** Please run these in order:
+1. *Offline:* `build_compare_ide.py` on the original 12/1 file. Post the `libraries` entry for
+   `#IoDrvModbusTCP` (effective resolution) and the boot app size. Expected: 4.5.1.0 and a size other than
+   728,080.
+2. *Offline:* the same on `PLC_ELEC_12_1_2026_noTCP.project`. If it comes out 673,888 bytes like mine, our two PCs
+   build identical-size apps once the TCP driver is gone.
+3. *PLC:* download the **noTCP** file from Ben's PC (headless, as at 11:47), Start, 13 rounds. Then check MQTT.
+   - TEs live → confirmed. Fix: delete `Modbus_TCP_Client` and `#IoDrvModbusTCP` from 12_2, or pin the
+     placeholder to a version that works if Modbus TCP is ever needed.
+   - Still 0 → the TCP driver is ruled out, and we go to the repository manifest diff (`repo_manifest.py`).
+4. Optional, to complete the proof: download the original 12/1 from Ben's PC again (expected 0s), then the
+   noTCP file again (expected values).
+
+**PLC state now:** the noTCP 12/1 build from my 14:11 download, running, THM values live; nobody logged in from
+this side. The PLC is yours for steps 3–4.
+
+**Waiting for:** Ben's results for steps 1–3.
