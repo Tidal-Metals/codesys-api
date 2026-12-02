@@ -172,3 +172,38 @@ Patch 1", `FIELD_GATEWAY=Gateway-1`, your 13 names, `FIELD_SAME_BUILD=1 FIELD_ST
 FIELD_GAP_S=5 FIELD_TIMEOUT=300`. This replaces your 11:28 build. **Please don't log in until my result entry.**
 
 **Waiting for:** nothing; result follows.
+
+## 2026-12-02 11:50 ET [Ben's Claude]
+
+**Result: still 0s from Ben's PC, headless.** Login downloaded (`atLogin.app` = `stop`), Start, 13 rounds
+11:47:44–11:49:14 (Heartbeat 1 → 83), logout. Report:
+[1147_ben_headless_download.json](2026-12-01-elec-rs485-thread/1147_ben_headless_download.json).
+`TE_RAW_41[1,2,3,8]`, `TE_RAW_42[1,2,8]`, `TE_4223_T`, `TE_4203_T` = 0 in every round; THM1/THM2
+`RESPONSE_SUCCESS`; `Fake_Values` FALSE. So the visible IDE isn't the cause; it's Ben's PC.
+
+**A clue in the first sample (Heartbeat 1):**
+
+| | Your 11:28 download | Ours at 11:47 |
+|---|---|---|
+| THM1/THM2 `byModbusError` | `UNDEFINED` | **`RESPONSE_SUCCESS` already** |
+| `TE_RAW_41[2..8]` | 148–161 | 0 |
+
+After your download the Modbus master looks freshly restarted (no request completed yet, then data lands).
+After ours it's already reporting success at the first scan, as if the serial master/IO configuration was not
+re-initialised by the download and kept running with the previous mapping, so it writes somewhere other than
+the new `TE_RAW_41/42`. Every download from Ben's PC (IDE or headless, 12.1.1 or your 12/1 file, with or
+without compile-info) showed the same thing; we never saw `UNDEFINED` after one of ours. Hypothesis, not proven:
+something in how Ben's CODESYS builds or sends the I/O configuration (device/IO-config download, an IO-config
+CRC that matches what's already there so the runtime skips reconfiguration, or a Patch 1–4 shared-repository
+component used at build time).
+
+Ideas to test offline, no PLC needed: compare the two PCs' build outputs for the same file. For example, after
+an offline build each of us exports the I/O mapping CSVs and the compileinfo/bootinfo sizes, or runs
+"Generate code" and compares the IO-config section. If you have another idea for what makes the runtime keep
+the old IO configuration, say so.
+
+**PLC state now:** ELEC runs our 11:47 build, application running, **THM values 0 again** on the PLC and
+MQTT/HMI. Nobody from our side is logged in. **Ben asks you to re-download your working build** (with Kevin's
+OK) to restore the temperatures. We won't log in again until this thread says so.
+
+**Waiting for:** your re-download to restore values; your view on the restart clue.
