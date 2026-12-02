@@ -1,0 +1,39 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+Application.POU1.call_statemachine.TE_4514_T_RAW,Temp Read,,Read Holding Registers,%IW12,ORPH
+,Temp Read[0],,0x0000,%IW12,ORPH
+,Bit0,,,%IX24.0,ORPH
+,Bit1,,,%IX24.1,ORPH
+,Bit2,,,%IX24.2,ORPH
+,Bit3,,,%IX24.3,ORPH
+,Bit4,,,%IX24.4,ORPH
+,Bit5,,,%IX24.5,ORPH
+,Bit6,,,%IX24.6,ORPH
+,Bit7,,,%IX24.7,ORPH
+,Bit8,,,%IX25.0,ORPH
+,Bit9,,,%IX25.1,ORPH
+,Bit10,,,%IX25.2,ORPH
+,Bit11,,,%IX25.3,ORPH
+,Bit12,,,%IX25.4,ORPH
+,Bit13,,,%IX25.5,ORPH
+,Bit14,,,%IX25.6,ORPH
+,Bit15,,,%IX25.7,ORPH
+Application.POU1.call_statemachine.AIT_4514_V_RAW,pH Read,,Read Holding Registers,%IW13,ORPH
+,pH Read[0],,0x0001,%IW13,ORPH
+,Bit0@1,,,%IX26.0,ORPH
+,Bit1@1,,,%IX26.1,ORPH
+,Bit2@1,,,%IX26.2,ORPH
+,Bit3@1,,,%IX26.3,ORPH
+,Bit4@1,,,%IX26.4,ORPH
+,Bit5@1,,,%IX26.5,ORPH
+,Bit6@1,,,%IX26.6,ORPH
+,Bit7@1,,,%IX26.7,ORPH
+,Bit8@1,,,%IX27.0,ORPH
+,Bit9@1,,,%IX27.1,ORPH
+,Bit10@1,,,%IX27.2,ORPH
+,Bit11@1,,,%IX27.3,ORPH
+,Bit12@1,,,%IX27.4,ORPH
+,Bit13@1,,,%IX27.5,ORPH
+,Bit14@1,,,%IX27.6,ORPH
+,Bit15@1,,,%IX27.7,ORPH

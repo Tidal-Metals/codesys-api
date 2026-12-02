@@ -1,0 +1,616 @@
+{
+ "boot": {
+  "Application": {
+   "sha256": "ca673d78847cdb77425e7667e93944609a4b62aec366f85572ce42e495881f23", 
+   "size": 728080
+  }, 
+  "Application.crc": {
+   "sha256": "68c0c8d5e36e828511d77d188446afd087418a54811170ee4f67e9b158edd50f", 
+   "size": 28
+  }
+ }, 
+ "codesys": "CODESYS.exe", 
+ "computer": "DEVICEJOIN-B680", 
+ "devices": [
+  {
+   "id": "1767 0001", 
+   "path": "/P2CDS622", 
+   "type": 4096, 
+   "version": "1.1.11.0"
+  }, 
+  {
+   "id": "1767 0001", 
+   "path": "/P2CDS622/P2_15B", 
+   "type": 4096, 
+   "version": "1.1.11.0"
+  }, 
+  {
+   "id": "1767 3009", 
+   "path": "/P2CDS622/P2_15B/Module_11", 
+   "type": 43569, 
+   "version": "0.0.4"
+  }, 
+  {
+   "id": "1767 2010", 
+   "path": "/P2CDS622/P2_15B/Module_10", 
+   "type": 42100, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 2010", 
+   "path": "/P2CDS622/P2_15B/Module_9", 
+   "type": 42100, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 2004", 
+   "path": "/P2CDS622/P2_15B/Module_8", 
+   "type": 42000, 
+   "version": "0.0.1"
+  }, 
+  {
+   "id": "1767 2004", 
+   "path": "/P2CDS622/P2_15B/Module_7", 
+   "type": 42000, 
+   "version": "0.0.1"
+  }, 
+  {
+   "id": "1767 2014", 
+   "path": "/P2CDS622/P2_15B/Module_6", 
+   "type": 42204, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 1011", 
+   "path": "/P2CDS622/P2_15B/Module_5", 
+   "type": 41200, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 3013", 
+   "path": "/P2CDS622/P2_15B/Module_4", 
+   "type": 43619, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 3013", 
+   "path": "/P2CDS622/P2_15B/Module_3", 
+   "type": 43619, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 3011", 
+   "path": "/P2CDS622/P2_15B/Module_2", 
+   "type": 43619, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 4013", 
+   "path": "/P2CDS622/P2_15B/Module_1", 
+   "type": 44004, 
+   "version": "0.0.5"
+  }, 
+  {
+   "id": "1767 3009", 
+   "path": "/P2CDS622/P2_15B/Module_12", 
+   "type": 43569, 
+   "version": "0.0.4"
+  }, 
+  {
+   "id": "1767 2010", 
+   "path": "/P2CDS622/P2_15B/Module_13", 
+   "type": 42100, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 2010", 
+   "path": "/P2CDS622/P2_15B/Module_14", 
+   "type": 42100, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "1767 2010", 
+   "path": "/P2CDS622/P2_15B/Module_15", 
+   "type": 42100, 
+   "version": "0.0.2"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB", 
+   "type": 92, 
+   "version": "4.4.0.0"
+  }, 
+  {
+   "id": "0000 0002", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port", 
+   "type": 90, 
+   "version": "4.3.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID4", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID5", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/THM2", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/ORPH", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/GasMonitor", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/ORPH2", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID3", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/THM1", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PS7", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID7", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID6", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/THM3", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID1", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_TB/Modbus_Master_COM_Port/PID2", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_VFD", 
+   "type": 92, 
+   "version": "4.4.0.0"
+  }, 
+  {
+   "id": "0000 0002", 
+   "path": "/P2CDS622/Modbus_COM_VFD/Modbus_Master_COM_Port_1", 
+   "type": 90, 
+   "version": "4.3.0.0"
+  }, 
+  {
+   "id": "1767 0001", 
+   "path": "/P2CDS622/P2CDS622_NetConfig", 
+   "type": 4094, 
+   "version": "1.0.0.0"
+  }, 
+  {
+   "id": "0000 0002", 
+   "path": "/P2CDS622/Ethernet", 
+   "type": 110, 
+   "version": "4.2.0.0"
+  }, 
+  {
+   "id": "0000 0003", 
+   "path": "/P2CDS622/Ethernet/Modbus_TCP_Client", 
+   "type": 88, 
+   "version": "4.5.1.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12", 
+   "type": 92, 
+   "version": "4.4.0.0"
+  }, 
+  {
+   "id": "0000 0002", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2", 
+   "type": 90, 
+   "version": "4.3.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3001_92", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3002_93", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3003_94", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3004_95", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/Mixer_3", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/TIC_3406_91", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3023_101", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3200_104", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3103_103", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3024_102", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3500_105", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }, 
+  {
+   "id": "0000 0001", 
+   "path": "/P2CDS622/Modbus_COM_RJ12/Modbus_Master_COM_Port_2/VFD_3800_106", 
+   "type": 91, 
+   "version": "4.5.0.0"
+  }
+ ], 
+ "libraries": [
+  {
+   "effective": "VisuSymbols, 4.5.0.0 (System)", 
+   "name": "#VisuSymbols"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElems"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemMeter"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsSpecialControls"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsWinControls"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemTextEditor"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemTrace"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuNativeControl"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsAlarm"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemCamDisplayer"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElem3DPath"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsDateTime"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemXYChart"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuInputs"
+  }, 
+  {
+   "effective": "Breakpoint Logging Functions, 3.5.17.0 (3S - Smart Software Solutions GmbH)", 
+   "name": "#BreakpointLogging"
+  }, 
+  {
+   "effective": "Standard, 3.5.18.0 (System)", 
+   "name": "#Standard"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElems"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemMeter"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsSpecialControls"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsWinControls"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemTextEditor"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemTrace"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuNativeControl"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsAlarm"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemCamDisplayer"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElem3DPath"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemsDateTime"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuElemXYChart"
+  }, 
+  {
+   "effective": "None", 
+   "name": "#System_VisuInputs"
+  }, 
+  {
+   "effective": "CmpBitmapPool, 3.5.17.0 (System)", 
+   "name": "#CmpBitmapPool"
+  }, 
+  {
+   "effective": "MemoryUtils, 3.5.18.0 (3S - Smart Software Solutions GmbH)", 
+   "name": "#MemoryUtils"
+  }, 
+  {
+   "name": "Network, 3.5.7.0 (3S - Smart Software Solutions GmbH)", 
+   "resolved": "Network, 3.5.7.0 (3S - Smart Software Solutions GmbH)"
+  }, 
+  {
+   "effective": "CoDeSys Memory Manager, 3.5.18.0 (3S - Smart Software Solutions GmbH)", 
+   "name": "#CDS_MemMan"
+  }, 
+  {
+   "name": "OSCAT NETWORK, 1.30 (OSCAT)", 
+   "resolved": "OSCAT NETWORK, 1.30 (OSCAT)"
+  }, 
+  {
+   "effective": "Common Helper for development, 1.1.0.6 (Stefan Dreyer)", 
+   "name": "#CommonTypesAndFunctions"
+  }, 
+  {
+   "effective": "OSCAT Basic Extensions, 1.0.0.0 (Stefan Dreyer)", 
+   "name": "#BASIC_Extension"
+  }, 
+  {
+   "effective": "OSCAT Network Types, 1.0.0.2 (Stefan Dreyer)", 
+   "name": "#OSCAT_NETWORK_TYPES"
+  }, 
+  {
+   "effective": "PRO JSON, 1.0.0.16 (Pro Electric)", 
+   "name": "#PRO_JSON"
+  }, 
+  {
+   "name": "SysTypes2 Interfaces, * (System)", 
+   "resolved": "SysTypes2 Interfaces, 3.5.17.0 (System)"
+  }, 
+  {
+   "name": "SysTime, 3.5.17.0 (System)", 
+   "resolved": "SysTime, 3.5.17.0 (System)"
+  }, 
+  {
+   "effective": "SysTimer, 3.5.17.0 (System)", 
+   "name": "#SysTimer"
+  }, 
+  {
+   "effective": "SysTimeRtc, 3.5.17.0 (System)", 
+   "name": "#SysTimeRtc"
+  }, 
+  {
+   "effective": "SNTP Service SL, 1.9.0.0 (CODESYS)", 
+   "name": "#SNTP_Service_SL"
+  }, 
+  {
+   "effective": "CAA DTUtil Extern, 3.5.17.0 (CAA Technical Workgroup)", 
+   "name": "#CAA DTUtility"
+  }, 
+  {
+   "name": "Serial Communication, 3.5.17.0 (3S - Smart Software Solutions GmbH)", 
+   "resolved": "Serial Communication, 3.5.17.0 (3S - Smart Software Solutions GmbH)"
+  }, 
+  {
+   "effective": "SysCom, 3.5.17.0 (System)", 
+   "name": "#SysCom"
+  }, 
+  {
+   "effective": "SM3_Shared, 4.16.0.0 (CODESYS)", 
+   "name": "#SM3_Shared"
+  }, 
+  {
+   "effective": "CAA SerialCom, 3.5.17.0 (CAA Technical Workgroup)", 
+   "name": "#CAA SerialCom"
+  }, 
+  {
+   "effective": "CAA Types Extern, 3.5.17.0 (CAA Technical Workgroup)", 
+   "name": "#CAA Types"
+  }, 
+  {
+   "effective": "BASIC, 3.3.4.0 (OSCAT)", 
+   "name": "#OSCAT_BASIC"
+  }, 
+  {
+   "effective": "SysMem, 3.5.17.0 (System)", 
+   "name": "#SysMem"
+  }, 
+  {
+   "effective": "IoStandard, 3.5.17.0 (System)", 
+   "name": "#IoStandard"
+  }, 
+  {
+   "effective": "3SLicense, 3.5.20.0 (CODESYS)", 
+   "name": "#3SLicense"
+  }, 
+  {
+   "effective": "IoDrvP2cds622NetConfig, 1.0.0.0 (AutomationDirect.com)", 
+   "name": "#IoDrvP2cds622NetConfig"
+  }, 
+  {
+   "effective": "IoDrvModbus, 4.3.0.0 (3S - Smart Software Solutions GmbH)", 
+   "name": "#IoDrvModbus"
+  }, 
+  {
+   "effective": "IoDrvEthernet, 4.2.0.0 (3S - Smart Software Solutions GmbH)", 
+   "name": "#IoDrvEthernet"
+  }, 
+  {
+   "effective": "IoDrvModbusTCP, 3.5.17.0 (3S - Smart Software Solutions GmbH)", 
+   "name": "#IoDrvModbusTCP"
+  }, 
+  {
+   "effective": "MQTT, 1.3.0.0 (Tidal Metals)", 
+   "name": "#MQTT"
+  }
+ ], 
+ "messages": [
+  "Information | No Offline Help installed", 
+  "Error | Could not open library '#IoDrvModbusTCP'. (Reason: The library 'IoDrvModbusTCP, 4.5.1.0 (CODESYS)' has not been installed to the system.)", 
+  "Warning | Device description for 'Modbus_TCP_Client' is missing", 
+  "Text | ------ Build started: Application: P2CDS622.Application -------", 
+  "Text | Typify code...", 
+  "Warning | Duplicate Modbus address 101 !", 
+  "Warning | Duplicate Modbus address 101 !", 
+  "Information | implement parameter", 
+  "Information | make size check due use of memmove...", 
+  "Information | make configurable", 
+  "Information | TODO implement!", 
+  "Information | here to implement certificate use", 
+  "Information | make this to a parameter to chose disconnect or discharge", 
+  "Information | TODO:check to make disconnect as parameter", 
+  "Information | configure to disconnect?", 
+  "Information | make count var...", 
+  "Information | check here if to disconnect", 
+  "Information | check if last to big topic is to saved, or just take memmove", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | TODO: hind that this is blocking!", 
+  "Information | TODO test of zeros in strings", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Information | reconnect or wait or or or or ....", 
+  "Information | TODO check this, messeg is repeated!", 
+  "Information | check if we want to diplay topic error", 
+  "Information | semaphore", 
+  "Information | semaphore", 
+  "Warning | The POU contains very complex expression. Consider using intermediate results.", 
+  "Warning | Implicit conversion from 'LREAL' to 'REAL': Possible loss of information", 
+  "Warning | Implicit conversion from 'LREAL' to 'REAL': Possible loss of information", 
+  "Warning | The POU contains very complex expression. Consider using intermediate results.", 
+  "Text | Compile complete -- 0 errors, 6 warnings", 
+  "Text | Additional code checks ...", 
+  "Text | Additional code checks complete -- 0 errors"
+ ], 
+ "projectSha256": "54eb059c78e3f1aa0ad0ddf1827448067065f9a581cc3fed7002ffc6995ece60", 
+ "steps": [
+  "opened", 
+  "rebuilt", 
+  "boot app"
+ ], 
+ "success": true
+}

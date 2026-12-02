@@ -1,0 +1,106 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,CH1-6 x 2,,Read Input Registers,%IW81,THM3
+,CH1-6 x 2[0],,0x0190,%IW81,THM3
+,Bit0,,,%IX162.0,THM3
+,Bit1,,,%IX162.1,THM3
+,Bit2,,,%IX162.2,THM3
+,Bit3,,,%IX162.3,THM3
+,Bit4,,,%IX162.4,THM3
+,Bit5,,,%IX162.5,THM3
+,Bit6,,,%IX162.6,THM3
+,Bit7,,,%IX162.7,THM3
+,Bit8,,,%IX163.0,THM3
+,Bit9,,,%IX163.1,THM3
+,Bit10,,,%IX163.2,THM3
+,Bit11,,,%IX163.3,THM3
+,Bit12,,,%IX163.4,THM3
+,Bit13,,,%IX163.5,THM3
+,Bit14,,,%IX163.6,THM3
+,Bit15,,,%IX163.7,THM3
+,CH1-6 x 2[1],,0x0191,%IW82,THM3
+,Bit0@1,,,%IX164.0,THM3
+,Bit1@1,,,%IX164.1,THM3
+,Bit2@1,,,%IX164.2,THM3
+,Bit3@1,,,%IX164.3,THM3
+,Bit4@1,,,%IX164.4,THM3
+,Bit5@1,,,%IX164.5,THM3
+,Bit6@1,,,%IX164.6,THM3
+,Bit7@1,,,%IX164.7,THM3
+,Bit8@1,,,%IX165.0,THM3
+,Bit9@1,,,%IX165.1,THM3
+,Bit10@1,,,%IX165.2,THM3
+,Bit11@1,,,%IX165.3,THM3
+,Bit12@1,,,%IX165.4,THM3
+,Bit13@1,,,%IX165.5,THM3
+,Bit14@1,,,%IX165.6,THM3
+,Bit15@1,,,%IX165.7,THM3
+,CH1-6 x 2[2],,0x0192,%IW83,THM3
+,Bit0@2,,,%IX166.0,THM3
+,Bit1@2,,,%IX166.1,THM3
+,Bit2@2,,,%IX166.2,THM3
+,Bit3@2,,,%IX166.3,THM3
+,Bit4@2,,,%IX166.4,THM3
+,Bit5@2,,,%IX166.5,THM3
+,Bit6@2,,,%IX166.6,THM3
+,Bit7@2,,,%IX166.7,THM3
+,Bit8@2,,,%IX167.0,THM3
+,Bit9@2,,,%IX167.1,THM3
+,Bit10@2,,,%IX167.2,THM3
+,Bit11@2,,,%IX167.3,THM3
+,Bit12@2,,,%IX167.4,THM3
+,Bit13@2,,,%IX167.5,THM3
+,Bit14@2,,,%IX167.6,THM3
+,Bit15@2,,,%IX167.7,THM3
+,CH1-6 x 2[3],,0x0193,%IW84,THM3
+,Bit0@3,,,%IX168.0,THM3
+,Bit1@3,,,%IX168.1,THM3
+,Bit2@3,,,%IX168.2,THM3
+,Bit3@3,,,%IX168.3,THM3
+,Bit4@3,,,%IX168.4,THM3
+,Bit5@3,,,%IX168.5,THM3
+,Bit6@3,,,%IX168.6,THM3
+,Bit7@3,,,%IX168.7,THM3
+,Bit8@3,,,%IX169.0,THM3
+,Bit9@3,,,%IX169.1,THM3
+,Bit10@3,,,%IX169.2,THM3
+,Bit11@3,,,%IX169.3,THM3
+,Bit12@3,,,%IX169.4,THM3
+,Bit13@3,,,%IX169.5,THM3
+,Bit14@3,,,%IX169.6,THM3
+,Bit15@3,,,%IX169.7,THM3
+,CH1-6 x 2[4],,0x0194,%IW85,THM3
+,Bit0@4,,,%IX170.0,THM3
+,Bit1@4,,,%IX170.1,THM3
+,Bit2@4,,,%IX170.2,THM3
+,Bit3@4,,,%IX170.3,THM3
+,Bit4@4,,,%IX170.4,THM3
+,Bit5@4,,,%IX170.5,THM3
+,Bit6@4,,,%IX170.6,THM3
+,Bit7@4,,,%IX170.7,THM3
+,Bit8@4,,,%IX171.0,THM3
+,Bit9@4,,,%IX171.1,THM3
+,Bit10@4,,,%IX171.2,THM3
+,Bit11@4,,,%IX171.3,THM3
+,Bit12@4,,,%IX171.4,THM3
+,Bit13@4,,,%IX171.5,THM3
+,Bit14@4,,,%IX171.6,THM3
+,Bit15@4,,,%IX171.7,THM3
+,CH1-6 x 2[5],,0x0195,%IW86,THM3
+,Bit0@5,,,%IX172.0,THM3
+,Bit1@5,,,%IX172.1,THM3
+,Bit2@5,,,%IX172.2,THM3
+,Bit3@5,,,%IX172.3,THM3
+,Bit4@5,,,%IX172.4,THM3
+,Bit5@5,,,%IX172.5,THM3
+,Bit6@5,,,%IX172.6,THM3
+,Bit7@5,,,%IX172.7,THM3
+,Bit8@5,,,%IX173.0,THM3
+,Bit9@5,,,%IX173.1,THM3
+,Bit10@5,,,%IX173.2,THM3
+,Bit11@5,,,%IX173.3,THM3
+,Bit12@5,,,%IX173.4,THM3
+,Bit13@5,,,%IX173.5,THM3
+,Bit14@5,,,%IX173.6,THM3
+,Bit15@5,,,%IX173.7,THM3

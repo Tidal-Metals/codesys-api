@@ -1,0 +1,51 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Temp Read,,Read Holding Registers,%IW5,Mixer_3
+,Temp Read[0],,0x1000,%IW5,Mixer_3
+,Bit0,,,%IX10.0,Mixer_3
+,Bit1,,,%IX10.1,Mixer_3
+,Bit2,,,%IX10.2,Mixer_3
+,Bit3,,,%IX10.3,Mixer_3
+,Bit4,,,%IX10.4,Mixer_3
+,Bit5,,,%IX10.5,Mixer_3
+,Bit6,,,%IX10.6,Mixer_3
+,Bit7,,,%IX10.7,Mixer_3
+,Bit8,,,%IX11.0,Mixer_3
+,Bit9,,,%IX11.1,Mixer_3
+,Bit10,,,%IX11.2,Mixer_3
+,Bit11,,,%IX11.3,Mixer_3
+,Bit12,,,%IX11.4,Mixer_3
+,Bit13,,,%IX11.5,Mixer_3
+,Bit14,,,%IX11.6,Mixer_3
+,Bit15,,,%IX11.7,Mixer_3
+,SV SP W,,Trigger variable,%QX30.0,Mixer_3
+,SV SP W@1,,Write Single Register,%QW16,Mixer_3
+,SV SP W[0],,0x1001,%QW16,Mixer_3
+,Bit0@1,,,%QX32.0,Mixer_3
+,Bit1@1,,,%QX32.1,Mixer_3
+,Bit2@1,,,%QX32.2,Mixer_3
+,Bit3@1,,,%QX32.3,Mixer_3
+,Bit4@1,,,%QX32.4,Mixer_3
+,Bit5@1,,,%QX32.5,Mixer_3
+,Bit6@1,,,%QX32.6,Mixer_3
+,Bit7@1,,,%QX32.7,Mixer_3
+,Bit8@1,,,%QX33.0,Mixer_3
+,Bit9@1,,,%QX33.1,Mixer_3
+,Bit10@1,,,%QX33.2,Mixer_3
+,Bit11@1,,,%QX33.3,Mixer_3
+,Bit12@1,,,%QX33.4,Mixer_3
+,Bit13@1,,,%QX33.5,Mixer_3
+,Bit14@1,,,%QX33.6,Mixer_3
+,Bit15@1,,,%QX33.7,Mixer_3
+,Runmode Wire,,Trigger variable,%QX34.0,Mixer_3
+,Runmode Wire@1,,Write Single Coil,%QB35,Mixer_3
+,Runmode Wire[0],,Write Single Coil,%QB35,Mixer_3
+,Bit0@2,,0x0814,%QX35.0,Mixer_3
+,Bit1@2,,Write Single Coil,%QX35.1,Mixer_3
+,Bit2@2,,Write Single Coil,%QX35.2,Mixer_3
+,Bit3@2,,Write Single Coil,%QX35.3,Mixer_3
+,Bit4@2,,Write Single Coil,%QX35.4,Mixer_3
+,Bit5@2,,Write Single Coil,%QX35.5,Mixer_3
+,Bit6@2,,Write Single Coil,%QX35.6,Mixer_3
+,Bit7@2,,Write Single Coil,%QX35.7,Mixer_3

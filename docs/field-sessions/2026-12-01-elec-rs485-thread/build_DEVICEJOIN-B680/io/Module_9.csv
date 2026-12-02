@@ -1,0 +1,22 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%QB130,Module_9
+,Ch 1-8,,,%QB130,Module_9
+Application.POU1.call_statemachine.MV_4804_OUTPUT,Ch1,,,%QX130.0,Module_9
+Application.POU1.call_statemachine.MV_4805_OUTPUT,Ch2,,,%QX130.1,Module_9
+Application.POU1.call_statemachine.MV_4806_OUTPUT,Ch3,,,%QX130.2,Module_9
+Application.POU1.call_statemachine.MPV_4002_OUTPUT,Ch4,,,%QX130.3,Module_9
+,Ch5,,,%QX130.4,Module_9
+Application.POU1.call_statemachine.MPV_4102_OUTPUT,Ch6,,,%QX130.5,Module_9
+,Ch7,,,%QX130.6,Module_9
+,Ch8,,,%QX130.7,Module_9
+,Ch 9-16,,,%QB131,Module_9
+Application.POU1.call_statemachine.SV_4308_OUTPUT,Ch9,,,%QX131.0,Module_9
+Application.POU1.call_statemachine.SV_4316_OUTPUT,Ch10,,,%QX131.1,Module_9
+Application.POU1.call_statemachine.SV_4317_OUTPUT,Ch11,,,%QX131.2,Module_9
+Application.POU1.call_statemachine.SV_4319_OUTPUT,Ch12,,,%QX131.3,Module_9
+,Ch13,,,%QX131.4,Module_9
+Application.POU1.call_statemachine.SV_4340_OUTPUT,Ch14,,,%QX131.5,Module_9
+Application.POU1.call_statemachine.SV_4342_OUTPUT,Ch15,,,%QX131.6,Module_9
+Application.POU1.call_statemachine.SV_4343_OUTPUT,Ch16,,,%QX131.7,Module_9

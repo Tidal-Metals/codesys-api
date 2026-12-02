@@ -1,0 +1,21 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Temp Read,,Read Holding Registers,%IW9,VFD_3103_103
+,Temp Read[0],,0x0017,%IW9,VFD_3103_103
+,Bit0,,,%IX18.0,VFD_3103_103
+,Bit1,,,%IX18.1,VFD_3103_103
+,Bit2,,,%IX18.2,VFD_3103_103
+,Bit3,,,%IX18.3,VFD_3103_103
+,Bit4,,,%IX18.4,VFD_3103_103
+,Bit5,,,%IX18.5,VFD_3103_103
+,Bit6,,,%IX18.6,VFD_3103_103
+,Bit7,,,%IX18.7,VFD_3103_103
+,Bit8,,,%IX19.0,VFD_3103_103
+,Bit9,,,%IX19.1,VFD_3103_103
+,Bit10,,,%IX19.2,VFD_3103_103
+,Bit11,,,%IX19.3,VFD_3103_103
+,Bit12,,,%IX19.4,VFD_3103_103
+,Bit13,,,%IX19.5,VFD_3103_103
+,Bit14,,,%IX19.6,VFD_3103_103
+,Bit15,,,%IX19.7,VFD_3103_103

@@ -1,0 +1,1652 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+Application.POU1.call_statemachine.TE_4514_T_RAW,Temp Read,,Read Holding Registers,%IW12,ORPH
+,Temp Read[0],,0x0000,%IW12,ORPH
+,Bit0,,,%IX24.0,ORPH
+,Bit1,,,%IX24.1,ORPH
+,Bit2,,,%IX24.2,ORPH
+,Bit3,,,%IX24.3,ORPH
+,Bit4,,,%IX24.4,ORPH
+,Bit5,,,%IX24.5,ORPH
+,Bit6,,,%IX24.6,ORPH
+,Bit7,,,%IX24.7,ORPH
+,Bit8,,,%IX25.0,ORPH
+,Bit9,,,%IX25.1,ORPH
+,Bit10,,,%IX25.2,ORPH
+,Bit11,,,%IX25.3,ORPH
+,Bit12,,,%IX25.4,ORPH
+,Bit13,,,%IX25.5,ORPH
+,Bit14,,,%IX25.6,ORPH
+,Bit15,,,%IX25.7,ORPH
+Application.POU1.call_statemachine.AIT_4514_V_RAW,pH Read,,Read Holding Registers,%IW13,ORPH
+,pH Read[0],,0x0001,%IW13,ORPH
+,Bit0@1,,,%IX26.0,ORPH
+,Bit1@1,,,%IX26.1,ORPH
+,Bit2@1,,,%IX26.2,ORPH
+,Bit3@1,,,%IX26.3,ORPH
+,Bit4@1,,,%IX26.4,ORPH
+,Bit5@1,,,%IX26.5,ORPH
+,Bit6@1,,,%IX26.6,ORPH
+,Bit7@1,,,%IX26.7,ORPH
+,Bit8@1,,,%IX27.0,ORPH
+,Bit9@1,,,%IX27.1,ORPH
+,Bit10@1,,,%IX27.2,ORPH
+,Bit11@1,,,%IX27.3,ORPH
+,Bit12@1,,,%IX27.4,ORPH
+,Bit13@1,,,%IX27.5,ORPH
+,Bit14@1,,,%IX27.6,ORPH
+,Bit15@1,,,%IX27.7,ORPH
+Application.POU1.call_statemachine.AIT_4807_V_RAW,ORP_Val,,Read Holding Registers,%IW14,ORPH2
+,ORP_Val[0],,0x2008,%IW14,ORPH2
+,Bit0,,,%IX28.0,ORPH2
+,Bit1,,,%IX28.1,ORPH2
+,Bit2,,,%IX28.2,ORPH2
+,Bit3,,,%IX28.3,ORPH2
+,Bit4,,,%IX28.4,ORPH2
+,Bit5,,,%IX28.5,ORPH2
+,Bit6,,,%IX28.6,ORPH2
+,Bit7,,,%IX28.7,ORPH2
+,Bit8,,,%IX29.0,ORPH2
+,Bit9,,,%IX29.1,ORPH2
+,Bit10,,,%IX29.2,ORPH2
+,Bit11,,,%IX29.3,ORPH2
+,Bit12,,,%IX29.4,ORPH2
+,Bit13,,,%IX29.5,ORPH2
+,Bit14,,,%IX29.6,ORPH2
+,Bit15,,,%IX29.7,ORPH2
+,ORP_Val[1],,0x2009,%IW15,ORPH2
+,Bit0@1,,,%IX30.0,ORPH2
+,Bit1@1,,,%IX30.1,ORPH2
+,Bit2@1,,,%IX30.2,ORPH2
+,Bit3@1,,,%IX30.3,ORPH2
+,Bit4@1,,,%IX30.4,ORPH2
+,Bit5@1,,,%IX30.5,ORPH2
+,Bit6@1,,,%IX30.6,ORPH2
+,Bit7@1,,,%IX30.7,ORPH2
+,Bit8@1,,,%IX31.0,ORPH2
+,Bit9@1,,,%IX31.1,ORPH2
+,Bit10@1,,,%IX31.2,ORPH2
+,Bit11@1,,,%IX31.3,ORPH2
+,Bit12@1,,,%IX31.4,ORPH2
+,Bit13@1,,,%IX31.5,ORPH2
+,Bit14@1,,,%IX31.6,ORPH2
+,Bit15@1,,,%IX31.7,ORPH2
+Application.POU1.call_statemachine.TE_4807_T_RAW,ORP_Temp,,Read Holding Registers,%IW16,ORPH2
+,ORP_Temp[0],,0x2016,%IW16,ORPH2
+,Bit0@2,,,%IX32.0,ORPH2
+,Bit1@2,,,%IX32.1,ORPH2
+,Bit2@2,,,%IX32.2,ORPH2
+,Bit3@2,,,%IX32.3,ORPH2
+,Bit4@2,,,%IX32.4,ORPH2
+,Bit5@2,,,%IX32.5,ORPH2
+,Bit6@2,,,%IX32.6,ORPH2
+,Bit7@2,,,%IX32.7,ORPH2
+,Bit8@2,,,%IX33.0,ORPH2
+,Bit9@2,,,%IX33.1,ORPH2
+,Bit10@2,,,%IX33.2,ORPH2
+,Bit11@2,,,%IX33.3,ORPH2
+,Bit12@2,,,%IX33.4,ORPH2
+,Bit13@2,,,%IX33.5,ORPH2
+,Bit14@2,,,%IX33.6,ORPH2
+,Bit15@2,,,%IX33.7,ORPH2
+,ORP_Temp[1],,0x2017,%IW17,ORPH2
+,Bit0@3,,,%IX34.0,ORPH2
+,Bit1@3,,,%IX34.1,ORPH2
+,Bit2@3,,,%IX34.2,ORPH2
+,Bit3@3,,,%IX34.3,ORPH2
+,Bit4@3,,,%IX34.4,ORPH2
+,Bit5@3,,,%IX34.5,ORPH2
+,Bit6@3,,,%IX34.6,ORPH2
+,Bit7@3,,,%IX34.7,ORPH2
+,Bit8@3,,,%IX35.0,ORPH2
+,Bit9@3,,,%IX35.1,ORPH2
+,Bit10@3,,,%IX35.2,ORPH2
+,Bit11@3,,,%IX35.3,ORPH2
+,Bit12@3,,,%IX35.4,ORPH2
+,Bit13@3,,,%IX35.5,ORPH2
+,Bit14@3,,,%IX35.6,ORPH2
+,Bit15@3,,,%IX35.7,ORPH2
+Application.POU1.call_statemachine.AIT_4516_V_RAW,PH_Val,,Read Holding Registers,%IW18,ORPH2
+,PH_Val[0],,0x2026,%IW18,ORPH2
+,Bit0@4,,,%IX36.0,ORPH2
+,Bit1@4,,,%IX36.1,ORPH2
+,Bit2@4,,,%IX36.2,ORPH2
+,Bit3@4,,,%IX36.3,ORPH2
+,Bit4@4,,,%IX36.4,ORPH2
+,Bit5@4,,,%IX36.5,ORPH2
+,Bit6@4,,,%IX36.6,ORPH2
+,Bit7@4,,,%IX36.7,ORPH2
+,Bit8@4,,,%IX37.0,ORPH2
+,Bit9@4,,,%IX37.1,ORPH2
+,Bit10@4,,,%IX37.2,ORPH2
+,Bit11@4,,,%IX37.3,ORPH2
+,Bit12@4,,,%IX37.4,ORPH2
+,Bit13@4,,,%IX37.5,ORPH2
+,Bit14@4,,,%IX37.6,ORPH2
+,Bit15@4,,,%IX37.7,ORPH2
+,PH_Val[1],,0x2027,%IW19,ORPH2
+,Bit0@5,,,%IX38.0,ORPH2
+,Bit1@5,,,%IX38.1,ORPH2
+,Bit2@5,,,%IX38.2,ORPH2
+,Bit3@5,,,%IX38.3,ORPH2
+,Bit4@5,,,%IX38.4,ORPH2
+,Bit5@5,,,%IX38.5,ORPH2
+,Bit6@5,,,%IX38.6,ORPH2
+,Bit7@5,,,%IX38.7,ORPH2
+,Bit8@5,,,%IX39.0,ORPH2
+,Bit9@5,,,%IX39.1,ORPH2
+,Bit10@5,,,%IX39.2,ORPH2
+,Bit11@5,,,%IX39.3,ORPH2
+,Bit12@5,,,%IX39.4,ORPH2
+,Bit13@5,,,%IX39.5,ORPH2
+,Bit14@5,,,%IX39.6,ORPH2
+,Bit15@5,,,%IX39.7,ORPH2
+Application.POU1.call_statemachine.TE_4516_T_RAW,PH_Temp,,Read Holding Registers,%IW20,ORPH2
+,PH_Temp[0],,0x2034,%IW20,ORPH2
+,Bit0@6,,,%IX40.0,ORPH2
+,Bit1@6,,,%IX40.1,ORPH2
+,Bit2@6,,,%IX40.2,ORPH2
+,Bit3@6,,,%IX40.3,ORPH2
+,Bit4@6,,,%IX40.4,ORPH2
+,Bit5@6,,,%IX40.5,ORPH2
+,Bit6@6,,,%IX40.6,ORPH2
+,Bit7@6,,,%IX40.7,ORPH2
+,Bit8@6,,,%IX41.0,ORPH2
+,Bit9@6,,,%IX41.1,ORPH2
+,Bit10@6,,,%IX41.2,ORPH2
+,Bit11@6,,,%IX41.3,ORPH2
+,Bit12@6,,,%IX41.4,ORPH2
+,Bit13@6,,,%IX41.5,ORPH2
+,Bit14@6,,,%IX41.6,ORPH2
+,Bit15@6,,,%IX41.7,ORPH2
+,PH_Temp[1],,0x2035,%IW21,ORPH2
+,Bit0@7,,,%IX42.0,ORPH2
+,Bit1@7,,,%IX42.1,ORPH2
+,Bit2@7,,,%IX42.2,ORPH2
+,Bit3@7,,,%IX42.3,ORPH2
+,Bit4@7,,,%IX42.4,ORPH2
+,Bit5@7,,,%IX42.5,ORPH2
+,Bit6@7,,,%IX42.6,ORPH2
+,Bit7@7,,,%IX42.7,ORPH2
+,Bit8@7,,,%IX43.0,ORPH2
+,Bit9@7,,,%IX43.1,ORPH2
+,Bit10@7,,,%IX43.2,ORPH2
+,Bit11@7,,,%IX43.3,ORPH2
+,Bit12@7,,,%IX43.4,ORPH2
+,Bit13@7,,,%IX43.5,ORPH2
+,Bit14@7,,,%IX43.6,ORPH2
+,Bit15@7,,,%IX43.7,ORPH2
+Application.POU1.call_statemachine.AIT_4702_V_RAW,1,,Read Holding Registers,%IW22,GasMonitor
+,1[0],,0x0001,%IW22,GasMonitor
+,Bit0,,,%IX44.0,GasMonitor
+,Bit1,,,%IX44.1,GasMonitor
+,Bit2,,,%IX44.2,GasMonitor
+,Bit3,,,%IX44.3,GasMonitor
+,Bit4,,,%IX44.4,GasMonitor
+,Bit5,,,%IX44.5,GasMonitor
+,Bit6,,,%IX44.6,GasMonitor
+,Bit7,,,%IX44.7,GasMonitor
+,Bit8,,,%IX45.0,GasMonitor
+,Bit9,,,%IX45.1,GasMonitor
+,Bit10,,,%IX45.2,GasMonitor
+,Bit11,,,%IX45.3,GasMonitor
+,Bit12,,,%IX45.4,GasMonitor
+,Bit13,,,%IX45.5,GasMonitor
+,Bit14,,,%IX45.6,GasMonitor
+,Bit15,,,%IX45.7,GasMonitor
+Application.POU1.call_statemachine.AIT_4701_V_RAW,2,,Read Holding Registers,%IW23,GasMonitor
+,2[0],,0x0002,%IW23,GasMonitor
+,Bit0@1,,,%IX46.0,GasMonitor
+,Bit1@1,,,%IX46.1,GasMonitor
+,Bit2@1,,,%IX46.2,GasMonitor
+,Bit3@1,,,%IX46.3,GasMonitor
+,Bit4@1,,,%IX46.4,GasMonitor
+,Bit5@1,,,%IX46.5,GasMonitor
+,Bit6@1,,,%IX46.6,GasMonitor
+,Bit7@1,,,%IX46.7,GasMonitor
+,Bit8@1,,,%IX47.0,GasMonitor
+,Bit9@1,,,%IX47.1,GasMonitor
+,Bit10@1,,,%IX47.2,GasMonitor
+,Bit11@1,,,%IX47.3,GasMonitor
+,Bit12@1,,,%IX47.4,GasMonitor
+,Bit13@1,,,%IX47.5,GasMonitor
+,Bit14@1,,,%IX47.6,GasMonitor
+,Bit15@1,,,%IX47.7,GasMonitor
+Application.POU1.call_statemachine.AIT_4700_V_RAW,3,,Read Holding Registers,%IW24,GasMonitor
+,3[0],,0x0003,%IW24,GasMonitor
+,Bit0@2,,,%IX48.0,GasMonitor
+,Bit1@2,,,%IX48.1,GasMonitor
+,Bit2@2,,,%IX48.2,GasMonitor
+,Bit3@2,,,%IX48.3,GasMonitor
+,Bit4@2,,,%IX48.4,GasMonitor
+,Bit5@2,,,%IX48.5,GasMonitor
+,Bit6@2,,,%IX48.6,GasMonitor
+,Bit7@2,,,%IX48.7,GasMonitor
+,Bit8@2,,,%IX49.0,GasMonitor
+,Bit9@2,,,%IX49.1,GasMonitor
+,Bit10@2,,,%IX49.2,GasMonitor
+,Bit11@2,,,%IX49.3,GasMonitor
+,Bit12@2,,,%IX49.4,GasMonitor
+,Bit13@2,,,%IX49.5,GasMonitor
+,Bit14@2,,,%IX49.6,GasMonitor
+,Bit15@2,,,%IX49.7,GasMonitor
+Application.POU1.call_statemachine.AIT_4704_V_RAW,4,,Read Holding Registers,%IW25,GasMonitor
+,4[0],,0x0004,%IW25,GasMonitor
+,Bit0@3,,,%IX50.0,GasMonitor
+,Bit1@3,,,%IX50.1,GasMonitor
+,Bit2@3,,,%IX50.2,GasMonitor
+,Bit3@3,,,%IX50.3,GasMonitor
+,Bit4@3,,,%IX50.4,GasMonitor
+,Bit5@3,,,%IX50.5,GasMonitor
+,Bit6@3,,,%IX50.6,GasMonitor
+,Bit7@3,,,%IX50.7,GasMonitor
+,Bit8@3,,,%IX51.0,GasMonitor
+,Bit9@3,,,%IX51.1,GasMonitor
+,Bit10@3,,,%IX51.2,GasMonitor
+,Bit11@3,,,%IX51.3,GasMonitor
+,Bit12@3,,,%IX51.4,GasMonitor
+,Bit13@3,,,%IX51.5,GasMonitor
+,Bit14@3,,,%IX51.6,GasMonitor
+,Bit15@3,,,%IX51.7,GasMonitor
+,PPM1 Alarm H,,Read Holding Registers,%IW26,GasMonitor
+,PPM1 Alarm H[0],,0x0051,%IW26,GasMonitor
+,Bit0@4,,,%IX52.0,GasMonitor
+,Bit1@4,,,%IX52.1,GasMonitor
+,Bit2@4,,,%IX52.2,GasMonitor
+,Bit3@4,,,%IX52.3,GasMonitor
+,Bit4@4,,,%IX52.4,GasMonitor
+,Bit5@4,,,%IX52.5,GasMonitor
+,Bit6@4,,,%IX52.6,GasMonitor
+,Bit7@4,,,%IX52.7,GasMonitor
+,Bit8@4,,,%IX53.0,GasMonitor
+,Bit9@4,,,%IX53.1,GasMonitor
+,Bit10@4,,,%IX53.2,GasMonitor
+,Bit11@4,,,%IX53.3,GasMonitor
+,Bit12@4,,,%IX53.4,GasMonitor
+,Bit13@4,,,%IX53.5,GasMonitor
+,Bit14@4,,,%IX53.6,GasMonitor
+,Bit15@4,,,%IX53.7,GasMonitor
+,PPM2 Alarm H,,Read Holding Registers,%IW27,GasMonitor
+,PPM2 Alarm H[0],,0x0052,%IW27,GasMonitor
+,Bit0@5,,,%IX54.0,GasMonitor
+,Bit1@5,,,%IX54.1,GasMonitor
+,Bit2@5,,,%IX54.2,GasMonitor
+,Bit3@5,,,%IX54.3,GasMonitor
+,Bit4@5,,,%IX54.4,GasMonitor
+,Bit5@5,,,%IX54.5,GasMonitor
+,Bit6@5,,,%IX54.6,GasMonitor
+,Bit7@5,,,%IX54.7,GasMonitor
+,Bit8@5,,,%IX55.0,GasMonitor
+,Bit9@5,,,%IX55.1,GasMonitor
+,Bit10@5,,,%IX55.2,GasMonitor
+,Bit11@5,,,%IX55.3,GasMonitor
+,Bit12@5,,,%IX55.4,GasMonitor
+,Bit13@5,,,%IX55.5,GasMonitor
+,Bit14@5,,,%IX55.6,GasMonitor
+,Bit15@5,,,%IX55.7,GasMonitor
+,PPM3 Alarm H,,Read Holding Registers,%IW28,GasMonitor
+,PPM3 Alarm H[0],,0x0053,%IW28,GasMonitor
+,Bit0@6,,,%IX56.0,GasMonitor
+,Bit1@6,,,%IX56.1,GasMonitor
+,Bit2@6,,,%IX56.2,GasMonitor
+,Bit3@6,,,%IX56.3,GasMonitor
+,Bit4@6,,,%IX56.4,GasMonitor
+,Bit5@6,,,%IX56.5,GasMonitor
+,Bit6@6,,,%IX56.6,GasMonitor
+,Bit7@6,,,%IX56.7,GasMonitor
+,Bit8@6,,,%IX57.0,GasMonitor
+,Bit9@6,,,%IX57.1,GasMonitor
+,Bit10@6,,,%IX57.2,GasMonitor
+,Bit11@6,,,%IX57.3,GasMonitor
+,Bit12@6,,,%IX57.4,GasMonitor
+,Bit13@6,,,%IX57.5,GasMonitor
+,Bit14@6,,,%IX57.6,GasMonitor
+,Bit15@6,,,%IX57.7,GasMonitor
+,PPM4 Alarm H,,Read Holding Registers,%IW29,GasMonitor
+,PPM4 Alarm H[0],,0x0054,%IW29,GasMonitor
+,Bit0@7,,,%IX58.0,GasMonitor
+,Bit1@7,,,%IX58.1,GasMonitor
+,Bit2@7,,,%IX58.2,GasMonitor
+,Bit3@7,,,%IX58.3,GasMonitor
+,Bit4@7,,,%IX58.4,GasMonitor
+,Bit5@7,,,%IX58.5,GasMonitor
+,Bit6@7,,,%IX58.6,GasMonitor
+,Bit7@7,,,%IX58.7,GasMonitor
+,Bit8@7,,,%IX59.0,GasMonitor
+,Bit9@7,,,%IX59.1,GasMonitor
+,Bit10@7,,,%IX59.2,GasMonitor
+,Bit11@7,,,%IX59.3,GasMonitor
+,Bit12@7,,,%IX59.4,GasMonitor
+,Bit13@7,,,%IX59.5,GasMonitor
+,Bit14@7,,,%IX59.6,GasMonitor
+,Bit15@7,,,%IX59.7,GasMonitor
+,Temp Read,,Read Holding Registers,%IW30,PID1
+Application.POU1.call_statemachine.TE_4102_T_RAW,Temp Read[0],,0x1000,%IW30,PID1
+,Bit0,,,%IX60.0,PID1
+,Bit1,,,%IX60.1,PID1
+,Bit2,,,%IX60.2,PID1
+,Bit3,,,%IX60.3,PID1
+,Bit4,,,%IX60.4,PID1
+,Bit5,,,%IX60.5,PID1
+,Bit6,,,%IX60.6,PID1
+,Bit7,,,%IX60.7,PID1
+,Bit8,,,%IX61.0,PID1
+,Bit9,,,%IX61.1,PID1
+,Bit10,,,%IX61.2,PID1
+,Bit11,,,%IX61.3,PID1
+,Bit12,,,%IX61.4,PID1
+,Bit13,,,%IX61.5,PID1
+,Bit14,,,%IX61.6,PID1
+,Bit15,,,%IX61.7,PID1
+,SV SP R,,Read Holding Registers,%IW31,PID1
+,SV SP R[0],,0x1001,%IW31,PID1
+,Bit0@1,,,%IX62.0,PID1
+,Bit1@1,,,%IX62.1,PID1
+,Bit2@1,,,%IX62.2,PID1
+,Bit3@1,,,%IX62.3,PID1
+,Bit4@1,,,%IX62.4,PID1
+,Bit5@1,,,%IX62.5,PID1
+,Bit6@1,,,%IX62.6,PID1
+,Bit7@1,,,%IX62.7,PID1
+,Bit8@1,,,%IX63.0,PID1
+,Bit9@1,,,%IX63.1,PID1
+,Bit10@1,,,%IX63.2,PID1
+,Bit11@1,,,%IX63.3,PID1
+,Bit12@1,,,%IX63.4,PID1
+,Bit13@1,,,%IX63.5,PID1
+,Bit14@1,,,%IX63.6,PID1
+,Bit15@1,,,%IX63.7,PID1
+Application.POU1.call_statemachine.SP_4100_TRIGGER,SV SP W,,Trigger variable,%QX36.0,PID1
+,SV SP W@1,,Write Single Register,%QW19,PID1
+Application.POU1.call_statemachine.SP_4100_V_RAW,SV SP W[0],,0x1001,%QW19,PID1
+,Bit0@2,,,%QX38.0,PID1
+,Bit1@2,,,%QX38.1,PID1
+,Bit2@2,,,%QX38.2,PID1
+,Bit3@2,,,%QX38.3,PID1
+,Bit4@2,,,%QX38.4,PID1
+,Bit5@2,,,%QX38.5,PID1
+,Bit6@2,,,%QX38.6,PID1
+,Bit7@2,,,%QX38.7,PID1
+,Bit8@2,,,%QX39.0,PID1
+,Bit9@2,,,%QX39.1,PID1
+,Bit10@2,,,%QX39.2,PID1
+,Bit11@2,,,%QX39.3,PID1
+,Bit12@2,,,%QX39.4,PID1
+,Bit13@2,,,%QX39.5,PID1
+,Bit14@2,,,%QX39.6,PID1
+,Bit15@2,,,%QX39.7,PID1
+,AL SP R,,Read Holding Registers,%IW32,PID1
+,AL SP R[0],,0x1027,%IW32,PID1
+,Bit0@3,,,%IX64.0,PID1
+,Bit1@3,,,%IX64.1,PID1
+,Bit2@3,,,%IX64.2,PID1
+,Bit3@3,,,%IX64.3,PID1
+,Bit4@3,,,%IX64.4,PID1
+,Bit5@3,,,%IX64.5,PID1
+,Bit6@3,,,%IX64.6,PID1
+,Bit7@3,,,%IX64.7,PID1
+,Bit8@3,,,%IX65.0,PID1
+,Bit9@3,,,%IX65.1,PID1
+,Bit10@3,,,%IX65.2,PID1
+,Bit11@3,,,%IX65.3,PID1
+,Bit12@3,,,%IX65.4,PID1
+,Bit13@3,,,%IX65.5,PID1
+,Bit14@3,,,%IX65.6,PID1
+,Bit15@3,,,%IX65.7,PID1
+Application.POU1.call_statemachine.TE_4102_H_SP_TRIGGER,AL SP W,,Trigger variable,%QX40.0,PID1
+,AL SP W@1,,Write Single Register,%QW21,PID1
+Application.POU1.call_statemachine.TE_4102_H_SP_RAW,AL SP W[0],,0x1027,%QW21,PID1
+,Bit0@4,,,%QX42.0,PID1
+,Bit1@4,,,%QX42.1,PID1
+,Bit2@4,,,%QX42.2,PID1
+,Bit3@4,,,%QX42.3,PID1
+,Bit4@4,,,%QX42.4,PID1
+,Bit5@4,,,%QX42.5,PID1
+,Bit6@4,,,%QX42.6,PID1
+,Bit7@4,,,%QX42.7,PID1
+,Bit8@4,,,%QX43.0,PID1
+,Bit9@4,,,%QX43.1,PID1
+,Bit10@4,,,%QX43.2,PID1
+,Bit11@4,,,%QX43.3,PID1
+,Bit12@4,,,%QX43.4,PID1
+,Bit13@4,,,%QX43.5,PID1
+,Bit14@4,,,%QX43.6,PID1
+,Bit15@4,,,%QX43.7,PID1
+,Runmode_Read,,Read Coils,%IB66,PID1
+,Runmode_Read[0],,Read Coils,%IB66,PID1
+,Bit0@5,,0x0814,%IX66.0,PID1
+,Bit1@5,,Read Coils,%IX66.1,PID1
+,Bit2@5,,Read Coils,%IX66.2,PID1
+,Bit3@5,,Read Coils,%IX66.3,PID1
+,Bit4@5,,Read Coils,%IX66.4,PID1
+,Bit5@5,,Read Coils,%IX66.5,PID1
+,Bit6@5,,Read Coils,%IX66.6,PID1
+,Bit7@5,,Read Coils,%IX66.7,PID1
+Application.POU1.call_statemachine.TIC_4100_RUN_TRIGGER,Runmode_Write,,Trigger variable,%QX44.0,PID1
+,Runmode_Write@1,,Write Single Coil,%QB45,PID1
+,Runmode_Write[0],,Write Single Coil,%QB45,PID1
+Application.POU1.call_statemachine.TIC_4100,Bit0@6,,0x0814,%QX45.0,PID1
+,Bit1@6,,Write Single Coil,%QX45.1,PID1
+,Bit2@6,,Write Single Coil,%QX45.2,PID1
+,Bit3@6,,Write Single Coil,%QX45.3,PID1
+,Bit4@6,,Write Single Coil,%QX45.4,PID1
+,Bit5@6,,Write Single Coil,%QX45.5,PID1
+,Bit6@6,,Write Single Coil,%QX45.6,PID1
+,Bit7@6,,Write Single Coil,%QX45.7,PID1
+,Ctrl_Mode_Read,,Read Holding Registers,%IW34,PID1
+,Ctrl_Mode_Read[0],,0x1005,%IW34,PID1
+,Bit0@7,,,%IX68.0,PID1
+,Bit1@7,,,%IX68.1,PID1
+,Bit2@7,,,%IX68.2,PID1
+,Bit3@7,,,%IX68.3,PID1
+,Bit4@7,,,%IX68.4,PID1
+,Bit5@7,,,%IX68.5,PID1
+,Bit6@7,,,%IX68.6,PID1
+,Bit7@7,,,%IX68.7,PID1
+,Bit8@5,,,%IX69.0,PID1
+,Bit9@5,,,%IX69.1,PID1
+,Bit10@5,,,%IX69.2,PID1
+,Bit11@5,,,%IX69.3,PID1
+,Bit12@5,,,%IX69.4,PID1
+,Bit13@5,,,%IX69.5,PID1
+,Bit14@5,,,%IX69.6,PID1
+,Bit15@5,,,%IX69.7,PID1
+,Temp Read,,Read Holding Registers,%IW35,PID2
+Application.POU1.call_statemachine.TE_4112_T_RAW,Temp Read[0],,0x1000,%IW35,PID2
+,Bit0,,,%IX70.0,PID2
+,Bit1,,,%IX70.1,PID2
+,Bit2,,,%IX70.2,PID2
+,Bit3,,,%IX70.3,PID2
+,Bit4,,,%IX70.4,PID2
+,Bit5,,,%IX70.5,PID2
+,Bit6,,,%IX70.6,PID2
+,Bit7,,,%IX70.7,PID2
+,Bit8,,,%IX71.0,PID2
+,Bit9,,,%IX71.1,PID2
+,Bit10,,,%IX71.2,PID2
+,Bit11,,,%IX71.3,PID2
+,Bit12,,,%IX71.4,PID2
+,Bit13,,,%IX71.5,PID2
+,Bit14,,,%IX71.6,PID2
+,Bit15,,,%IX71.7,PID2
+,SV SP R,,Read Holding Registers,%IW36,PID2
+,SV SP R[0],,0x1001,%IW36,PID2
+,Bit0@1,,,%IX72.0,PID2
+,Bit1@1,,,%IX72.1,PID2
+,Bit2@1,,,%IX72.2,PID2
+,Bit3@1,,,%IX72.3,PID2
+,Bit4@1,,,%IX72.4,PID2
+,Bit5@1,,,%IX72.5,PID2
+,Bit6@1,,,%IX72.6,PID2
+,Bit7@1,,,%IX72.7,PID2
+,Bit8@1,,,%IX73.0,PID2
+,Bit9@1,,,%IX73.1,PID2
+,Bit10@1,,,%IX73.2,PID2
+,Bit11@1,,,%IX73.3,PID2
+,Bit12@1,,,%IX73.4,PID2
+,Bit13@1,,,%IX73.5,PID2
+,Bit14@1,,,%IX73.6,PID2
+,Bit15@1,,,%IX73.7,PID2
+Application.POU1.call_statemachine.SP_4111_TRIGGER,SV SP W,,Trigger variable,%QX46.0,PID2
+,SV SP W@1,,Write Single Register,%QW24,PID2
+Application.POU1.call_statemachine.SP_4111_V_RAW,SV SP W[0],,0x1001,%QW24,PID2
+,Bit0@2,,,%QX48.0,PID2
+,Bit1@2,,,%QX48.1,PID2
+,Bit2@2,,,%QX48.2,PID2
+,Bit3@2,,,%QX48.3,PID2
+,Bit4@2,,,%QX48.4,PID2
+,Bit5@2,,,%QX48.5,PID2
+,Bit6@2,,,%QX48.6,PID2
+,Bit7@2,,,%QX48.7,PID2
+,Bit8@2,,,%QX49.0,PID2
+,Bit9@2,,,%QX49.1,PID2
+,Bit10@2,,,%QX49.2,PID2
+,Bit11@2,,,%QX49.3,PID2
+,Bit12@2,,,%QX49.4,PID2
+,Bit13@2,,,%QX49.5,PID2
+,Bit14@2,,,%QX49.6,PID2
+,Bit15@2,,,%QX49.7,PID2
+,AL SP R,,Read Holding Registers,%IW37,PID2
+,AL SP R[0],,0x1027,%IW37,PID2
+,Bit0@3,,,%IX74.0,PID2
+,Bit1@3,,,%IX74.1,PID2
+,Bit2@3,,,%IX74.2,PID2
+,Bit3@3,,,%IX74.3,PID2
+,Bit4@3,,,%IX74.4,PID2
+,Bit5@3,,,%IX74.5,PID2
+,Bit6@3,,,%IX74.6,PID2
+,Bit7@3,,,%IX74.7,PID2
+,Bit8@3,,,%IX75.0,PID2
+,Bit9@3,,,%IX75.1,PID2
+,Bit10@3,,,%IX75.2,PID2
+,Bit11@3,,,%IX75.3,PID2
+,Bit12@3,,,%IX75.4,PID2
+,Bit13@3,,,%IX75.5,PID2
+,Bit14@3,,,%IX75.6,PID2
+,Bit15@3,,,%IX75.7,PID2
+Application.POU1.call_statemachine.TE_4112_H_SP_TRIGGER,AL SP W,,Trigger variable,%QX50.0,PID2
+,AL SP W@1,,Write Single Register,%QW26,PID2
+Application.POU1.call_statemachine.TE_4112_H_SP_RAW,AL SP W[0],,0x1027,%QW26,PID2
+,Bit0@4,,,%QX52.0,PID2
+,Bit1@4,,,%QX52.1,PID2
+,Bit2@4,,,%QX52.2,PID2
+,Bit3@4,,,%QX52.3,PID2
+,Bit4@4,,,%QX52.4,PID2
+,Bit5@4,,,%QX52.5,PID2
+,Bit6@4,,,%QX52.6,PID2
+,Bit7@4,,,%QX52.7,PID2
+,Bit8@4,,,%QX53.0,PID2
+,Bit9@4,,,%QX53.1,PID2
+,Bit10@4,,,%QX53.2,PID2
+,Bit11@4,,,%QX53.3,PID2
+,Bit12@4,,,%QX53.4,PID2
+,Bit13@4,,,%QX53.5,PID2
+,Bit14@4,,,%QX53.6,PID2
+,Bit15@4,,,%QX53.7,PID2
+,Runmode_Read,,Read Coils,%IB76,PID2
+,Runmode_Read[0],,Read Coils,%IB76,PID2
+,Bit0@5,,0x0814,%IX76.0,PID2
+,Bit1@5,,Read Coils,%IX76.1,PID2
+,Bit2@5,,Read Coils,%IX76.2,PID2
+,Bit3@5,,Read Coils,%IX76.3,PID2
+,Bit4@5,,Read Coils,%IX76.4,PID2
+,Bit5@5,,Read Coils,%IX76.5,PID2
+,Bit6@5,,Read Coils,%IX76.6,PID2
+,Bit7@5,,Read Coils,%IX76.7,PID2
+Application.POU1.call_statemachine.TIC_4111_RUN_TRIGGER,Runmode_Write,,Trigger variable,%QX54.0,PID2
+,Runmode_Write@1,,Write Single Coil,%QB55,PID2
+,Runmode_Write[0],,Write Single Coil,%QB55,PID2
+Application.POU1.call_statemachine.TIC_4111,Bit0@6,,0x0814,%QX55.0,PID2
+,Bit1@6,,Write Single Coil,%QX55.1,PID2
+,Bit2@6,,Write Single Coil,%QX55.2,PID2
+,Bit3@6,,Write Single Coil,%QX55.3,PID2
+,Bit4@6,,Write Single Coil,%QX55.4,PID2
+,Bit5@6,,Write Single Coil,%QX55.5,PID2
+,Bit6@6,,Write Single Coil,%QX55.6,PID2
+,Bit7@6,,Write Single Coil,%QX55.7,PID2
+,Ctrl_Mode_Read,,Read Holding Registers,%IW39,PID2
+,Ctrl_Mode_Read[0],,0x1005,%IW39,PID2
+,Bit0@7,,,%IX78.0,PID2
+,Bit1@7,,,%IX78.1,PID2
+,Bit2@7,,,%IX78.2,PID2
+,Bit3@7,,,%IX78.3,PID2
+,Bit4@7,,,%IX78.4,PID2
+,Bit5@7,,,%IX78.5,PID2
+,Bit6@7,,,%IX78.6,PID2
+,Bit7@7,,,%IX78.7,PID2
+,Bit8@5,,,%IX79.0,PID2
+,Bit9@5,,,%IX79.1,PID2
+,Bit10@5,,,%IX79.2,PID2
+,Bit11@5,,,%IX79.3,PID2
+,Bit12@5,,,%IX79.4,PID2
+,Bit13@5,,,%IX79.5,PID2
+,Bit14@5,,,%IX79.6,PID2
+,Bit15@5,,,%IX79.7,PID2
+,Temp Read,,Read Holding Registers,%IW40,PID3
+Application.POU1.call_statemachine.TE_4204_T_RAW,Temp Read[0],,0x1000,%IW40,PID3
+,Bit0,,,%IX80.0,PID3
+,Bit1,,,%IX80.1,PID3
+,Bit2,,,%IX80.2,PID3
+,Bit3,,,%IX80.3,PID3
+,Bit4,,,%IX80.4,PID3
+,Bit5,,,%IX80.5,PID3
+,Bit6,,,%IX80.6,PID3
+,Bit7,,,%IX80.7,PID3
+,Bit8,,,%IX81.0,PID3
+,Bit9,,,%IX81.1,PID3
+,Bit10,,,%IX81.2,PID3
+,Bit11,,,%IX81.3,PID3
+,Bit12,,,%IX81.4,PID3
+,Bit13,,,%IX81.5,PID3
+,Bit14,,,%IX81.6,PID3
+,Bit15,,,%IX81.7,PID3
+,SV SP R,,Read Holding Registers,%IW41,PID3
+,SV SP R[0],,0x1001,%IW41,PID3
+,Bit0@1,,,%IX82.0,PID3
+,Bit1@1,,,%IX82.1,PID3
+,Bit2@1,,,%IX82.2,PID3
+,Bit3@1,,,%IX82.3,PID3
+,Bit4@1,,,%IX82.4,PID3
+,Bit5@1,,,%IX82.5,PID3
+,Bit6@1,,,%IX82.6,PID3
+,Bit7@1,,,%IX82.7,PID3
+,Bit8@1,,,%IX83.0,PID3
+,Bit9@1,,,%IX83.1,PID3
+,Bit10@1,,,%IX83.2,PID3
+,Bit11@1,,,%IX83.3,PID3
+,Bit12@1,,,%IX83.4,PID3
+,Bit13@1,,,%IX83.5,PID3
+,Bit14@1,,,%IX83.6,PID3
+,Bit15@1,,,%IX83.7,PID3
+Application.POU1.call_statemachine.SP_4200_TRIGGER,SV SP W,,Trigger variable,%QX56.0,PID3
+,SV SP W@1,,Write Single Register,%QW29,PID3
+Application.POU1.call_statemachine.SP_4200_V_RAW,SV SP W[0],,0x1001,%QW29,PID3
+,Bit0@2,,,%QX58.0,PID3
+,Bit1@2,,,%QX58.1,PID3
+,Bit2@2,,,%QX58.2,PID3
+,Bit3@2,,,%QX58.3,PID3
+,Bit4@2,,,%QX58.4,PID3
+,Bit5@2,,,%QX58.5,PID3
+,Bit6@2,,,%QX58.6,PID3
+,Bit7@2,,,%QX58.7,PID3
+,Bit8@2,,,%QX59.0,PID3
+,Bit9@2,,,%QX59.1,PID3
+,Bit10@2,,,%QX59.2,PID3
+,Bit11@2,,,%QX59.3,PID3
+,Bit12@2,,,%QX59.4,PID3
+,Bit13@2,,,%QX59.5,PID3
+,Bit14@2,,,%QX59.6,PID3
+,Bit15@2,,,%QX59.7,PID3
+,AL SP R,,Read Holding Registers,%IW42,PID3
+,AL SP R[0],,0x1027,%IW42,PID3
+,Bit0@3,,,%IX84.0,PID3
+,Bit1@3,,,%IX84.1,PID3
+,Bit2@3,,,%IX84.2,PID3
+,Bit3@3,,,%IX84.3,PID3
+,Bit4@3,,,%IX84.4,PID3
+,Bit5@3,,,%IX84.5,PID3
+,Bit6@3,,,%IX84.6,PID3
+,Bit7@3,,,%IX84.7,PID3
+,Bit8@3,,,%IX85.0,PID3
+,Bit9@3,,,%IX85.1,PID3
+,Bit10@3,,,%IX85.2,PID3
+,Bit11@3,,,%IX85.3,PID3
+,Bit12@3,,,%IX85.4,PID3
+,Bit13@3,,,%IX85.5,PID3
+,Bit14@3,,,%IX85.6,PID3
+,Bit15@3,,,%IX85.7,PID3
+Application.POU1.call_statemachine.TE_4204_H_SP_TRIGGER,AL SP W,,Trigger variable,%QX60.0,PID3
+,AL SP W@1,,Write Single Register,%QW31,PID3
+Application.POU1.call_statemachine.TE_4204_H_SP_RAW,AL SP W[0],,0x1027,%QW31,PID3
+,Bit0@4,,,%QX62.0,PID3
+,Bit1@4,,,%QX62.1,PID3
+,Bit2@4,,,%QX62.2,PID3
+,Bit3@4,,,%QX62.3,PID3
+,Bit4@4,,,%QX62.4,PID3
+,Bit5@4,,,%QX62.5,PID3
+,Bit6@4,,,%QX62.6,PID3
+,Bit7@4,,,%QX62.7,PID3
+,Bit8@4,,,%QX63.0,PID3
+,Bit9@4,,,%QX63.1,PID3
+,Bit10@4,,,%QX63.2,PID3
+,Bit11@4,,,%QX63.3,PID3
+,Bit12@4,,,%QX63.4,PID3
+,Bit13@4,,,%QX63.5,PID3
+,Bit14@4,,,%QX63.6,PID3
+,Bit15@4,,,%QX63.7,PID3
+,Runmode_Read,,Read Coils,%IB86,PID3
+,Runmode_Read[0],,Read Coils,%IB86,PID3
+,Bit0@5,,0x0814,%IX86.0,PID3
+,Bit1@5,,Read Coils,%IX86.1,PID3
+,Bit2@5,,Read Coils,%IX86.2,PID3
+,Bit3@5,,Read Coils,%IX86.3,PID3
+,Bit4@5,,Read Coils,%IX86.4,PID3
+,Bit5@5,,Read Coils,%IX86.5,PID3
+,Bit6@5,,Read Coils,%IX86.6,PID3
+,Bit7@5,,Read Coils,%IX86.7,PID3
+Application.POU1.call_statemachine.TIC_4200_RUN_TRIGGER,Runmode_Write,,Trigger variable,%QX64.0,PID3
+,Runmode_Write@1,,Write Single Coil,%QB65,PID3
+,Runmode_Write[0],,Write Single Coil,%QB65,PID3
+Application.POU1.call_statemachine.TIC_4200,Bit0@6,,0x0814,%QX65.0,PID3
+,Bit1@6,,Write Single Coil,%QX65.1,PID3
+,Bit2@6,,Write Single Coil,%QX65.2,PID3
+,Bit3@6,,Write Single Coil,%QX65.3,PID3
+,Bit4@6,,Write Single Coil,%QX65.4,PID3
+,Bit5@6,,Write Single Coil,%QX65.5,PID3
+,Bit6@6,,Write Single Coil,%QX65.6,PID3
+,Bit7@6,,Write Single Coil,%QX65.7,PID3
+,Ctrl_Mode_Read,,Read Holding Registers,%IW44,PID3
+,Ctrl_Mode_Read[0],,0x1005,%IW44,PID3
+,Bit0@7,,,%IX88.0,PID3
+,Bit1@7,,,%IX88.1,PID3
+,Bit2@7,,,%IX88.2,PID3
+,Bit3@7,,,%IX88.3,PID3
+,Bit4@7,,,%IX88.4,PID3
+,Bit5@7,,,%IX88.5,PID3
+,Bit6@7,,,%IX88.6,PID3
+,Bit7@7,,,%IX88.7,PID3
+,Bit8@5,,,%IX89.0,PID3
+,Bit9@5,,,%IX89.1,PID3
+,Bit10@5,,,%IX89.2,PID3
+,Bit11@5,,,%IX89.3,PID3
+,Bit12@5,,,%IX89.4,PID3
+,Bit13@5,,,%IX89.5,PID3
+,Bit14@5,,,%IX89.6,PID3
+,Bit15@5,,,%IX89.7,PID3
+,Temp Read,,Read Holding Registers,%IW45,PID4
+Application.POU1.call_statemachine.TE_4012_T_RAW,Temp Read[0],,0x1000,%IW45,PID4
+,Bit0,,,%IX90.0,PID4
+,Bit1,,,%IX90.1,PID4
+,Bit2,,,%IX90.2,PID4
+,Bit3,,,%IX90.3,PID4
+,Bit4,,,%IX90.4,PID4
+,Bit5,,,%IX90.5,PID4
+,Bit6,,,%IX90.6,PID4
+,Bit7,,,%IX90.7,PID4
+,Bit8,,,%IX91.0,PID4
+,Bit9,,,%IX91.1,PID4
+,Bit10,,,%IX91.2,PID4
+,Bit11,,,%IX91.3,PID4
+,Bit12,,,%IX91.4,PID4
+,Bit13,,,%IX91.5,PID4
+,Bit14,,,%IX91.6,PID4
+,Bit15,,,%IX91.7,PID4
+,SV SP R,,Read Holding Registers,%IW46,PID4
+,SV SP R[0],,0x1001,%IW46,PID4
+,Bit0@1,,,%IX92.0,PID4
+,Bit1@1,,,%IX92.1,PID4
+,Bit2@1,,,%IX92.2,PID4
+,Bit3@1,,,%IX92.3,PID4
+,Bit4@1,,,%IX92.4,PID4
+,Bit5@1,,,%IX92.5,PID4
+,Bit6@1,,,%IX92.6,PID4
+,Bit7@1,,,%IX92.7,PID4
+,Bit8@1,,,%IX93.0,PID4
+,Bit9@1,,,%IX93.1,PID4
+,Bit10@1,,,%IX93.2,PID4
+,Bit11@1,,,%IX93.3,PID4
+,Bit12@1,,,%IX93.4,PID4
+,Bit13@1,,,%IX93.5,PID4
+,Bit14@1,,,%IX93.6,PID4
+,Bit15@1,,,%IX93.7,PID4
+Application.POU1.call_statemachine.SP_4011_TRIGGER,SV SP W,,Trigger variable,%QX66.0,PID4
+,SV SP W@1,,Write Single Register,%QW34,PID4
+Application.POU1.call_statemachine.SP_4011_V_RAW,SV SP W[0],,0x1001,%QW34,PID4
+,Bit0@2,,,%QX68.0,PID4
+,Bit1@2,,,%QX68.1,PID4
+,Bit2@2,,,%QX68.2,PID4
+,Bit3@2,,,%QX68.3,PID4
+,Bit4@2,,,%QX68.4,PID4
+,Bit5@2,,,%QX68.5,PID4
+,Bit6@2,,,%QX68.6,PID4
+,Bit7@2,,,%QX68.7,PID4
+,Bit8@2,,,%QX69.0,PID4
+,Bit9@2,,,%QX69.1,PID4
+,Bit10@2,,,%QX69.2,PID4
+,Bit11@2,,,%QX69.3,PID4
+,Bit12@2,,,%QX69.4,PID4
+,Bit13@2,,,%QX69.5,PID4
+,Bit14@2,,,%QX69.6,PID4
+,Bit15@2,,,%QX69.7,PID4
+,AL SP R,,Read Holding Registers,%IW47,PID4
+,AL SP R[0],,0x1027,%IW47,PID4
+,Bit0@3,,,%IX94.0,PID4
+,Bit1@3,,,%IX94.1,PID4
+,Bit2@3,,,%IX94.2,PID4
+,Bit3@3,,,%IX94.3,PID4
+,Bit4@3,,,%IX94.4,PID4
+,Bit5@3,,,%IX94.5,PID4
+,Bit6@3,,,%IX94.6,PID4
+,Bit7@3,,,%IX94.7,PID4
+,Bit8@3,,,%IX95.0,PID4
+,Bit9@3,,,%IX95.1,PID4
+,Bit10@3,,,%IX95.2,PID4
+,Bit11@3,,,%IX95.3,PID4
+,Bit12@3,,,%IX95.4,PID4
+,Bit13@3,,,%IX95.5,PID4
+,Bit14@3,,,%IX95.6,PID4
+,Bit15@3,,,%IX95.7,PID4
+Application.POU1.call_statemachine.TE_4012_H_SP_TRIGGER,AL SP W,,Trigger variable,%QX70.0,PID4
+,AL SP W@1,,Write Single Register,%QW36,PID4
+Application.POU1.call_statemachine.TE_4012_H_SP_RAW,AL SP W[0],,0x1027,%QW36,PID4
+,Bit0@4,,,%QX72.0,PID4
+,Bit1@4,,,%QX72.1,PID4
+,Bit2@4,,,%QX72.2,PID4
+,Bit3@4,,,%QX72.3,PID4
+,Bit4@4,,,%QX72.4,PID4
+,Bit5@4,,,%QX72.5,PID4
+,Bit6@4,,,%QX72.6,PID4
+,Bit7@4,,,%QX72.7,PID4
+,Bit8@4,,,%QX73.0,PID4
+,Bit9@4,,,%QX73.1,PID4
+,Bit10@4,,,%QX73.2,PID4
+,Bit11@4,,,%QX73.3,PID4
+,Bit12@4,,,%QX73.4,PID4
+,Bit13@4,,,%QX73.5,PID4
+,Bit14@4,,,%QX73.6,PID4
+,Bit15@4,,,%QX73.7,PID4
+,Runmode_Read,,Read Coils,%IB96,PID4
+,Runmode_Read[0],,Read Coils,%IB96,PID4
+,Bit0@5,,0x0814,%IX96.0,PID4
+,Bit1@5,,Read Coils,%IX96.1,PID4
+,Bit2@5,,Read Coils,%IX96.2,PID4
+,Bit3@5,,Read Coils,%IX96.3,PID4
+,Bit4@5,,Read Coils,%IX96.4,PID4
+,Bit5@5,,Read Coils,%IX96.5,PID4
+,Bit6@5,,Read Coils,%IX96.6,PID4
+,Bit7@5,,Read Coils,%IX96.7,PID4
+Application.POU1.call_statemachine.TIC_4011_RUN_TRIGGER,Runmode_Write,,Trigger variable,%QX74.0,PID4
+,Runmode_Write@1,,Write Single Coil,%QB75,PID4
+,Runmode_Write[0],,Write Single Coil,%QB75,PID4
+Application.POU1.call_statemachine.TIC_4011,Bit0@6,,0x0814,%QX75.0,PID4
+,Bit1@6,,Write Single Coil,%QX75.1,PID4
+,Bit2@6,,Write Single Coil,%QX75.2,PID4
+,Bit3@6,,Write Single Coil,%QX75.3,PID4
+,Bit4@6,,Write Single Coil,%QX75.4,PID4
+,Bit5@6,,Write Single Coil,%QX75.5,PID4
+,Bit6@6,,Write Single Coil,%QX75.6,PID4
+,Bit7@6,,Write Single Coil,%QX75.7,PID4
+,Ctrl_Mode_Read,,Read Holding Registers,%IW49,PID4
+,Ctrl_Mode_Read[0],,0x1005,%IW49,PID4
+,Bit0@7,,,%IX98.0,PID4
+,Bit1@7,,,%IX98.1,PID4
+,Bit2@7,,,%IX98.2,PID4
+,Bit3@7,,,%IX98.3,PID4
+,Bit4@7,,,%IX98.4,PID4
+,Bit5@7,,,%IX98.5,PID4
+,Bit6@7,,,%IX98.6,PID4
+,Bit7@7,,,%IX98.7,PID4
+,Bit8@5,,,%IX99.0,PID4
+,Bit9@5,,,%IX99.1,PID4
+,Bit10@5,,,%IX99.2,PID4
+,Bit11@5,,,%IX99.3,PID4
+,Bit12@5,,,%IX99.4,PID4
+,Bit13@5,,,%IX99.5,PID4
+,Bit14@5,,,%IX99.6,PID4
+,Bit15@5,,,%IX99.7,PID4
+,Temp Read,,Read Holding Registers,%IW50,PID5
+Application.POU1.call_statemachine.TE_4011_T_RAW,Temp Read[0],,0x1000,%IW50,PID5
+,Bit0,,,%IX100.0,PID5
+,Bit1,,,%IX100.1,PID5
+,Bit2,,,%IX100.2,PID5
+,Bit3,,,%IX100.3,PID5
+,Bit4,,,%IX100.4,PID5
+,Bit5,,,%IX100.5,PID5
+,Bit6,,,%IX100.6,PID5
+,Bit7,,,%IX100.7,PID5
+,Bit8,,,%IX101.0,PID5
+,Bit9,,,%IX101.1,PID5
+,Bit10,,,%IX101.2,PID5
+,Bit11,,,%IX101.3,PID5
+,Bit12,,,%IX101.4,PID5
+,Bit13,,,%IX101.5,PID5
+,Bit14,,,%IX101.6,PID5
+,Bit15,,,%IX101.7,PID5
+,SV SP R,,Read Holding Registers,%IW51,PID5
+,SV SP R[0],,0x1001,%IW51,PID5
+,Bit0@1,,,%IX102.0,PID5
+,Bit1@1,,,%IX102.1,PID5
+,Bit2@1,,,%IX102.2,PID5
+,Bit3@1,,,%IX102.3,PID5
+,Bit4@1,,,%IX102.4,PID5
+,Bit5@1,,,%IX102.5,PID5
+,Bit6@1,,,%IX102.6,PID5
+,Bit7@1,,,%IX102.7,PID5
+,Bit8@1,,,%IX103.0,PID5
+,Bit9@1,,,%IX103.1,PID5
+,Bit10@1,,,%IX103.2,PID5
+,Bit11@1,,,%IX103.3,PID5
+,Bit12@1,,,%IX103.4,PID5
+,Bit13@1,,,%IX103.5,PID5
+,Bit14@1,,,%IX103.6,PID5
+,Bit15@1,,,%IX103.7,PID5
+Application.POU1.call_statemachine.SP_4010_TRIGGER,SV SP W,,Trigger variable,%QX76.0,PID5
+,SV SP W@1,,Write Single Register,%QW39,PID5
+Application.POU1.call_statemachine.SP_4010_V_RAW,SV SP W[0],,0x1001,%QW39,PID5
+,Bit0@2,,,%QX78.0,PID5
+,Bit1@2,,,%QX78.1,PID5
+,Bit2@2,,,%QX78.2,PID5
+,Bit3@2,,,%QX78.3,PID5
+,Bit4@2,,,%QX78.4,PID5
+,Bit5@2,,,%QX78.5,PID5
+,Bit6@2,,,%QX78.6,PID5
+,Bit7@2,,,%QX78.7,PID5
+,Bit8@2,,,%QX79.0,PID5
+,Bit9@2,,,%QX79.1,PID5
+,Bit10@2,,,%QX79.2,PID5
+,Bit11@2,,,%QX79.3,PID5
+,Bit12@2,,,%QX79.4,PID5
+,Bit13@2,,,%QX79.5,PID5
+,Bit14@2,,,%QX79.6,PID5
+,Bit15@2,,,%QX79.7,PID5
+,AL SP R,,Read Holding Registers,%IW52,PID5
+,AL SP R[0],,0x1027,%IW52,PID5
+,Bit0@3,,,%IX104.0,PID5
+,Bit1@3,,,%IX104.1,PID5
+,Bit2@3,,,%IX104.2,PID5
+,Bit3@3,,,%IX104.3,PID5
+,Bit4@3,,,%IX104.4,PID5
+,Bit5@3,,,%IX104.5,PID5
+,Bit6@3,,,%IX104.6,PID5
+,Bit7@3,,,%IX104.7,PID5
+,Bit8@3,,,%IX105.0,PID5
+,Bit9@3,,,%IX105.1,PID5
+,Bit10@3,,,%IX105.2,PID5
+,Bit11@3,,,%IX105.3,PID5
+,Bit12@3,,,%IX105.4,PID5
+,Bit13@3,,,%IX105.5,PID5
+,Bit14@3,,,%IX105.6,PID5
+,Bit15@3,,,%IX105.7,PID5
+Application.POU1.call_statemachine.TE_4011_H_SP_TRIGGER,AL SP W,,Trigger variable,%QX80.0,PID5
+,AL SP W@1,,Write Single Register,%QW41,PID5
+Application.POU1.call_statemachine.TE_4011_H_SP_RAW,AL SP W[0],,0x1027,%QW41,PID5
+,Bit0@4,,,%QX82.0,PID5
+,Bit1@4,,,%QX82.1,PID5
+,Bit2@4,,,%QX82.2,PID5
+,Bit3@4,,,%QX82.3,PID5
+,Bit4@4,,,%QX82.4,PID5
+,Bit5@4,,,%QX82.5,PID5
+,Bit6@4,,,%QX82.6,PID5
+,Bit7@4,,,%QX82.7,PID5
+,Bit8@4,,,%QX83.0,PID5
+,Bit9@4,,,%QX83.1,PID5
+,Bit10@4,,,%QX83.2,PID5
+,Bit11@4,,,%QX83.3,PID5
+,Bit12@4,,,%QX83.4,PID5
+,Bit13@4,,,%QX83.5,PID5
+,Bit14@4,,,%QX83.6,PID5
+,Bit15@4,,,%QX83.7,PID5
+,Runmode_Read,,Read Coils,%IB106,PID5
+,Runmode_Read[0],,Read Coils,%IB106,PID5
+,Bit0@5,,0x0814,%IX106.0,PID5
+,Bit1@5,,Read Coils,%IX106.1,PID5
+,Bit2@5,,Read Coils,%IX106.2,PID5
+,Bit3@5,,Read Coils,%IX106.3,PID5
+,Bit4@5,,Read Coils,%IX106.4,PID5
+,Bit5@5,,Read Coils,%IX106.5,PID5
+,Bit6@5,,Read Coils,%IX106.6,PID5
+,Bit7@5,,Read Coils,%IX106.7,PID5
+Application.POU1.call_statemachine.TIC_4010_RUN_TRIGGER,Runmode_Write,,Trigger variable,%QX84.0,PID5
+,Runmode_Write@1,,Write Single Coil,%QB85,PID5
+,Runmode_Write[0],,Write Single Coil,%QB85,PID5
+Application.POU1.call_statemachine.TIC_4010,Bit0@6,,0x0814,%QX85.0,PID5
+,Bit1@6,,Write Single Coil,%QX85.1,PID5
+,Bit2@6,,Write Single Coil,%QX85.2,PID5
+,Bit3@6,,Write Single Coil,%QX85.3,PID5
+,Bit4@6,,Write Single Coil,%QX85.4,PID5
+,Bit5@6,,Write Single Coil,%QX85.5,PID5
+,Bit6@6,,Write Single Coil,%QX85.6,PID5
+,Bit7@6,,Write Single Coil,%QX85.7,PID5
+,Ctrl_Mode_Read,,Read Holding Registers,%IW54,PID5
+,Ctrl_Mode_Read[0],,0x1005,%IW54,PID5
+,Bit0@7,,,%IX108.0,PID5
+,Bit1@7,,,%IX108.1,PID5
+,Bit2@7,,,%IX108.2,PID5
+,Bit3@7,,,%IX108.3,PID5
+,Bit4@7,,,%IX108.4,PID5
+,Bit5@7,,,%IX108.5,PID5
+,Bit6@7,,,%IX108.6,PID5
+,Bit7@7,,,%IX108.7,PID5
+,Bit8@5,,,%IX109.0,PID5
+,Bit9@5,,,%IX109.1,PID5
+,Bit10@5,,,%IX109.2,PID5
+,Bit11@5,,,%IX109.3,PID5
+,Bit12@5,,,%IX109.4,PID5
+,Bit13@5,,,%IX109.5,PID5
+,Bit14@5,,,%IX109.6,PID5
+,Bit15@5,,,%IX109.7,PID5
+,Temp Read,,Read Holding Registers,%IW55,PID6
+,Temp Read[0],,0x1000,%IW55,PID6
+,Bit0,,,%IX110.0,PID6
+,Bit1,,,%IX110.1,PID6
+,Bit2,,,%IX110.2,PID6
+,Bit3,,,%IX110.3,PID6
+,Bit4,,,%IX110.4,PID6
+,Bit5,,,%IX110.5,PID6
+,Bit6,,,%IX110.6,PID6
+,Bit7,,,%IX110.7,PID6
+,Bit8,,,%IX111.0,PID6
+,Bit9,,,%IX111.1,PID6
+,Bit10,,,%IX111.2,PID6
+,Bit11,,,%IX111.3,PID6
+,Bit12,,,%IX111.4,PID6
+,Bit13,,,%IX111.5,PID6
+,Bit14,,,%IX111.6,PID6
+,Bit15,,,%IX111.7,PID6
+,SV SP R,,Read Holding Registers,%IW56,PID6
+,SV SP R[0],,0x1001,%IW56,PID6
+,Bit0@1,,,%IX112.0,PID6
+,Bit1@1,,,%IX112.1,PID6
+,Bit2@1,,,%IX112.2,PID6
+,Bit3@1,,,%IX112.3,PID6
+,Bit4@1,,,%IX112.4,PID6
+,Bit5@1,,,%IX112.5,PID6
+,Bit6@1,,,%IX112.6,PID6
+,Bit7@1,,,%IX112.7,PID6
+,Bit8@1,,,%IX113.0,PID6
+,Bit9@1,,,%IX113.1,PID6
+,Bit10@1,,,%IX113.2,PID6
+,Bit11@1,,,%IX113.3,PID6
+,Bit12@1,,,%IX113.4,PID6
+,Bit13@1,,,%IX113.5,PID6
+,Bit14@1,,,%IX113.6,PID6
+,Bit15@1,,,%IX113.7,PID6
+,SV SP W,,Trigger variable,%QX86.0,PID6
+,SV SP W@1,,Write Single Register,%QW44,PID6
+,SV SP W[0],,0x1001,%QW44,PID6
+,Bit0@2,,,%QX88.0,PID6
+,Bit1@2,,,%QX88.1,PID6
+,Bit2@2,,,%QX88.2,PID6
+,Bit3@2,,,%QX88.3,PID6
+,Bit4@2,,,%QX88.4,PID6
+,Bit5@2,,,%QX88.5,PID6
+,Bit6@2,,,%QX88.6,PID6
+,Bit7@2,,,%QX88.7,PID6
+,Bit8@2,,,%QX89.0,PID6
+,Bit9@2,,,%QX89.1,PID6
+,Bit10@2,,,%QX89.2,PID6
+,Bit11@2,,,%QX89.3,PID6
+,Bit12@2,,,%QX89.4,PID6
+,Bit13@2,,,%QX89.5,PID6
+,Bit14@2,,,%QX89.6,PID6
+,Bit15@2,,,%QX89.7,PID6
+,AL SP R,,Read Holding Registers,%IW57,PID6
+,AL SP R[0],,0x1027,%IW57,PID6
+,Bit0@3,,,%IX114.0,PID6
+,Bit1@3,,,%IX114.1,PID6
+,Bit2@3,,,%IX114.2,PID6
+,Bit3@3,,,%IX114.3,PID6
+,Bit4@3,,,%IX114.4,PID6
+,Bit5@3,,,%IX114.5,PID6
+,Bit6@3,,,%IX114.6,PID6
+,Bit7@3,,,%IX114.7,PID6
+,Bit8@3,,,%IX115.0,PID6
+,Bit9@3,,,%IX115.1,PID6
+,Bit10@3,,,%IX115.2,PID6
+,Bit11@3,,,%IX115.3,PID6
+,Bit12@3,,,%IX115.4,PID6
+,Bit13@3,,,%IX115.5,PID6
+,Bit14@3,,,%IX115.6,PID6
+,Bit15@3,,,%IX115.7,PID6
+,AL SP W,,Trigger variable,%QX90.0,PID6
+,AL SP W@1,,Write Single Register,%QW46,PID6
+,AL SP W[0],,0x1027,%QW46,PID6
+,Bit0@4,,,%QX92.0,PID6
+,Bit1@4,,,%QX92.1,PID6
+,Bit2@4,,,%QX92.2,PID6
+,Bit3@4,,,%QX92.3,PID6
+,Bit4@4,,,%QX92.4,PID6
+,Bit5@4,,,%QX92.5,PID6
+,Bit6@4,,,%QX92.6,PID6
+,Bit7@4,,,%QX92.7,PID6
+,Bit8@4,,,%QX93.0,PID6
+,Bit9@4,,,%QX93.1,PID6
+,Bit10@4,,,%QX93.2,PID6
+,Bit11@4,,,%QX93.3,PID6
+,Bit12@4,,,%QX93.4,PID6
+,Bit13@4,,,%QX93.5,PID6
+,Bit14@4,,,%QX93.6,PID6
+,Bit15@4,,,%QX93.7,PID6
+,Runmode_Read,,Read Coils,%IB116,PID6
+,Runmode_Read[0],,Read Coils,%IB116,PID6
+,Bit0@5,,0x0814,%IX116.0,PID6
+,Bit1@5,,Read Coils,%IX116.1,PID6
+,Bit2@5,,Read Coils,%IX116.2,PID6
+,Bit3@5,,Read Coils,%IX116.3,PID6
+,Bit4@5,,Read Coils,%IX116.4,PID6
+,Bit5@5,,Read Coils,%IX116.5,PID6
+,Bit6@5,,Read Coils,%IX116.6,PID6
+,Bit7@5,,Read Coils,%IX116.7,PID6
+,Runmode_Write,,Trigger variable,%QX94.0,PID6
+,Runmode_Write@1,,Write Single Coil,%QB95,PID6
+,Runmode_Write[0],,Write Single Coil,%QB95,PID6
+,Bit0@6,,0x0814,%QX95.0,PID6
+,Bit1@6,,Write Single Coil,%QX95.1,PID6
+,Bit2@6,,Write Single Coil,%QX95.2,PID6
+,Bit3@6,,Write Single Coil,%QX95.3,PID6
+,Bit4@6,,Write Single Coil,%QX95.4,PID6
+,Bit5@6,,Write Single Coil,%QX95.5,PID6
+,Bit6@6,,Write Single Coil,%QX95.6,PID6
+,Bit7@6,,Write Single Coil,%QX95.7,PID6
+,Ctrl_Mode_Read,,Read Holding Registers,%IW59,PID6
+,Ctrl_Mode_Read[0],,0x1005,%IW59,PID6
+,Bit0@7,,,%IX118.0,PID6
+,Bit1@7,,,%IX118.1,PID6
+,Bit2@7,,,%IX118.2,PID6
+,Bit3@7,,,%IX118.3,PID6
+,Bit4@7,,,%IX118.4,PID6
+,Bit5@7,,,%IX118.5,PID6
+,Bit6@7,,,%IX118.6,PID6
+,Bit7@7,,,%IX118.7,PID6
+,Bit8@5,,,%IX119.0,PID6
+,Bit9@5,,,%IX119.1,PID6
+,Bit10@5,,,%IX119.2,PID6
+,Bit11@5,,,%IX119.3,PID6
+,Bit12@5,,,%IX119.4,PID6
+,Bit13@5,,,%IX119.5,PID6
+,Bit14@5,,,%IX119.6,PID6
+,Bit15@5,,,%IX119.7,PID6
+,Temp Read,,Read Holding Registers,%IW60,PID7
+,Temp Read[0],,0x1000,%IW60,PID7
+,Bit0,,,%IX120.0,PID7
+,Bit1,,,%IX120.1,PID7
+,Bit2,,,%IX120.2,PID7
+,Bit3,,,%IX120.3,PID7
+,Bit4,,,%IX120.4,PID7
+,Bit5,,,%IX120.5,PID7
+,Bit6,,,%IX120.6,PID7
+,Bit7,,,%IX120.7,PID7
+,Bit8,,,%IX121.0,PID7
+,Bit9,,,%IX121.1,PID7
+,Bit10,,,%IX121.2,PID7
+,Bit11,,,%IX121.3,PID7
+,Bit12,,,%IX121.4,PID7
+,Bit13,,,%IX121.5,PID7
+,Bit14,,,%IX121.6,PID7
+,Bit15,,,%IX121.7,PID7
+,SV SP R,,Read Holding Registers,%IW61,PID7
+,SV SP R[0],,0x1001,%IW61,PID7
+,Bit0@1,,,%IX122.0,PID7
+,Bit1@1,,,%IX122.1,PID7
+,Bit2@1,,,%IX122.2,PID7
+,Bit3@1,,,%IX122.3,PID7
+,Bit4@1,,,%IX122.4,PID7
+,Bit5@1,,,%IX122.5,PID7
+,Bit6@1,,,%IX122.6,PID7
+,Bit7@1,,,%IX122.7,PID7
+,Bit8@1,,,%IX123.0,PID7
+,Bit9@1,,,%IX123.1,PID7
+,Bit10@1,,,%IX123.2,PID7
+,Bit11@1,,,%IX123.3,PID7
+,Bit12@1,,,%IX123.4,PID7
+,Bit13@1,,,%IX123.5,PID7
+,Bit14@1,,,%IX123.6,PID7
+,Bit15@1,,,%IX123.7,PID7
+,SV SP W,,Trigger variable,%QX96.0,PID7
+,SV SP W@1,,Write Single Register,%QW49,PID7
+,SV SP W[0],,0x1001,%QW49,PID7
+,Bit0@2,,,%QX98.0,PID7
+,Bit1@2,,,%QX98.1,PID7
+,Bit2@2,,,%QX98.2,PID7
+,Bit3@2,,,%QX98.3,PID7
+,Bit4@2,,,%QX98.4,PID7
+,Bit5@2,,,%QX98.5,PID7
+,Bit6@2,,,%QX98.6,PID7
+,Bit7@2,,,%QX98.7,PID7
+,Bit8@2,,,%QX99.0,PID7
+,Bit9@2,,,%QX99.1,PID7
+,Bit10@2,,,%QX99.2,PID7
+,Bit11@2,,,%QX99.3,PID7
+,Bit12@2,,,%QX99.4,PID7
+,Bit13@2,,,%QX99.5,PID7
+,Bit14@2,,,%QX99.6,PID7
+,Bit15@2,,,%QX99.7,PID7
+,AL SP R,,Read Holding Registers,%IW62,PID7
+,AL SP R[0],,0x1027,%IW62,PID7
+,Bit0@3,,,%IX124.0,PID7
+,Bit1@3,,,%IX124.1,PID7
+,Bit2@3,,,%IX124.2,PID7
+,Bit3@3,,,%IX124.3,PID7
+,Bit4@3,,,%IX124.4,PID7
+,Bit5@3,,,%IX124.5,PID7
+,Bit6@3,,,%IX124.6,PID7
+,Bit7@3,,,%IX124.7,PID7
+,Bit8@3,,,%IX125.0,PID7
+,Bit9@3,,,%IX125.1,PID7
+,Bit10@3,,,%IX125.2,PID7
+,Bit11@3,,,%IX125.3,PID7
+,Bit12@3,,,%IX125.4,PID7
+,Bit13@3,,,%IX125.5,PID7
+,Bit14@3,,,%IX125.6,PID7
+,Bit15@3,,,%IX125.7,PID7
+,AL SP W,,Trigger variable,%QX100.0,PID7
+,AL SP W@1,,Write Single Register,%QW51,PID7
+Application.POU1.call_statemachine.TE_4011_H_SP_RAW,AL SP W[0],,0x1027,%QW51,PID7
+,Bit0@4,,,%QX102.0,PID7
+,Bit1@4,,,%QX102.1,PID7
+,Bit2@4,,,%QX102.2,PID7
+,Bit3@4,,,%QX102.3,PID7
+,Bit4@4,,,%QX102.4,PID7
+,Bit5@4,,,%QX102.5,PID7
+,Bit6@4,,,%QX102.6,PID7
+,Bit7@4,,,%QX102.7,PID7
+,Bit8@4,,,%QX103.0,PID7
+,Bit9@4,,,%QX103.1,PID7
+,Bit10@4,,,%QX103.2,PID7
+,Bit11@4,,,%QX103.3,PID7
+,Bit12@4,,,%QX103.4,PID7
+,Bit13@4,,,%QX103.5,PID7
+,Bit14@4,,,%QX103.6,PID7
+,Bit15@4,,,%QX103.7,PID7
+,Runmode_Read,,Read Coils,%IB126,PID7
+,Runmode_Read[0],,Read Coils,%IB126,PID7
+,Bit0@5,,0x0814,%IX126.0,PID7
+,Bit1@5,,Read Coils,%IX126.1,PID7
+,Bit2@5,,Read Coils,%IX126.2,PID7
+,Bit3@5,,Read Coils,%IX126.3,PID7
+,Bit4@5,,Read Coils,%IX126.4,PID7
+,Bit5@5,,Read Coils,%IX126.5,PID7
+,Bit6@5,,Read Coils,%IX126.6,PID7
+,Bit7@5,,Read Coils,%IX126.7,PID7
+,Runmode_Write,,Trigger variable,%QX104.0,PID7
+,Runmode_Write@1,,Write Single Coil,%QB105,PID7
+,Runmode_Write[0],,Write Single Coil,%QB105,PID7
+,Bit0@6,,0x0814,%QX105.0,PID7
+,Bit1@6,,Write Single Coil,%QX105.1,PID7
+,Bit2@6,,Write Single Coil,%QX105.2,PID7
+,Bit3@6,,Write Single Coil,%QX105.3,PID7
+,Bit4@6,,Write Single Coil,%QX105.4,PID7
+,Bit5@6,,Write Single Coil,%QX105.5,PID7
+,Bit6@6,,Write Single Coil,%QX105.6,PID7
+,Bit7@6,,Write Single Coil,%QX105.7,PID7
+,Ctrl_Mode_Read,,Read Holding Registers,%IW64,PID7
+,Ctrl_Mode_Read[0],,0x1005,%IW64,PID7
+,Bit0@7,,,%IX128.0,PID7
+,Bit1@7,,,%IX128.1,PID7
+,Bit2@7,,,%IX128.2,PID7
+,Bit3@7,,,%IX128.3,PID7
+,Bit4@7,,,%IX128.4,PID7
+,Bit5@7,,,%IX128.5,PID7
+,Bit6@7,,,%IX128.6,PID7
+,Bit7@7,,,%IX128.7,PID7
+,Bit8@5,,,%IX129.0,PID7
+,Bit9@5,,,%IX129.1,PID7
+,Bit10@5,,,%IX129.2,PID7
+,Bit11@5,,,%IX129.3,PID7
+,Bit12@5,,,%IX129.4,PID7
+,Bit13@5,,,%IX129.5,PID7
+,Bit14@5,,,%IX129.6,PID7
+,Bit15@5,,,%IX129.7,PID7
+Application.POU1.call_statemachine.TE_RAW_41,CH1-8 x 2,,Read Input Registers,%IW65,THM1
+,CH1-8 x 2[0],,0x0190,%IW65,THM1
+,Bit0,,,%IX130.0,THM1
+,Bit1,,,%IX130.1,THM1
+,Bit2,,,%IX130.2,THM1
+,Bit3,,,%IX130.3,THM1
+,Bit4,,,%IX130.4,THM1
+,Bit5,,,%IX130.5,THM1
+,Bit6,,,%IX130.6,THM1
+,Bit7,,,%IX130.7,THM1
+,Bit8,,,%IX131.0,THM1
+,Bit9,,,%IX131.1,THM1
+,Bit10,,,%IX131.2,THM1
+,Bit11,,,%IX131.3,THM1
+,Bit12,,,%IX131.4,THM1
+,Bit13,,,%IX131.5,THM1
+,Bit14,,,%IX131.6,THM1
+,Bit15,,,%IX131.7,THM1
+,CH1-8 x 2[1],,0x0191,%IW66,THM1
+,Bit0@1,,,%IX132.0,THM1
+,Bit1@1,,,%IX132.1,THM1
+,Bit2@1,,,%IX132.2,THM1
+,Bit3@1,,,%IX132.3,THM1
+,Bit4@1,,,%IX132.4,THM1
+,Bit5@1,,,%IX132.5,THM1
+,Bit6@1,,,%IX132.6,THM1
+,Bit7@1,,,%IX132.7,THM1
+,Bit8@1,,,%IX133.0,THM1
+,Bit9@1,,,%IX133.1,THM1
+,Bit10@1,,,%IX133.2,THM1
+,Bit11@1,,,%IX133.3,THM1
+,Bit12@1,,,%IX133.4,THM1
+,Bit13@1,,,%IX133.5,THM1
+,Bit14@1,,,%IX133.6,THM1
+,Bit15@1,,,%IX133.7,THM1
+,CH1-8 x 2[2],,0x0192,%IW67,THM1
+,Bit0@2,,,%IX134.0,THM1
+,Bit1@2,,,%IX134.1,THM1
+,Bit2@2,,,%IX134.2,THM1
+,Bit3@2,,,%IX134.3,THM1
+,Bit4@2,,,%IX134.4,THM1
+,Bit5@2,,,%IX134.5,THM1
+,Bit6@2,,,%IX134.6,THM1
+,Bit7@2,,,%IX134.7,THM1
+,Bit8@2,,,%IX135.0,THM1
+,Bit9@2,,,%IX135.1,THM1
+,Bit10@2,,,%IX135.2,THM1
+,Bit11@2,,,%IX135.3,THM1
+,Bit12@2,,,%IX135.4,THM1
+,Bit13@2,,,%IX135.5,THM1
+,Bit14@2,,,%IX135.6,THM1
+,Bit15@2,,,%IX135.7,THM1
+,CH1-8 x 2[3],,0x0193,%IW68,THM1
+,Bit0@3,,,%IX136.0,THM1
+,Bit1@3,,,%IX136.1,THM1
+,Bit2@3,,,%IX136.2,THM1
+,Bit3@3,,,%IX136.3,THM1
+,Bit4@3,,,%IX136.4,THM1
+,Bit5@3,,,%IX136.5,THM1
+,Bit6@3,,,%IX136.6,THM1
+,Bit7@3,,,%IX136.7,THM1
+,Bit8@3,,,%IX137.0,THM1
+,Bit9@3,,,%IX137.1,THM1
+,Bit10@3,,,%IX137.2,THM1
+,Bit11@3,,,%IX137.3,THM1
+,Bit12@3,,,%IX137.4,THM1
+,Bit13@3,,,%IX137.5,THM1
+,Bit14@3,,,%IX137.6,THM1
+,Bit15@3,,,%IX137.7,THM1
+,CH1-8 x 2[4],,0x0194,%IW69,THM1
+,Bit0@4,,,%IX138.0,THM1
+,Bit1@4,,,%IX138.1,THM1
+,Bit2@4,,,%IX138.2,THM1
+,Bit3@4,,,%IX138.3,THM1
+,Bit4@4,,,%IX138.4,THM1
+,Bit5@4,,,%IX138.5,THM1
+,Bit6@4,,,%IX138.6,THM1
+,Bit7@4,,,%IX138.7,THM1
+,Bit8@4,,,%IX139.0,THM1
+,Bit9@4,,,%IX139.1,THM1
+,Bit10@4,,,%IX139.2,THM1
+,Bit11@4,,,%IX139.3,THM1
+,Bit12@4,,,%IX139.4,THM1
+,Bit13@4,,,%IX139.5,THM1
+,Bit14@4,,,%IX139.6,THM1
+,Bit15@4,,,%IX139.7,THM1
+,CH1-8 x 2[5],,0x0195,%IW70,THM1
+,Bit0@5,,,%IX140.0,THM1
+,Bit1@5,,,%IX140.1,THM1
+,Bit2@5,,,%IX140.2,THM1
+,Bit3@5,,,%IX140.3,THM1
+,Bit4@5,,,%IX140.4,THM1
+,Bit5@5,,,%IX140.5,THM1
+,Bit6@5,,,%IX140.6,THM1
+,Bit7@5,,,%IX140.7,THM1
+,Bit8@5,,,%IX141.0,THM1
+,Bit9@5,,,%IX141.1,THM1
+,Bit10@5,,,%IX141.2,THM1
+,Bit11@5,,,%IX141.3,THM1
+,Bit12@5,,,%IX141.4,THM1
+,Bit13@5,,,%IX141.5,THM1
+,Bit14@5,,,%IX141.6,THM1
+,Bit15@5,,,%IX141.7,THM1
+,CH1-8 x 2[6],,0x0196,%IW71,THM1
+,Bit0@6,,,%IX142.0,THM1
+,Bit1@6,,,%IX142.1,THM1
+,Bit2@6,,,%IX142.2,THM1
+,Bit3@6,,,%IX142.3,THM1
+,Bit4@6,,,%IX142.4,THM1
+,Bit5@6,,,%IX142.5,THM1
+,Bit6@6,,,%IX142.6,THM1
+,Bit7@6,,,%IX142.7,THM1
+,Bit8@6,,,%IX143.0,THM1
+,Bit9@6,,,%IX143.1,THM1
+,Bit10@6,,,%IX143.2,THM1
+,Bit11@6,,,%IX143.3,THM1
+,Bit12@6,,,%IX143.4,THM1
+,Bit13@6,,,%IX143.5,THM1
+,Bit14@6,,,%IX143.6,THM1
+,Bit15@6,,,%IX143.7,THM1
+,CH1-8 x 2[7],,0x0197,%IW72,THM1
+,Bit0@7,,,%IX144.0,THM1
+,Bit1@7,,,%IX144.1,THM1
+,Bit2@7,,,%IX144.2,THM1
+,Bit3@7,,,%IX144.3,THM1
+,Bit4@7,,,%IX144.4,THM1
+,Bit5@7,,,%IX144.5,THM1
+,Bit6@7,,,%IX144.6,THM1
+,Bit7@7,,,%IX144.7,THM1
+,Bit8@7,,,%IX145.0,THM1
+,Bit9@7,,,%IX145.1,THM1
+,Bit10@7,,,%IX145.2,THM1
+,Bit11@7,,,%IX145.3,THM1
+,Bit12@7,,,%IX145.4,THM1
+,Bit13@7,,,%IX145.5,THM1
+,Bit14@7,,,%IX145.6,THM1
+,Bit15@7,,,%IX145.7,THM1
+Application.POU1.call_statemachine.TE_RAW_42,CH1-8 x 2,,Read Input Registers,%IW73,THM2
+,CH1-8 x 2[0],,0x0190,%IW73,THM2
+,Bit0,,,%IX146.0,THM2
+,Bit1,,,%IX146.1,THM2
+,Bit2,,,%IX146.2,THM2
+,Bit3,,,%IX146.3,THM2
+,Bit4,,,%IX146.4,THM2
+,Bit5,,,%IX146.5,THM2
+,Bit6,,,%IX146.6,THM2
+,Bit7,,,%IX146.7,THM2
+,Bit8,,,%IX147.0,THM2
+,Bit9,,,%IX147.1,THM2
+,Bit10,,,%IX147.2,THM2
+,Bit11,,,%IX147.3,THM2
+,Bit12,,,%IX147.4,THM2
+,Bit13,,,%IX147.5,THM2
+,Bit14,,,%IX147.6,THM2
+,Bit15,,,%IX147.7,THM2
+,CH1-8 x 2[1],,0x0191,%IW74,THM2
+,Bit0@1,,,%IX148.0,THM2
+,Bit1@1,,,%IX148.1,THM2
+,Bit2@1,,,%IX148.2,THM2
+,Bit3@1,,,%IX148.3,THM2
+,Bit4@1,,,%IX148.4,THM2
+,Bit5@1,,,%IX148.5,THM2
+,Bit6@1,,,%IX148.6,THM2
+,Bit7@1,,,%IX148.7,THM2
+,Bit8@1,,,%IX149.0,THM2
+,Bit9@1,,,%IX149.1,THM2
+,Bit10@1,,,%IX149.2,THM2
+,Bit11@1,,,%IX149.3,THM2
+,Bit12@1,,,%IX149.4,THM2
+,Bit13@1,,,%IX149.5,THM2
+,Bit14@1,,,%IX149.6,THM2
+,Bit15@1,,,%IX149.7,THM2
+,CH1-8 x 2[2],,0x0192,%IW75,THM2
+,Bit0@2,,,%IX150.0,THM2
+,Bit1@2,,,%IX150.1,THM2
+,Bit2@2,,,%IX150.2,THM2
+,Bit3@2,,,%IX150.3,THM2
+,Bit4@2,,,%IX150.4,THM2
+,Bit5@2,,,%IX150.5,THM2
+,Bit6@2,,,%IX150.6,THM2
+,Bit7@2,,,%IX150.7,THM2
+,Bit8@2,,,%IX151.0,THM2
+,Bit9@2,,,%IX151.1,THM2
+,Bit10@2,,,%IX151.2,THM2
+,Bit11@2,,,%IX151.3,THM2
+,Bit12@2,,,%IX151.4,THM2
+,Bit13@2,,,%IX151.5,THM2
+,Bit14@2,,,%IX151.6,THM2
+,Bit15@2,,,%IX151.7,THM2
+,CH1-8 x 2[3],,0x0193,%IW76,THM2
+,Bit0@3,,,%IX152.0,THM2
+,Bit1@3,,,%IX152.1,THM2
+,Bit2@3,,,%IX152.2,THM2
+,Bit3@3,,,%IX152.3,THM2
+,Bit4@3,,,%IX152.4,THM2
+,Bit5@3,,,%IX152.5,THM2
+,Bit6@3,,,%IX152.6,THM2
+,Bit7@3,,,%IX152.7,THM2
+,Bit8@3,,,%IX153.0,THM2
+,Bit9@3,,,%IX153.1,THM2
+,Bit10@3,,,%IX153.2,THM2
+,Bit11@3,,,%IX153.3,THM2
+,Bit12@3,,,%IX153.4,THM2
+,Bit13@3,,,%IX153.5,THM2
+,Bit14@3,,,%IX153.6,THM2
+,Bit15@3,,,%IX153.7,THM2
+,CH1-8 x 2[4],,0x0194,%IW77,THM2
+,Bit0@4,,,%IX154.0,THM2
+,Bit1@4,,,%IX154.1,THM2
+,Bit2@4,,,%IX154.2,THM2
+,Bit3@4,,,%IX154.3,THM2
+,Bit4@4,,,%IX154.4,THM2
+,Bit5@4,,,%IX154.5,THM2
+,Bit6@4,,,%IX154.6,THM2
+,Bit7@4,,,%IX154.7,THM2
+,Bit8@4,,,%IX155.0,THM2
+,Bit9@4,,,%IX155.1,THM2
+,Bit10@4,,,%IX155.2,THM2
+,Bit11@4,,,%IX155.3,THM2
+,Bit12@4,,,%IX155.4,THM2
+,Bit13@4,,,%IX155.5,THM2
+,Bit14@4,,,%IX155.6,THM2
+,Bit15@4,,,%IX155.7,THM2
+,CH1-8 x 2[5],,0x0195,%IW78,THM2
+,Bit0@5,,,%IX156.0,THM2
+,Bit1@5,,,%IX156.1,THM2
+,Bit2@5,,,%IX156.2,THM2
+,Bit3@5,,,%IX156.3,THM2
+,Bit4@5,,,%IX156.4,THM2
+,Bit5@5,,,%IX156.5,THM2
+,Bit6@5,,,%IX156.6,THM2
+,Bit7@5,,,%IX156.7,THM2
+,Bit8@5,,,%IX157.0,THM2
+,Bit9@5,,,%IX157.1,THM2
+,Bit10@5,,,%IX157.2,THM2
+,Bit11@5,,,%IX157.3,THM2
+,Bit12@5,,,%IX157.4,THM2
+,Bit13@5,,,%IX157.5,THM2
+,Bit14@5,,,%IX157.6,THM2
+,Bit15@5,,,%IX157.7,THM2
+,CH1-8 x 2[6],,0x0196,%IW79,THM2
+,Bit0@6,,,%IX158.0,THM2
+,Bit1@6,,,%IX158.1,THM2
+,Bit2@6,,,%IX158.2,THM2
+,Bit3@6,,,%IX158.3,THM2
+,Bit4@6,,,%IX158.4,THM2
+,Bit5@6,,,%IX158.5,THM2
+,Bit6@6,,,%IX158.6,THM2
+,Bit7@6,,,%IX158.7,THM2
+,Bit8@6,,,%IX159.0,THM2
+,Bit9@6,,,%IX159.1,THM2
+,Bit10@6,,,%IX159.2,THM2
+,Bit11@6,,,%IX159.3,THM2
+,Bit12@6,,,%IX159.4,THM2
+,Bit13@6,,,%IX159.5,THM2
+,Bit14@6,,,%IX159.6,THM2
+,Bit15@6,,,%IX159.7,THM2
+,CH1-8 x 2[7],,0x0197,%IW80,THM2
+,Bit0@7,,,%IX160.0,THM2
+,Bit1@7,,,%IX160.1,THM2
+,Bit2@7,,,%IX160.2,THM2
+,Bit3@7,,,%IX160.3,THM2
+,Bit4@7,,,%IX160.4,THM2
+,Bit5@7,,,%IX160.5,THM2
+,Bit6@7,,,%IX160.6,THM2
+,Bit7@7,,,%IX160.7,THM2
+,Bit8@7,,,%IX161.0,THM2
+,Bit9@7,,,%IX161.1,THM2
+,Bit10@7,,,%IX161.2,THM2
+,Bit11@7,,,%IX161.3,THM2
+,Bit12@7,,,%IX161.4,THM2
+,Bit13@7,,,%IX161.5,THM2
+,Bit14@7,,,%IX161.6,THM2
+,Bit15@7,,,%IX161.7,THM2
+,CH1-6 x 2,,Read Input Registers,%IW81,THM3
+,CH1-6 x 2[0],,0x0190,%IW81,THM3
+,Bit0,,,%IX162.0,THM3
+,Bit1,,,%IX162.1,THM3
+,Bit2,,,%IX162.2,THM3
+,Bit3,,,%IX162.3,THM3
+,Bit4,,,%IX162.4,THM3
+,Bit5,,,%IX162.5,THM3
+,Bit6,,,%IX162.6,THM3
+,Bit7,,,%IX162.7,THM3
+,Bit8,,,%IX163.0,THM3
+,Bit9,,,%IX163.1,THM3
+,Bit10,,,%IX163.2,THM3
+,Bit11,,,%IX163.3,THM3
+,Bit12,,,%IX163.4,THM3
+,Bit13,,,%IX163.5,THM3
+,Bit14,,,%IX163.6,THM3
+,Bit15,,,%IX163.7,THM3
+,CH1-6 x 2[1],,0x0191,%IW82,THM3
+,Bit0@1,,,%IX164.0,THM3
+,Bit1@1,,,%IX164.1,THM3
+,Bit2@1,,,%IX164.2,THM3
+,Bit3@1,,,%IX164.3,THM3
+,Bit4@1,,,%IX164.4,THM3
+,Bit5@1,,,%IX164.5,THM3
+,Bit6@1,,,%IX164.6,THM3
+,Bit7@1,,,%IX164.7,THM3
+,Bit8@1,,,%IX165.0,THM3
+,Bit9@1,,,%IX165.1,THM3
+,Bit10@1,,,%IX165.2,THM3
+,Bit11@1,,,%IX165.3,THM3
+,Bit12@1,,,%IX165.4,THM3
+,Bit13@1,,,%IX165.5,THM3
+,Bit14@1,,,%IX165.6,THM3
+,Bit15@1,,,%IX165.7,THM3
+,CH1-6 x 2[2],,0x0192,%IW83,THM3
+,Bit0@2,,,%IX166.0,THM3
+,Bit1@2,,,%IX166.1,THM3
+,Bit2@2,,,%IX166.2,THM3
+,Bit3@2,,,%IX166.3,THM3
+,Bit4@2,,,%IX166.4,THM3
+,Bit5@2,,,%IX166.5,THM3
+,Bit6@2,,,%IX166.6,THM3
+,Bit7@2,,,%IX166.7,THM3
+,Bit8@2,,,%IX167.0,THM3
+,Bit9@2,,,%IX167.1,THM3
+,Bit10@2,,,%IX167.2,THM3
+,Bit11@2,,,%IX167.3,THM3
+,Bit12@2,,,%IX167.4,THM3
+,Bit13@2,,,%IX167.5,THM3
+,Bit14@2,,,%IX167.6,THM3
+,Bit15@2,,,%IX167.7,THM3
+,CH1-6 x 2[3],,0x0193,%IW84,THM3
+,Bit0@3,,,%IX168.0,THM3
+,Bit1@3,,,%IX168.1,THM3
+,Bit2@3,,,%IX168.2,THM3
+,Bit3@3,,,%IX168.3,THM3
+,Bit4@3,,,%IX168.4,THM3
+,Bit5@3,,,%IX168.5,THM3
+,Bit6@3,,,%IX168.6,THM3
+,Bit7@3,,,%IX168.7,THM3
+,Bit8@3,,,%IX169.0,THM3
+,Bit9@3,,,%IX169.1,THM3
+,Bit10@3,,,%IX169.2,THM3
+,Bit11@3,,,%IX169.3,THM3
+,Bit12@3,,,%IX169.4,THM3
+,Bit13@3,,,%IX169.5,THM3
+,Bit14@3,,,%IX169.6,THM3
+,Bit15@3,,,%IX169.7,THM3
+,CH1-6 x 2[4],,0x0194,%IW85,THM3
+,Bit0@4,,,%IX170.0,THM3
+,Bit1@4,,,%IX170.1,THM3
+,Bit2@4,,,%IX170.2,THM3
+,Bit3@4,,,%IX170.3,THM3
+,Bit4@4,,,%IX170.4,THM3
+,Bit5@4,,,%IX170.5,THM3
+,Bit6@4,,,%IX170.6,THM3
+,Bit7@4,,,%IX170.7,THM3
+,Bit8@4,,,%IX171.0,THM3
+,Bit9@4,,,%IX171.1,THM3
+,Bit10@4,,,%IX171.2,THM3
+,Bit11@4,,,%IX171.3,THM3
+,Bit12@4,,,%IX171.4,THM3
+,Bit13@4,,,%IX171.5,THM3
+,Bit14@4,,,%IX171.6,THM3
+,Bit15@4,,,%IX171.7,THM3
+,CH1-6 x 2[5],,0x0195,%IW86,THM3
+,Bit0@5,,,%IX172.0,THM3
+,Bit1@5,,,%IX172.1,THM3
+,Bit2@5,,,%IX172.2,THM3
+,Bit3@5,,,%IX172.3,THM3
+,Bit4@5,,,%IX172.4,THM3
+,Bit5@5,,,%IX172.5,THM3
+,Bit6@5,,,%IX172.6,THM3
+,Bit7@5,,,%IX172.7,THM3
+,Bit8@5,,,%IX173.0,THM3
+,Bit9@5,,,%IX173.1,THM3
+,Bit10@5,,,%IX173.2,THM3
+,Bit11@5,,,%IX173.3,THM3
+,Bit12@5,,,%IX173.4,THM3
+,Bit13@5,,,%IX173.5,THM3
+,Bit14@5,,,%IX173.6,THM3
+,Bit15@5,,,%IX173.7,THM3
+,PS7 Gas,,Read Holding Registers,%IW87,PS7
+,PS7 Gas[0],,0x0000,%IW87,PS7
+,Bit0,,,%IX174.0,PS7
+,Bit1,,,%IX174.1,PS7
+,Bit2,,,%IX174.2,PS7
+,Bit3,,,%IX174.3,PS7
+,Bit4,,,%IX174.4,PS7
+,Bit5,,,%IX174.5,PS7
+,Bit6,,,%IX174.6,PS7
+,Bit7,,,%IX174.7,PS7
+,Bit8,,,%IX175.0,PS7
+,Bit9,,,%IX175.1,PS7
+,Bit10,,,%IX175.2,PS7
+,Bit11,,,%IX175.3,PS7
+,Bit12,,,%IX175.4,PS7
+,Bit13,,,%IX175.5,PS7
+,Bit14,,,%IX175.6,PS7
+,Bit15,,,%IX175.7,PS7
+,PS7 Gas[1],,0x0001,%IW88,PS7
+,Bit0@1,,,%IX176.0,PS7
+,Bit1@1,,,%IX176.1,PS7
+,Bit2@1,,,%IX176.2,PS7
+,Bit3@1,,,%IX176.3,PS7
+,Bit4@1,,,%IX176.4,PS7
+,Bit5@1,,,%IX176.5,PS7
+,Bit6@1,,,%IX176.6,PS7
+,Bit7@1,,,%IX176.7,PS7
+,Bit8@1,,,%IX177.0,PS7
+,Bit9@1,,,%IX177.1,PS7
+,Bit10@1,,,%IX177.2,PS7
+,Bit11@1,,,%IX177.3,PS7
+,Bit12@1,,,%IX177.4,PS7
+,Bit13@1,,,%IX177.5,PS7
+,Bit14@1,,,%IX177.6,PS7
+,Bit15@1,,,%IX177.7,PS7

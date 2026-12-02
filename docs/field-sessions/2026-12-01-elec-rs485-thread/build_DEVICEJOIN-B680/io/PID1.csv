@@ -1,0 +1,134 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Temp Read,,Read Holding Registers,%IW30,PID1
+Application.POU1.call_statemachine.TE_4102_T_RAW,Temp Read[0],,0x1000,%IW30,PID1
+,Bit0,,,%IX60.0,PID1
+,Bit1,,,%IX60.1,PID1
+,Bit2,,,%IX60.2,PID1
+,Bit3,,,%IX60.3,PID1
+,Bit4,,,%IX60.4,PID1
+,Bit5,,,%IX60.5,PID1
+,Bit6,,,%IX60.6,PID1
+,Bit7,,,%IX60.7,PID1
+,Bit8,,,%IX61.0,PID1
+,Bit9,,,%IX61.1,PID1
+,Bit10,,,%IX61.2,PID1
+,Bit11,,,%IX61.3,PID1
+,Bit12,,,%IX61.4,PID1
+,Bit13,,,%IX61.5,PID1
+,Bit14,,,%IX61.6,PID1
+,Bit15,,,%IX61.7,PID1
+,SV SP R,,Read Holding Registers,%IW31,PID1
+,SV SP R[0],,0x1001,%IW31,PID1
+,Bit0@1,,,%IX62.0,PID1
+,Bit1@1,,,%IX62.1,PID1
+,Bit2@1,,,%IX62.2,PID1
+,Bit3@1,,,%IX62.3,PID1
+,Bit4@1,,,%IX62.4,PID1
+,Bit5@1,,,%IX62.5,PID1
+,Bit6@1,,,%IX62.6,PID1
+,Bit7@1,,,%IX62.7,PID1
+,Bit8@1,,,%IX63.0,PID1
+,Bit9@1,,,%IX63.1,PID1
+,Bit10@1,,,%IX63.2,PID1
+,Bit11@1,,,%IX63.3,PID1
+,Bit12@1,,,%IX63.4,PID1
+,Bit13@1,,,%IX63.5,PID1
+,Bit14@1,,,%IX63.6,PID1
+,Bit15@1,,,%IX63.7,PID1
+Application.POU1.call_statemachine.SP_4100_TRIGGER,SV SP W,,Trigger variable,%QX36.0,PID1
+,SV SP W@1,,Write Single Register,%QW19,PID1
+Application.POU1.call_statemachine.SP_4100_V_RAW,SV SP W[0],,0x1001,%QW19,PID1
+,Bit0@2,,,%QX38.0,PID1
+,Bit1@2,,,%QX38.1,PID1
+,Bit2@2,,,%QX38.2,PID1
+,Bit3@2,,,%QX38.3,PID1
+,Bit4@2,,,%QX38.4,PID1
+,Bit5@2,,,%QX38.5,PID1
+,Bit6@2,,,%QX38.6,PID1
+,Bit7@2,,,%QX38.7,PID1
+,Bit8@2,,,%QX39.0,PID1
+,Bit9@2,,,%QX39.1,PID1
+,Bit10@2,,,%QX39.2,PID1
+,Bit11@2,,,%QX39.3,PID1
+,Bit12@2,,,%QX39.4,PID1
+,Bit13@2,,,%QX39.5,PID1
+,Bit14@2,,,%QX39.6,PID1
+,Bit15@2,,,%QX39.7,PID1
+,AL SP R,,Read Holding Registers,%IW32,PID1
+,AL SP R[0],,0x1027,%IW32,PID1
+,Bit0@3,,,%IX64.0,PID1
+,Bit1@3,,,%IX64.1,PID1
+,Bit2@3,,,%IX64.2,PID1
+,Bit3@3,,,%IX64.3,PID1
+,Bit4@3,,,%IX64.4,PID1
+,Bit5@3,,,%IX64.5,PID1
+,Bit6@3,,,%IX64.6,PID1
+,Bit7@3,,,%IX64.7,PID1
+,Bit8@3,,,%IX65.0,PID1
+,Bit9@3,,,%IX65.1,PID1
+,Bit10@3,,,%IX65.2,PID1
+,Bit11@3,,,%IX65.3,PID1
+,Bit12@3,,,%IX65.4,PID1
+,Bit13@3,,,%IX65.5,PID1
+,Bit14@3,,,%IX65.6,PID1
+,Bit15@3,,,%IX65.7,PID1
+Application.POU1.call_statemachine.TE_4102_H_SP_TRIGGER,AL SP W,,Trigger variable,%QX40.0,PID1
+,AL SP W@1,,Write Single Register,%QW21,PID1
+Application.POU1.call_statemachine.TE_4102_H_SP_RAW,AL SP W[0],,0x1027,%QW21,PID1
+,Bit0@4,,,%QX42.0,PID1
+,Bit1@4,,,%QX42.1,PID1
+,Bit2@4,,,%QX42.2,PID1
+,Bit3@4,,,%QX42.3,PID1
+,Bit4@4,,,%QX42.4,PID1
+,Bit5@4,,,%QX42.5,PID1
+,Bit6@4,,,%QX42.6,PID1
+,Bit7@4,,,%QX42.7,PID1
+,Bit8@4,,,%QX43.0,PID1
+,Bit9@4,,,%QX43.1,PID1
+,Bit10@4,,,%QX43.2,PID1
+,Bit11@4,,,%QX43.3,PID1
+,Bit12@4,,,%QX43.4,PID1
+,Bit13@4,,,%QX43.5,PID1
+,Bit14@4,,,%QX43.6,PID1
+,Bit15@4,,,%QX43.7,PID1
+,Runmode_Read,,Read Coils,%IB66,PID1
+,Runmode_Read[0],,Read Coils,%IB66,PID1
+,Bit0@5,,0x0814,%IX66.0,PID1
+,Bit1@5,,Read Coils,%IX66.1,PID1
+,Bit2@5,,Read Coils,%IX66.2,PID1
+,Bit3@5,,Read Coils,%IX66.3,PID1
+,Bit4@5,,Read Coils,%IX66.4,PID1
+,Bit5@5,,Read Coils,%IX66.5,PID1
+,Bit6@5,,Read Coils,%IX66.6,PID1
+,Bit7@5,,Read Coils,%IX66.7,PID1
+Application.POU1.call_statemachine.TIC_4100_RUN_TRIGGER,Runmode_Write,,Trigger variable,%QX44.0,PID1
+,Runmode_Write@1,,Write Single Coil,%QB45,PID1
+,Runmode_Write[0],,Write Single Coil,%QB45,PID1
+Application.POU1.call_statemachine.TIC_4100,Bit0@6,,0x0814,%QX45.0,PID1
+,Bit1@6,,Write Single Coil,%QX45.1,PID1
+,Bit2@6,,Write Single Coil,%QX45.2,PID1
+,Bit3@6,,Write Single Coil,%QX45.3,PID1
+,Bit4@6,,Write Single Coil,%QX45.4,PID1
+,Bit5@6,,Write Single Coil,%QX45.5,PID1
+,Bit6@6,,Write Single Coil,%QX45.6,PID1
+,Bit7@6,,Write Single Coil,%QX45.7,PID1
+,Ctrl_Mode_Read,,Read Holding Registers,%IW34,PID1
+,Ctrl_Mode_Read[0],,0x1005,%IW34,PID1
+,Bit0@7,,,%IX68.0,PID1
+,Bit1@7,,,%IX68.1,PID1
+,Bit2@7,,,%IX68.2,PID1
+,Bit3@7,,,%IX68.3,PID1
+,Bit4@7,,,%IX68.4,PID1
+,Bit5@7,,,%IX68.5,PID1
+,Bit6@7,,,%IX68.6,PID1
+,Bit7@7,,,%IX68.7,PID1
+,Bit8@5,,,%IX69.0,PID1
+,Bit9@5,,,%IX69.1,PID1
+,Bit10@5,,,%IX69.2,PID1
+,Bit11@5,,,%IX69.3,PID1
+,Bit12@5,,,%IX69.4,PID1
+,Bit13@5,,,%IX69.5,PID1
+,Bit14@5,,,%IX69.6,PID1
+,Bit15@5,,,%IX69.7,PID1

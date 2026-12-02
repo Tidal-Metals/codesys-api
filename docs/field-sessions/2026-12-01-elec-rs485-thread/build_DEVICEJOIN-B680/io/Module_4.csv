@@ -1,0 +1,67 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%ID84,Module_4
+Application.GVL.M4_AI[1],Ch1,,,%ID84,Module_4
+Application.GVL.M4_AI[2],Ch2,,,%ID85,Module_4
+Application.GVL.M4_AI[3],Ch3,,,%ID86,Module_4
+Application.GVL.M4_AI[4],Ch4,,,%ID87,Module_4
+Application.GVL.M4_AI[5],Ch5,,,%ID88,Module_4
+Application.GVL.M4_AI[6],Ch6,,,%ID89,Module_4
+Application.GVL.M4_AI[7],Ch7,,,%ID90,Module_4
+Application.GVL.M4_AI[8],Ch8,,,%ID91,Module_4
+Application.GVL.M4_AI[9],Ch9,,,%ID92,Module_4
+Application.GVL.M4_AI[10],Ch10,,,%ID93,Module_4
+Application.GVL.M4_AI[11],Ch11,,,%ID94,Module_4
+Application.GVL.M4_AI[12],Ch12,,,%ID95,Module_4
+Application.GVL.M4_AI[13],Ch13,,,%ID96,Module_4
+Application.GVL.M4_AI[14],Ch14,,,%ID97,Module_4
+Application.GVL.M4_AI[15],Ch15,,,%ID98,Module_4
+Application.GVL.M4_AI[16],Ch16,,,%ID99,Module_4
+,Status,,,%IB400,Module_4
+,,,Undefined Byte 0,%IB400,Module_4
+,@1,,Undefined Byte 1,%IB401,Module_4
+,@2,,Undefined Byte 2,%IB402,Module_4
+,Module Status,,,%IB403,Module_4
+,Module Failed,,,%IX403.0,Module_4
+,Missing 24V,,,%IX403.1,Module_4
+,@3,,Undefined Byte 4,%IB404,Module_4
+,@4,,Undefined Byte 5,%IB405,Module_4
+,Under Range Errors Ch. 9-16,,,%IB406,Module_4
+,Under Range Error Ch9,,,%IX406.0,Module_4
+,Under Range Error Ch10,,,%IX406.1,Module_4
+,Under Range Error Ch11,,,%IX406.2,Module_4
+,Under Range Error Ch12,,,%IX406.3,Module_4
+,Under Range Error Ch13,,,%IX406.4,Module_4
+,Under Range Error Ch14,,,%IX406.5,Module_4
+,Under Range Error Ch15,,,%IX406.6,Module_4
+,Under Range Error Ch16,,,%IX406.7,Module_4
+,Under Range Errors Ch. 1-8,,,%IB407,Module_4
+,Under Range Error Ch1,,,%IX407.0,Module_4
+,Under Range Error Ch2,,,%IX407.1,Module_4
+,Under Range Error Ch3,,,%IX407.2,Module_4
+,Under Range Error Ch4,,,%IX407.3,Module_4
+,Under Range Error Ch5,,,%IX407.4,Module_4
+,Under Range Error Ch6,,,%IX407.5,Module_4
+,Under Range Error Ch7,,,%IX407.6,Module_4
+,Under Range Error Ch8,,,%IX407.7,Module_4
+,@5,,Undefined Byte 8,%IB408,Module_4
+,@6,,Undefined Byte 9,%IB409,Module_4
+,Over Range Errors Ch. 9-16,,,%IB410,Module_4
+,Over Range Error Ch9,,,%IX410.0,Module_4
+,Over Range Error Ch10,,,%IX410.1,Module_4
+,Over Range Error Ch11,,,%IX410.2,Module_4
+,Over Range Error Ch12,,,%IX410.3,Module_4
+,Over Range Error Ch13,,,%IX410.4,Module_4
+,Over Range Error Ch14,,,%IX410.5,Module_4
+,Over Range Error Ch15,,,%IX410.6,Module_4
+,Over Range Error Ch16,,,%IX410.7,Module_4
+,Over Range Errors Ch. 1-8,,,%IB411,Module_4
+,Over Range Error Ch1,,,%IX411.0,Module_4
+,Over Range Error Ch2,,,%IX411.1,Module_4
+,Over Range Error Ch3,,,%IX411.2,Module_4
+,Over Range Error Ch4,,,%IX411.3,Module_4
+,Over Range Error Ch5,,,%IX411.4,Module_4
+,Over Range Error Ch6,,,%IX411.5,Module_4
+,Over Range Error Ch7,,,%IX411.6,Module_4
+,Over Range Error Ch8,,,%IX411.7,Module_4

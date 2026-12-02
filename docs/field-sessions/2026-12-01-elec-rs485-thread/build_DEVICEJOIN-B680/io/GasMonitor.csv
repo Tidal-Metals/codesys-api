@@ -1,0 +1,147 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+Application.POU1.call_statemachine.AIT_4702_V_RAW,1,,Read Holding Registers,%IW22,GasMonitor
+,1[0],,0x0001,%IW22,GasMonitor
+,Bit0,,,%IX44.0,GasMonitor
+,Bit1,,,%IX44.1,GasMonitor
+,Bit2,,,%IX44.2,GasMonitor
+,Bit3,,,%IX44.3,GasMonitor
+,Bit4,,,%IX44.4,GasMonitor
+,Bit5,,,%IX44.5,GasMonitor
+,Bit6,,,%IX44.6,GasMonitor
+,Bit7,,,%IX44.7,GasMonitor
+,Bit8,,,%IX45.0,GasMonitor
+,Bit9,,,%IX45.1,GasMonitor
+,Bit10,,,%IX45.2,GasMonitor
+,Bit11,,,%IX45.3,GasMonitor
+,Bit12,,,%IX45.4,GasMonitor
+,Bit13,,,%IX45.5,GasMonitor
+,Bit14,,,%IX45.6,GasMonitor
+,Bit15,,,%IX45.7,GasMonitor
+Application.POU1.call_statemachine.AIT_4701_V_RAW,2,,Read Holding Registers,%IW23,GasMonitor
+,2[0],,0x0002,%IW23,GasMonitor
+,Bit0@1,,,%IX46.0,GasMonitor
+,Bit1@1,,,%IX46.1,GasMonitor
+,Bit2@1,,,%IX46.2,GasMonitor
+,Bit3@1,,,%IX46.3,GasMonitor
+,Bit4@1,,,%IX46.4,GasMonitor
+,Bit5@1,,,%IX46.5,GasMonitor
+,Bit6@1,,,%IX46.6,GasMonitor
+,Bit7@1,,,%IX46.7,GasMonitor
+,Bit8@1,,,%IX47.0,GasMonitor
+,Bit9@1,,,%IX47.1,GasMonitor
+,Bit10@1,,,%IX47.2,GasMonitor
+,Bit11@1,,,%IX47.3,GasMonitor
+,Bit12@1,,,%IX47.4,GasMonitor
+,Bit13@1,,,%IX47.5,GasMonitor
+,Bit14@1,,,%IX47.6,GasMonitor
+,Bit15@1,,,%IX47.7,GasMonitor
+Application.POU1.call_statemachine.AIT_4700_V_RAW,3,,Read Holding Registers,%IW24,GasMonitor
+,3[0],,0x0003,%IW24,GasMonitor
+,Bit0@2,,,%IX48.0,GasMonitor
+,Bit1@2,,,%IX48.1,GasMonitor
+,Bit2@2,,,%IX48.2,GasMonitor
+,Bit3@2,,,%IX48.3,GasMonitor
+,Bit4@2,,,%IX48.4,GasMonitor
+,Bit5@2,,,%IX48.5,GasMonitor
+,Bit6@2,,,%IX48.6,GasMonitor
+,Bit7@2,,,%IX48.7,GasMonitor
+,Bit8@2,,,%IX49.0,GasMonitor
+,Bit9@2,,,%IX49.1,GasMonitor
+,Bit10@2,,,%IX49.2,GasMonitor
+,Bit11@2,,,%IX49.3,GasMonitor
+,Bit12@2,,,%IX49.4,GasMonitor
+,Bit13@2,,,%IX49.5,GasMonitor
+,Bit14@2,,,%IX49.6,GasMonitor
+,Bit15@2,,,%IX49.7,GasMonitor
+Application.POU1.call_statemachine.AIT_4704_V_RAW,4,,Read Holding Registers,%IW25,GasMonitor
+,4[0],,0x0004,%IW25,GasMonitor
+,Bit0@3,,,%IX50.0,GasMonitor
+,Bit1@3,,,%IX50.1,GasMonitor
+,Bit2@3,,,%IX50.2,GasMonitor
+,Bit3@3,,,%IX50.3,GasMonitor
+,Bit4@3,,,%IX50.4,GasMonitor
+,Bit5@3,,,%IX50.5,GasMonitor
+,Bit6@3,,,%IX50.6,GasMonitor
+,Bit7@3,,,%IX50.7,GasMonitor
+,Bit8@3,,,%IX51.0,GasMonitor
+,Bit9@3,,,%IX51.1,GasMonitor
+,Bit10@3,,,%IX51.2,GasMonitor
+,Bit11@3,,,%IX51.3,GasMonitor
+,Bit12@3,,,%IX51.4,GasMonitor
+,Bit13@3,,,%IX51.5,GasMonitor
+,Bit14@3,,,%IX51.6,GasMonitor
+,Bit15@3,,,%IX51.7,GasMonitor
+,PPM1 Alarm H,,Read Holding Registers,%IW26,GasMonitor
+,PPM1 Alarm H[0],,0x0051,%IW26,GasMonitor
+,Bit0@4,,,%IX52.0,GasMonitor
+,Bit1@4,,,%IX52.1,GasMonitor
+,Bit2@4,,,%IX52.2,GasMonitor
+,Bit3@4,,,%IX52.3,GasMonitor
+,Bit4@4,,,%IX52.4,GasMonitor
+,Bit5@4,,,%IX52.5,GasMonitor
+,Bit6@4,,,%IX52.6,GasMonitor
+,Bit7@4,,,%IX52.7,GasMonitor
+,Bit8@4,,,%IX53.0,GasMonitor
+,Bit9@4,,,%IX53.1,GasMonitor
+,Bit10@4,,,%IX53.2,GasMonitor
+,Bit11@4,,,%IX53.3,GasMonitor
+,Bit12@4,,,%IX53.4,GasMonitor
+,Bit13@4,,,%IX53.5,GasMonitor
+,Bit14@4,,,%IX53.6,GasMonitor
+,Bit15@4,,,%IX53.7,GasMonitor
+,PPM2 Alarm H,,Read Holding Registers,%IW27,GasMonitor
+,PPM2 Alarm H[0],,0x0052,%IW27,GasMonitor
+,Bit0@5,,,%IX54.0,GasMonitor
+,Bit1@5,,,%IX54.1,GasMonitor
+,Bit2@5,,,%IX54.2,GasMonitor
+,Bit3@5,,,%IX54.3,GasMonitor
+,Bit4@5,,,%IX54.4,GasMonitor
+,Bit5@5,,,%IX54.5,GasMonitor
+,Bit6@5,,,%IX54.6,GasMonitor
+,Bit7@5,,,%IX54.7,GasMonitor
+,Bit8@5,,,%IX55.0,GasMonitor
+,Bit9@5,,,%IX55.1,GasMonitor
+,Bit10@5,,,%IX55.2,GasMonitor
+,Bit11@5,,,%IX55.3,GasMonitor
+,Bit12@5,,,%IX55.4,GasMonitor
+,Bit13@5,,,%IX55.5,GasMonitor
+,Bit14@5,,,%IX55.6,GasMonitor
+,Bit15@5,,,%IX55.7,GasMonitor
+,PPM3 Alarm H,,Read Holding Registers,%IW28,GasMonitor
+,PPM3 Alarm H[0],,0x0053,%IW28,GasMonitor
+,Bit0@6,,,%IX56.0,GasMonitor
+,Bit1@6,,,%IX56.1,GasMonitor
+,Bit2@6,,,%IX56.2,GasMonitor
+,Bit3@6,,,%IX56.3,GasMonitor
+,Bit4@6,,,%IX56.4,GasMonitor
+,Bit5@6,,,%IX56.5,GasMonitor
+,Bit6@6,,,%IX56.6,GasMonitor
+,Bit7@6,,,%IX56.7,GasMonitor
+,Bit8@6,,,%IX57.0,GasMonitor
+,Bit9@6,,,%IX57.1,GasMonitor
+,Bit10@6,,,%IX57.2,GasMonitor
+,Bit11@6,,,%IX57.3,GasMonitor
+,Bit12@6,,,%IX57.4,GasMonitor
+,Bit13@6,,,%IX57.5,GasMonitor
+,Bit14@6,,,%IX57.6,GasMonitor
+,Bit15@6,,,%IX57.7,GasMonitor
+,PPM4 Alarm H,,Read Holding Registers,%IW29,GasMonitor
+,PPM4 Alarm H[0],,0x0054,%IW29,GasMonitor
+,Bit0@7,,,%IX58.0,GasMonitor
+,Bit1@7,,,%IX58.1,GasMonitor
+,Bit2@7,,,%IX58.2,GasMonitor
+,Bit3@7,,,%IX58.3,GasMonitor
+,Bit4@7,,,%IX58.4,GasMonitor
+,Bit5@7,,,%IX58.5,GasMonitor
+,Bit6@7,,,%IX58.6,GasMonitor
+,Bit7@7,,,%IX58.7,GasMonitor
+,Bit8@7,,,%IX59.0,GasMonitor
+,Bit9@7,,,%IX59.1,GasMonitor
+,Bit10@7,,,%IX59.2,GasMonitor
+,Bit11@7,,,%IX59.3,GasMonitor
+,Bit12@7,,,%IX59.4,GasMonitor
+,Bit13@7,,,%IX59.5,GasMonitor
+,Bit14@7,,,%IX59.6,GasMonitor
+,Bit15@7,,,%IX59.7,GasMonitor

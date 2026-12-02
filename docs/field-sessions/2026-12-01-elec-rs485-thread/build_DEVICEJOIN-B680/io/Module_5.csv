@@ -1,0 +1,40 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%IB412,Module_5
+,Ch 1-8,,,%IB412,Module_5
+Application.POU1.call_statemachine.LS_4401_S,Ch1,,,%IX412.0,Module_5
+Application.POU1.call_statemachine.LS_4402_S,Ch2,,,%IX412.1,Module_5
+Application.POU1.call_statemachine.LS_4403_S,Ch3,,,%IX412.2,Module_5
+Application.POU1.call_statemachine.LS_4404_S,Ch4,,,%IX412.3,Module_5
+Application.POU1.call_statemachine.LS_4601_S,Ch5,,,%IX412.4,Module_5
+Application.POU1.call_statemachine.LS_4602_S,Ch6,,,%IX412.5,Module_5
+Application.POU1.call_statemachine.LS_4806_S,Ch7,,,%IX412.6,Module_5
+Application.POU1.call_statemachine.LS_4604_S,Ch8,,,%IX412.7,Module_5
+,Ch 9-16,,,%IB413,Module_5
+Application.POU1.call_statemachine.LS_4804_S,Ch9,,,%IX413.0,Module_5
+Application.POU1.call_statemachine.LS_4805_S,Ch10,,,%IX413.1,Module_5
+Application.POU1.call_statemachine.LS_4603_S,Ch11,,,%IX413.2,Module_5
+Application.POU1.call_statemachine.LS_4501_S,Ch12,,,%IX413.3,Module_5
+Application.POU1.call_statemachine.LS_4504_S,Ch13,,,%IX413.4,Module_5
+Application.POU1.call_statemachine.LS_4505_S,Ch14,,,%IX413.5,Module_5
+Application.POU1.call_statemachine.LS_4507_S,Ch15,,,%IX413.6,Module_5
+Application.POU1.call_statemachine.LS_4508_S,Ch16,,,%IX413.7,Module_5
+,Ch 17-24,,,%IB414,Module_5
+Application.POU1.call_statemachine.LS_4510_S,Ch17,,,%IX414.0,Module_5
+Application.POU1.call_statemachine.LS_4511_S,Ch18,,,%IX414.1,Module_5
+,Ch19,,,%IX414.2,Module_5
+Application.POU1.call_statemachine.SC_4700RL_S,Ch20,,,%IX414.3,Module_5
+,Ch21,,,%IX414.4,Module_5
+Application.POU1.call_statemachine.DS_4712_V,Ch22,,,%IX414.5,Module_5
+Application.POU1.call_statemachine.DS_4711_V,Ch23,,,%IX414.6,Module_5
+Application.POU1.call_statemachine.DS_4713_V,Ch24,,,%IX414.7,Module_5
+,Ch 25-32,,,%IB415,Module_5
+Application.POU1.call_statemachine.LSS_E_STOP_INPUT,Ch25,,,%IX415.0,Module_5
+,Ch26,,,%IX415.1,Module_5
+Application.POU1.call_statemachine.H_E_STOP_INPUT,Ch27,,,%IX415.2,Module_5
+,Ch28,,,%IX415.3,Module_5
+,Ch29,,,%IX415.4,Module_5
+,Ch30,,,%IX415.5,Module_5
+,Ch31,,,%IX415.6,Module_5
+,Ch32,,,%IX415.7,Module_5

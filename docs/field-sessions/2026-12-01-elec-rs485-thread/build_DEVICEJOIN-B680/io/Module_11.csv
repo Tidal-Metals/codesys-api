@@ -1,0 +1,52 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%ID105,Module_11
+Application.GVL.M11_TC[1],Ch1,,,%ID105,Module_11
+Application.GVL.M11_TC[2],Ch2,,,%ID106,Module_11
+Application.GVL.M11_TC[3],Ch3,,,%ID107,Module_11
+Application.GVL.M11_TC[4],Ch4,,,%ID108,Module_11
+Application.GVL.M11_TC[5],Ch5,,,%ID109,Module_11
+Application.GVL.M11_TC[6],Ch6,,,%ID110,Module_11
+Application.GVL.M11_TC[7],Ch7,,,%ID111,Module_11
+Application.GVL.M11_TC[8],Ch8,,,%ID112,Module_11
+,Status,,,%IB452,Module_11
+,,,Undefined Byte 0,%IB452,Module_11
+,@1,,Undefined Byte 1,%IB453,Module_11
+,@2,,Undefined Byte 2,%IB454,Module_11
+,Module Status,,,%IB455,Module_11
+,Module Failed,,,%IX455.0,Module_11
+,@3,,Undefined Bit 1,%IX455.1,Module_11
+,Module Not Ready,,,%IX455.2,Module_11
+,@4,,Undefined Byte 4,%IB456,Module_11
+,Burnout Errors,,,%IB457,Module_11
+,Burnout Error Ch1,,,%IX457.0,Module_11
+,Burnout Error Ch2,,,%IX457.1,Module_11
+,Burnout Error Ch3,,,%IX457.2,Module_11
+,Burnout Error Ch4,,,%IX457.3,Module_11
+,Burnout Error Ch5,,,%IX457.4,Module_11
+,Burnout Error Ch6,,,%IX457.5,Module_11
+,Burnout Error Ch7,,,%IX457.6,Module_11
+,Burnout Error Ch8,,,%IX457.7,Module_11
+,@5,,Undefined Byte 6,%IB458,Module_11
+,Under Range Errors,,,%IB459,Module_11
+,Under Range Error Ch1,,,%IX459.0,Module_11
+,Under Range Error Ch2,,,%IX459.1,Module_11
+,Under Range Error Ch3,,,%IX459.2,Module_11
+,Under Range Error Ch4,,,%IX459.3,Module_11
+,Under Range Error Ch5,,,%IX459.4,Module_11
+,Under Range Error Ch6,,,%IX459.5,Module_11
+,Under Range Error Ch7,,,%IX459.6,Module_11
+,Under Range Error Ch8,,,%IX459.7,Module_11
+,@6,,Undefined Byte 8,%IB460,Module_11
+,@7,,Undefined Byte 9,%IB461,Module_11
+,@8,,Undefined Byte 10,%IB462,Module_11
+,Over Range Errors,,,%IB463,Module_11
+,Over Range Error Ch1,,,%IX463.0,Module_11
+,Over Range Error Ch2,,,%IX463.1,Module_11
+,Over Range Error Ch3,,,%IX463.2,Module_11
+,Over Range Error Ch4,,,%IX463.3,Module_11
+,Over Range Error Ch5,,,%IX463.4,Module_11
+,Over Range Error Ch6,,,%IX463.5,Module_11
+,Over Range Error Ch7,,,%IX463.6,Module_11
+,Over Range Error Ch8,,,%IX463.7,Module_11

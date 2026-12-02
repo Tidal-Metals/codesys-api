@@ -1,0 +1,38 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,PS7 Gas,,Read Holding Registers,%IW87,PS7
+,PS7 Gas[0],,0x0000,%IW87,PS7
+,Bit0,,,%IX174.0,PS7
+,Bit1,,,%IX174.1,PS7
+,Bit2,,,%IX174.2,PS7
+,Bit3,,,%IX174.3,PS7
+,Bit4,,,%IX174.4,PS7
+,Bit5,,,%IX174.5,PS7
+,Bit6,,,%IX174.6,PS7
+,Bit7,,,%IX174.7,PS7
+,Bit8,,,%IX175.0,PS7
+,Bit9,,,%IX175.1,PS7
+,Bit10,,,%IX175.2,PS7
+,Bit11,,,%IX175.3,PS7
+,Bit12,,,%IX175.4,PS7
+,Bit13,,,%IX175.5,PS7
+,Bit14,,,%IX175.6,PS7
+,Bit15,,,%IX175.7,PS7
+,PS7 Gas[1],,0x0001,%IW88,PS7
+,Bit0@1,,,%IX176.0,PS7
+,Bit1@1,,,%IX176.1,PS7
+,Bit2@1,,,%IX176.2,PS7
+,Bit3@1,,,%IX176.3,PS7
+,Bit4@1,,,%IX176.4,PS7
+,Bit5@1,,,%IX176.5,PS7
+,Bit6@1,,,%IX176.6,PS7
+,Bit7@1,,,%IX176.7,PS7
+,Bit8@1,,,%IX177.0,PS7
+,Bit9@1,,,%IX177.1,PS7
+,Bit10@1,,,%IX177.2,PS7
+,Bit11@1,,,%IX177.3,PS7
+,Bit12@1,,,%IX177.4,PS7
+,Bit13@1,,,%IX177.5,PS7
+,Bit14@1,,,%IX177.6,PS7
+,Bit15@1,,,%IX177.7,PS7

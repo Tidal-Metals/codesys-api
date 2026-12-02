@@ -1,0 +1,134 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Temp Read,,Read Holding Registers,%IW55,PID6
+,Temp Read[0],,0x1000,%IW55,PID6
+,Bit0,,,%IX110.0,PID6
+,Bit1,,,%IX110.1,PID6
+,Bit2,,,%IX110.2,PID6
+,Bit3,,,%IX110.3,PID6
+,Bit4,,,%IX110.4,PID6
+,Bit5,,,%IX110.5,PID6
+,Bit6,,,%IX110.6,PID6
+,Bit7,,,%IX110.7,PID6
+,Bit8,,,%IX111.0,PID6
+,Bit9,,,%IX111.1,PID6
+,Bit10,,,%IX111.2,PID6
+,Bit11,,,%IX111.3,PID6
+,Bit12,,,%IX111.4,PID6
+,Bit13,,,%IX111.5,PID6
+,Bit14,,,%IX111.6,PID6
+,Bit15,,,%IX111.7,PID6
+,SV SP R,,Read Holding Registers,%IW56,PID6
+,SV SP R[0],,0x1001,%IW56,PID6
+,Bit0@1,,,%IX112.0,PID6
+,Bit1@1,,,%IX112.1,PID6
+,Bit2@1,,,%IX112.2,PID6
+,Bit3@1,,,%IX112.3,PID6
+,Bit4@1,,,%IX112.4,PID6
+,Bit5@1,,,%IX112.5,PID6
+,Bit6@1,,,%IX112.6,PID6
+,Bit7@1,,,%IX112.7,PID6
+,Bit8@1,,,%IX113.0,PID6
+,Bit9@1,,,%IX113.1,PID6
+,Bit10@1,,,%IX113.2,PID6
+,Bit11@1,,,%IX113.3,PID6
+,Bit12@1,,,%IX113.4,PID6
+,Bit13@1,,,%IX113.5,PID6
+,Bit14@1,,,%IX113.6,PID6
+,Bit15@1,,,%IX113.7,PID6
+,SV SP W,,Trigger variable,%QX86.0,PID6
+,SV SP W@1,,Write Single Register,%QW44,PID6
+,SV SP W[0],,0x1001,%QW44,PID6
+,Bit0@2,,,%QX88.0,PID6
+,Bit1@2,,,%QX88.1,PID6
+,Bit2@2,,,%QX88.2,PID6
+,Bit3@2,,,%QX88.3,PID6
+,Bit4@2,,,%QX88.4,PID6
+,Bit5@2,,,%QX88.5,PID6
+,Bit6@2,,,%QX88.6,PID6
+,Bit7@2,,,%QX88.7,PID6
+,Bit8@2,,,%QX89.0,PID6
+,Bit9@2,,,%QX89.1,PID6
+,Bit10@2,,,%QX89.2,PID6
+,Bit11@2,,,%QX89.3,PID6
+,Bit12@2,,,%QX89.4,PID6
+,Bit13@2,,,%QX89.5,PID6
+,Bit14@2,,,%QX89.6,PID6
+,Bit15@2,,,%QX89.7,PID6
+,AL SP R,,Read Holding Registers,%IW57,PID6
+,AL SP R[0],,0x1027,%IW57,PID6
+,Bit0@3,,,%IX114.0,PID6
+,Bit1@3,,,%IX114.1,PID6
+,Bit2@3,,,%IX114.2,PID6
+,Bit3@3,,,%IX114.3,PID6
+,Bit4@3,,,%IX114.4,PID6
+,Bit5@3,,,%IX114.5,PID6
+,Bit6@3,,,%IX114.6,PID6
+,Bit7@3,,,%IX114.7,PID6
+,Bit8@3,,,%IX115.0,PID6
+,Bit9@3,,,%IX115.1,PID6
+,Bit10@3,,,%IX115.2,PID6
+,Bit11@3,,,%IX115.3,PID6
+,Bit12@3,,,%IX115.4,PID6
+,Bit13@3,,,%IX115.5,PID6
+,Bit14@3,,,%IX115.6,PID6
+,Bit15@3,,,%IX115.7,PID6
+,AL SP W,,Trigger variable,%QX90.0,PID6
+,AL SP W@1,,Write Single Register,%QW46,PID6
+,AL SP W[0],,0x1027,%QW46,PID6
+,Bit0@4,,,%QX92.0,PID6
+,Bit1@4,,,%QX92.1,PID6
+,Bit2@4,,,%QX92.2,PID6
+,Bit3@4,,,%QX92.3,PID6
+,Bit4@4,,,%QX92.4,PID6
+,Bit5@4,,,%QX92.5,PID6
+,Bit6@4,,,%QX92.6,PID6
+,Bit7@4,,,%QX92.7,PID6
+,Bit8@4,,,%QX93.0,PID6
+,Bit9@4,,,%QX93.1,PID6
+,Bit10@4,,,%QX93.2,PID6
+,Bit11@4,,,%QX93.3,PID6
+,Bit12@4,,,%QX93.4,PID6
+,Bit13@4,,,%QX93.5,PID6
+,Bit14@4,,,%QX93.6,PID6
+,Bit15@4,,,%QX93.7,PID6
+,Runmode_Read,,Read Coils,%IB116,PID6
+,Runmode_Read[0],,Read Coils,%IB116,PID6
+,Bit0@5,,0x0814,%IX116.0,PID6
+,Bit1@5,,Read Coils,%IX116.1,PID6
+,Bit2@5,,Read Coils,%IX116.2,PID6
+,Bit3@5,,Read Coils,%IX116.3,PID6
+,Bit4@5,,Read Coils,%IX116.4,PID6
+,Bit5@5,,Read Coils,%IX116.5,PID6
+,Bit6@5,,Read Coils,%IX116.6,PID6
+,Bit7@5,,Read Coils,%IX116.7,PID6
+,Runmode_Write,,Trigger variable,%QX94.0,PID6
+,Runmode_Write@1,,Write Single Coil,%QB95,PID6
+,Runmode_Write[0],,Write Single Coil,%QB95,PID6
+,Bit0@6,,0x0814,%QX95.0,PID6
+,Bit1@6,,Write Single Coil,%QX95.1,PID6
+,Bit2@6,,Write Single Coil,%QX95.2,PID6
+,Bit3@6,,Write Single Coil,%QX95.3,PID6
+,Bit4@6,,Write Single Coil,%QX95.4,PID6
+,Bit5@6,,Write Single Coil,%QX95.5,PID6
+,Bit6@6,,Write Single Coil,%QX95.6,PID6
+,Bit7@6,,Write Single Coil,%QX95.7,PID6
+,Ctrl_Mode_Read,,Read Holding Registers,%IW59,PID6
+,Ctrl_Mode_Read[0],,0x1005,%IW59,PID6
+,Bit0@7,,,%IX118.0,PID6
+,Bit1@7,,,%IX118.1,PID6
+,Bit2@7,,,%IX118.2,PID6
+,Bit3@7,,,%IX118.3,PID6
+,Bit4@7,,,%IX118.4,PID6
+,Bit5@7,,,%IX118.5,PID6
+,Bit6@7,,,%IX118.6,PID6
+,Bit7@7,,,%IX118.7,PID6
+,Bit8@5,,,%IX119.0,PID6
+,Bit9@5,,,%IX119.1,PID6
+,Bit10@5,,,%IX119.2,PID6
+,Bit11@5,,,%IX119.3,PID6
+,Bit12@5,,,%IX119.4,PID6
+,Bit13@5,,,%IX119.5,PID6
+,Bit14@5,,,%IX119.6,PID6
+,Bit15@5,,,%IX119.7,PID6

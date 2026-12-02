@@ -1,0 +1,52 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%ID116,Module_12
+Application.GVL.M12_TC[1],Ch1,,,%ID116,Module_12
+Application.GVL.M12_TC[2],Ch2,,,%ID117,Module_12
+Application.GVL.M12_TC[3],Ch3,,,%ID118,Module_12
+Application.GVL.M12_TC[4],Ch4,,,%ID119,Module_12
+Application.GVL.M12_TC[5],Ch5,,,%ID120,Module_12
+Application.GVL.M12_TC[6],Ch6,,,%ID121,Module_12
+Application.GVL.M12_TC[7],Ch7,,,%ID122,Module_12
+Application.GVL.M12_TC[8],Ch8,,,%ID123,Module_12
+,Status,,,%IB496,Module_12
+,,,Undefined Byte 0,%IB496,Module_12
+,@1,,Undefined Byte 1,%IB497,Module_12
+,@2,,Undefined Byte 2,%IB498,Module_12
+,Module Status,,,%IB499,Module_12
+,Module Failed,,,%IX499.0,Module_12
+,@3,,Undefined Bit 1,%IX499.1,Module_12
+,Module Not Ready,,,%IX499.2,Module_12
+,@4,,Undefined Byte 4,%IB500,Module_12
+,Burnout Errors,,,%IB501,Module_12
+,Burnout Error Ch1,,,%IX501.0,Module_12
+,Burnout Error Ch2,,,%IX501.1,Module_12
+,Burnout Error Ch3,,,%IX501.2,Module_12
+,Burnout Error Ch4,,,%IX501.3,Module_12
+,Burnout Error Ch5,,,%IX501.4,Module_12
+,Burnout Error Ch6,,,%IX501.5,Module_12
+,Burnout Error Ch7,,,%IX501.6,Module_12
+,Burnout Error Ch8,,,%IX501.7,Module_12
+,@5,,Undefined Byte 6,%IB502,Module_12
+,Under Range Errors,,,%IB503,Module_12
+,Under Range Error Ch1,,,%IX503.0,Module_12
+,Under Range Error Ch2,,,%IX503.1,Module_12
+,Under Range Error Ch3,,,%IX503.2,Module_12
+,Under Range Error Ch4,,,%IX503.3,Module_12
+,Under Range Error Ch5,,,%IX503.4,Module_12
+,Under Range Error Ch6,,,%IX503.5,Module_12
+,Under Range Error Ch7,,,%IX503.6,Module_12
+,Under Range Error Ch8,,,%IX503.7,Module_12
+,@6,,Undefined Byte 8,%IB504,Module_12
+,@7,,Undefined Byte 9,%IB505,Module_12
+,@8,,Undefined Byte 10,%IB506,Module_12
+,Over Range Errors,,,%IB507,Module_12
+,Over Range Error Ch1,,,%IX507.0,Module_12
+,Over Range Error Ch2,,,%IX507.1,Module_12
+,Over Range Error Ch3,,,%IX507.2,Module_12
+,Over Range Error Ch4,,,%IX507.3,Module_12
+,Over Range Error Ch5,,,%IX507.4,Module_12
+,Over Range Error Ch6,,,%IX507.5,Module_12
+,Over Range Error Ch7,,,%IX507.6,Module_12
+,Over Range Error Ch8,,,%IX507.7,Module_12

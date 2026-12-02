@@ -1,0 +1,399 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Temp Read,,Read Holding Registers,%IW0,TIC_3406_91
+,Temp Read[0],,0x1000,%IW0,TIC_3406_91
+,Bit0,,,%IX0.0,TIC_3406_91
+,Bit1,,,%IX0.1,TIC_3406_91
+,Bit2,,,%IX0.2,TIC_3406_91
+,Bit3,,,%IX0.3,TIC_3406_91
+,Bit4,,,%IX0.4,TIC_3406_91
+,Bit5,,,%IX0.5,TIC_3406_91
+,Bit6,,,%IX0.6,TIC_3406_91
+,Bit7,,,%IX0.7,TIC_3406_91
+,Bit8,,,%IX1.0,TIC_3406_91
+,Bit9,,,%IX1.1,TIC_3406_91
+,Bit10,,,%IX1.2,TIC_3406_91
+,Bit11,,,%IX1.3,TIC_3406_91
+,Bit12,,,%IX1.4,TIC_3406_91
+,Bit13,,,%IX1.5,TIC_3406_91
+,Bit14,,,%IX1.6,TIC_3406_91
+,Bit15,,,%IX1.7,TIC_3406_91
+,SV SP W,,Trigger variable,%QX0.0,TIC_3406_91
+,SV SP W@1,,Write Single Register,%QW1,TIC_3406_91
+,SV SP W[0],,0x1001,%QW1,TIC_3406_91
+,Bit0@1,,,%QX2.0,TIC_3406_91
+,Bit1@1,,,%QX2.1,TIC_3406_91
+,Bit2@1,,,%QX2.2,TIC_3406_91
+,Bit3@1,,,%QX2.3,TIC_3406_91
+,Bit4@1,,,%QX2.4,TIC_3406_91
+,Bit5@1,,,%QX2.5,TIC_3406_91
+,Bit6@1,,,%QX2.6,TIC_3406_91
+,Bit7@1,,,%QX2.7,TIC_3406_91
+,Bit8@1,,,%QX3.0,TIC_3406_91
+,Bit9@1,,,%QX3.1,TIC_3406_91
+,Bit10@1,,,%QX3.2,TIC_3406_91
+,Bit11@1,,,%QX3.3,TIC_3406_91
+,Bit12@1,,,%QX3.4,TIC_3406_91
+,Bit13@1,,,%QX3.5,TIC_3406_91
+,Bit14@1,,,%QX3.6,TIC_3406_91
+,Bit15@1,,,%QX3.7,TIC_3406_91
+,Runmode Wire,,Trigger variable,%QX4.0,TIC_3406_91
+,Runmode Wire@1,,Write Single Coil,%QB5,TIC_3406_91
+,Runmode Wire[0],,Write Single Coil,%QB5,TIC_3406_91
+,Bit0@2,,0x0814,%QX5.0,TIC_3406_91
+,Bit1@2,,Write Single Coil,%QX5.1,TIC_3406_91
+,Bit2@2,,Write Single Coil,%QX5.2,TIC_3406_91
+,Bit3@2,,Write Single Coil,%QX5.3,TIC_3406_91
+,Bit4@2,,Write Single Coil,%QX5.4,TIC_3406_91
+,Bit5@2,,Write Single Coil,%QX5.5,TIC_3406_91
+,Bit6@2,,Write Single Coil,%QX5.6,TIC_3406_91
+,Bit7@2,,Write Single Coil,%QX5.7,TIC_3406_91
+,Temp Read,,Read Holding Registers,%IW1,TIC_3001_92
+,Temp Read[0],,0x1000,%IW1,TIC_3001_92
+,Bit0,,,%IX2.0,TIC_3001_92
+,Bit1,,,%IX2.1,TIC_3001_92
+,Bit2,,,%IX2.2,TIC_3001_92
+,Bit3,,,%IX2.3,TIC_3001_92
+,Bit4,,,%IX2.4,TIC_3001_92
+,Bit5,,,%IX2.5,TIC_3001_92
+,Bit6,,,%IX2.6,TIC_3001_92
+,Bit7,,,%IX2.7,TIC_3001_92
+,Bit8,,,%IX3.0,TIC_3001_92
+,Bit9,,,%IX3.1,TIC_3001_92
+,Bit10,,,%IX3.2,TIC_3001_92
+,Bit11,,,%IX3.3,TIC_3001_92
+,Bit12,,,%IX3.4,TIC_3001_92
+,Bit13,,,%IX3.5,TIC_3001_92
+,Bit14,,,%IX3.6,TIC_3001_92
+,Bit15,,,%IX3.7,TIC_3001_92
+,SV SP W,,Trigger variable,%QX6.0,TIC_3001_92
+,SV SP W@1,,Write Single Register,%QW4,TIC_3001_92
+,SV SP W[0],,0x1001,%QW4,TIC_3001_92
+,Bit0@1,,,%QX8.0,TIC_3001_92
+,Bit1@1,,,%QX8.1,TIC_3001_92
+,Bit2@1,,,%QX8.2,TIC_3001_92
+,Bit3@1,,,%QX8.3,TIC_3001_92
+,Bit4@1,,,%QX8.4,TIC_3001_92
+,Bit5@1,,,%QX8.5,TIC_3001_92
+,Bit6@1,,,%QX8.6,TIC_3001_92
+,Bit7@1,,,%QX8.7,TIC_3001_92
+,Bit8@1,,,%QX9.0,TIC_3001_92
+,Bit9@1,,,%QX9.1,TIC_3001_92
+,Bit10@1,,,%QX9.2,TIC_3001_92
+,Bit11@1,,,%QX9.3,TIC_3001_92
+,Bit12@1,,,%QX9.4,TIC_3001_92
+,Bit13@1,,,%QX9.5,TIC_3001_92
+,Bit14@1,,,%QX9.6,TIC_3001_92
+,Bit15@1,,,%QX9.7,TIC_3001_92
+,Runmode Wire,,Trigger variable,%QX10.0,TIC_3001_92
+,Runmode Wire@1,,Write Single Coil,%QB11,TIC_3001_92
+,Runmode Wire[0],,Write Single Coil,%QB11,TIC_3001_92
+,Bit0@2,,0x0814,%QX11.0,TIC_3001_92
+,Bit1@2,,Write Single Coil,%QX11.1,TIC_3001_92
+,Bit2@2,,Write Single Coil,%QX11.2,TIC_3001_92
+,Bit3@2,,Write Single Coil,%QX11.3,TIC_3001_92
+,Bit4@2,,Write Single Coil,%QX11.4,TIC_3001_92
+,Bit5@2,,Write Single Coil,%QX11.5,TIC_3001_92
+,Bit6@2,,Write Single Coil,%QX11.6,TIC_3001_92
+,Bit7@2,,Write Single Coil,%QX11.7,TIC_3001_92
+,Temp Read,,Read Holding Registers,%IW2,TIC_3002_93
+,Temp Read[0],,0x1000,%IW2,TIC_3002_93
+,Bit0,,,%IX4.0,TIC_3002_93
+,Bit1,,,%IX4.1,TIC_3002_93
+,Bit2,,,%IX4.2,TIC_3002_93
+,Bit3,,,%IX4.3,TIC_3002_93
+,Bit4,,,%IX4.4,TIC_3002_93
+,Bit5,,,%IX4.5,TIC_3002_93
+,Bit6,,,%IX4.6,TIC_3002_93
+,Bit7,,,%IX4.7,TIC_3002_93
+,Bit8,,,%IX5.0,TIC_3002_93
+,Bit9,,,%IX5.1,TIC_3002_93
+,Bit10,,,%IX5.2,TIC_3002_93
+,Bit11,,,%IX5.3,TIC_3002_93
+,Bit12,,,%IX5.4,TIC_3002_93
+,Bit13,,,%IX5.5,TIC_3002_93
+,Bit14,,,%IX5.6,TIC_3002_93
+,Bit15,,,%IX5.7,TIC_3002_93
+,SV SP W,,Trigger variable,%QX12.0,TIC_3002_93
+,SV SP W@1,,Write Single Register,%QW7,TIC_3002_93
+,SV SP W[0],,0x1001,%QW7,TIC_3002_93
+,Bit0@1,,,%QX14.0,TIC_3002_93
+,Bit1@1,,,%QX14.1,TIC_3002_93
+,Bit2@1,,,%QX14.2,TIC_3002_93
+,Bit3@1,,,%QX14.3,TIC_3002_93
+,Bit4@1,,,%QX14.4,TIC_3002_93
+,Bit5@1,,,%QX14.5,TIC_3002_93
+,Bit6@1,,,%QX14.6,TIC_3002_93
+,Bit7@1,,,%QX14.7,TIC_3002_93
+,Bit8@1,,,%QX15.0,TIC_3002_93
+,Bit9@1,,,%QX15.1,TIC_3002_93
+,Bit10@1,,,%QX15.2,TIC_3002_93
+,Bit11@1,,,%QX15.3,TIC_3002_93
+,Bit12@1,,,%QX15.4,TIC_3002_93
+,Bit13@1,,,%QX15.5,TIC_3002_93
+,Bit14@1,,,%QX15.6,TIC_3002_93
+,Bit15@1,,,%QX15.7,TIC_3002_93
+,Runmode Wire,,Trigger variable,%QX16.0,TIC_3002_93
+,Runmode Wire@1,,Write Single Coil,%QB17,TIC_3002_93
+,Runmode Wire[0],,Write Single Coil,%QB17,TIC_3002_93
+,Bit0@2,,0x0814,%QX17.0,TIC_3002_93
+,Bit1@2,,Write Single Coil,%QX17.1,TIC_3002_93
+,Bit2@2,,Write Single Coil,%QX17.2,TIC_3002_93
+,Bit3@2,,Write Single Coil,%QX17.3,TIC_3002_93
+,Bit4@2,,Write Single Coil,%QX17.4,TIC_3002_93
+,Bit5@2,,Write Single Coil,%QX17.5,TIC_3002_93
+,Bit6@2,,Write Single Coil,%QX17.6,TIC_3002_93
+,Bit7@2,,Write Single Coil,%QX17.7,TIC_3002_93
+,Temp Read,,Read Holding Registers,%IW3,TIC_3003_94
+,Temp Read[0],,0x1000,%IW3,TIC_3003_94
+,Bit0,,,%IX6.0,TIC_3003_94
+,Bit1,,,%IX6.1,TIC_3003_94
+,Bit2,,,%IX6.2,TIC_3003_94
+,Bit3,,,%IX6.3,TIC_3003_94
+,Bit4,,,%IX6.4,TIC_3003_94
+,Bit5,,,%IX6.5,TIC_3003_94
+,Bit6,,,%IX6.6,TIC_3003_94
+,Bit7,,,%IX6.7,TIC_3003_94
+,Bit8,,,%IX7.0,TIC_3003_94
+,Bit9,,,%IX7.1,TIC_3003_94
+,Bit10,,,%IX7.2,TIC_3003_94
+,Bit11,,,%IX7.3,TIC_3003_94
+,Bit12,,,%IX7.4,TIC_3003_94
+,Bit13,,,%IX7.5,TIC_3003_94
+,Bit14,,,%IX7.6,TIC_3003_94
+,Bit15,,,%IX7.7,TIC_3003_94
+,SV SP W,,Trigger variable,%QX18.0,TIC_3003_94
+,SV SP W@1,,Write Single Register,%QW10,TIC_3003_94
+,SV SP W[0],,0x1001,%QW10,TIC_3003_94
+,Bit0@1,,,%QX20.0,TIC_3003_94
+,Bit1@1,,,%QX20.1,TIC_3003_94
+,Bit2@1,,,%QX20.2,TIC_3003_94
+,Bit3@1,,,%QX20.3,TIC_3003_94
+,Bit4@1,,,%QX20.4,TIC_3003_94
+,Bit5@1,,,%QX20.5,TIC_3003_94
+,Bit6@1,,,%QX20.6,TIC_3003_94
+,Bit7@1,,,%QX20.7,TIC_3003_94
+,Bit8@1,,,%QX21.0,TIC_3003_94
+,Bit9@1,,,%QX21.1,TIC_3003_94
+,Bit10@1,,,%QX21.2,TIC_3003_94
+,Bit11@1,,,%QX21.3,TIC_3003_94
+,Bit12@1,,,%QX21.4,TIC_3003_94
+,Bit13@1,,,%QX21.5,TIC_3003_94
+,Bit14@1,,,%QX21.6,TIC_3003_94
+,Bit15@1,,,%QX21.7,TIC_3003_94
+,Runmode Wire,,Trigger variable,%QX22.0,TIC_3003_94
+,Runmode Wire@1,,Write Single Coil,%QB23,TIC_3003_94
+,Runmode Wire[0],,Write Single Coil,%QB23,TIC_3003_94
+,Bit0@2,,0x0814,%QX23.0,TIC_3003_94
+,Bit1@2,,Write Single Coil,%QX23.1,TIC_3003_94
+,Bit2@2,,Write Single Coil,%QX23.2,TIC_3003_94
+,Bit3@2,,Write Single Coil,%QX23.3,TIC_3003_94
+,Bit4@2,,Write Single Coil,%QX23.4,TIC_3003_94
+,Bit5@2,,Write Single Coil,%QX23.5,TIC_3003_94
+,Bit6@2,,Write Single Coil,%QX23.6,TIC_3003_94
+,Bit7@2,,Write Single Coil,%QX23.7,TIC_3003_94
+,Temp Read,,Read Holding Registers,%IW4,TIC_3004_95
+,Temp Read[0],,0x1000,%IW4,TIC_3004_95
+,Bit0,,,%IX8.0,TIC_3004_95
+,Bit1,,,%IX8.1,TIC_3004_95
+,Bit2,,,%IX8.2,TIC_3004_95
+,Bit3,,,%IX8.3,TIC_3004_95
+,Bit4,,,%IX8.4,TIC_3004_95
+,Bit5,,,%IX8.5,TIC_3004_95
+,Bit6,,,%IX8.6,TIC_3004_95
+,Bit7,,,%IX8.7,TIC_3004_95
+,Bit8,,,%IX9.0,TIC_3004_95
+,Bit9,,,%IX9.1,TIC_3004_95
+,Bit10,,,%IX9.2,TIC_3004_95
+,Bit11,,,%IX9.3,TIC_3004_95
+,Bit12,,,%IX9.4,TIC_3004_95
+,Bit13,,,%IX9.5,TIC_3004_95
+,Bit14,,,%IX9.6,TIC_3004_95
+,Bit15,,,%IX9.7,TIC_3004_95
+,SV SP W,,Trigger variable,%QX24.0,TIC_3004_95
+,SV SP W@1,,Write Single Register,%QW13,TIC_3004_95
+,SV SP W[0],,0x1001,%QW13,TIC_3004_95
+,Bit0@1,,,%QX26.0,TIC_3004_95
+,Bit1@1,,,%QX26.1,TIC_3004_95
+,Bit2@1,,,%QX26.2,TIC_3004_95
+,Bit3@1,,,%QX26.3,TIC_3004_95
+,Bit4@1,,,%QX26.4,TIC_3004_95
+,Bit5@1,,,%QX26.5,TIC_3004_95
+,Bit6@1,,,%QX26.6,TIC_3004_95
+,Bit7@1,,,%QX26.7,TIC_3004_95
+,Bit8@1,,,%QX27.0,TIC_3004_95
+,Bit9@1,,,%QX27.1,TIC_3004_95
+,Bit10@1,,,%QX27.2,TIC_3004_95
+,Bit11@1,,,%QX27.3,TIC_3004_95
+,Bit12@1,,,%QX27.4,TIC_3004_95
+,Bit13@1,,,%QX27.5,TIC_3004_95
+,Bit14@1,,,%QX27.6,TIC_3004_95
+,Bit15@1,,,%QX27.7,TIC_3004_95
+,Runmode Wire,,Trigger variable,%QX28.0,TIC_3004_95
+,Runmode Wire@1,,Write Single Coil,%QB29,TIC_3004_95
+,Runmode Wire[0],,Write Single Coil,%QB29,TIC_3004_95
+,Bit0@2,,0x0814,%QX29.0,TIC_3004_95
+,Bit1@2,,Write Single Coil,%QX29.1,TIC_3004_95
+,Bit2@2,,Write Single Coil,%QX29.2,TIC_3004_95
+,Bit3@2,,Write Single Coil,%QX29.3,TIC_3004_95
+,Bit4@2,,Write Single Coil,%QX29.4,TIC_3004_95
+,Bit5@2,,Write Single Coil,%QX29.5,TIC_3004_95
+,Bit6@2,,Write Single Coil,%QX29.6,TIC_3004_95
+,Bit7@2,,Write Single Coil,%QX29.7,TIC_3004_95
+,Temp Read,,Read Holding Registers,%IW5,Mixer_3
+,Temp Read[0],,0x1000,%IW5,Mixer_3
+,Bit0,,,%IX10.0,Mixer_3
+,Bit1,,,%IX10.1,Mixer_3
+,Bit2,,,%IX10.2,Mixer_3
+,Bit3,,,%IX10.3,Mixer_3
+,Bit4,,,%IX10.4,Mixer_3
+,Bit5,,,%IX10.5,Mixer_3
+,Bit6,,,%IX10.6,Mixer_3
+,Bit7,,,%IX10.7,Mixer_3
+,Bit8,,,%IX11.0,Mixer_3
+,Bit9,,,%IX11.1,Mixer_3
+,Bit10,,,%IX11.2,Mixer_3
+,Bit11,,,%IX11.3,Mixer_3
+,Bit12,,,%IX11.4,Mixer_3
+,Bit13,,,%IX11.5,Mixer_3
+,Bit14,,,%IX11.6,Mixer_3
+,Bit15,,,%IX11.7,Mixer_3
+,SV SP W,,Trigger variable,%QX30.0,Mixer_3
+,SV SP W@1,,Write Single Register,%QW16,Mixer_3
+,SV SP W[0],,0x1001,%QW16,Mixer_3
+,Bit0@1,,,%QX32.0,Mixer_3
+,Bit1@1,,,%QX32.1,Mixer_3
+,Bit2@1,,,%QX32.2,Mixer_3
+,Bit3@1,,,%QX32.3,Mixer_3
+,Bit4@1,,,%QX32.4,Mixer_3
+,Bit5@1,,,%QX32.5,Mixer_3
+,Bit6@1,,,%QX32.6,Mixer_3
+,Bit7@1,,,%QX32.7,Mixer_3
+,Bit8@1,,,%QX33.0,Mixer_3
+,Bit9@1,,,%QX33.1,Mixer_3
+,Bit10@1,,,%QX33.2,Mixer_3
+,Bit11@1,,,%QX33.3,Mixer_3
+,Bit12@1,,,%QX33.4,Mixer_3
+,Bit13@1,,,%QX33.5,Mixer_3
+,Bit14@1,,,%QX33.6,Mixer_3
+,Bit15@1,,,%QX33.7,Mixer_3
+,Runmode Wire,,Trigger variable,%QX34.0,Mixer_3
+,Runmode Wire@1,,Write Single Coil,%QB35,Mixer_3
+,Runmode Wire[0],,Write Single Coil,%QB35,Mixer_3
+,Bit0@2,,0x0814,%QX35.0,Mixer_3
+,Bit1@2,,Write Single Coil,%QX35.1,Mixer_3
+,Bit2@2,,Write Single Coil,%QX35.2,Mixer_3
+,Bit3@2,,Write Single Coil,%QX35.3,Mixer_3
+,Bit4@2,,Write Single Coil,%QX35.4,Mixer_3
+,Bit5@2,,Write Single Coil,%QX35.5,Mixer_3
+,Bit6@2,,Write Single Coil,%QX35.6,Mixer_3
+,Bit7@2,,Write Single Coil,%QX35.7,Mixer_3
+,Temp Read,,Read Holding Registers,%IW6,VFD_3800_106
+,Temp Read[0],,0x0017,%IW6,VFD_3800_106
+,Bit0,,,%IX12.0,VFD_3800_106
+,Bit1,,,%IX12.1,VFD_3800_106
+,Bit2,,,%IX12.2,VFD_3800_106
+,Bit3,,,%IX12.3,VFD_3800_106
+,Bit4,,,%IX12.4,VFD_3800_106
+,Bit5,,,%IX12.5,VFD_3800_106
+,Bit6,,,%IX12.6,VFD_3800_106
+,Bit7,,,%IX12.7,VFD_3800_106
+,Bit8,,,%IX13.0,VFD_3800_106
+,Bit9,,,%IX13.1,VFD_3800_106
+,Bit10,,,%IX13.2,VFD_3800_106
+,Bit11,,,%IX13.3,VFD_3800_106
+,Bit12,,,%IX13.4,VFD_3800_106
+,Bit13,,,%IX13.5,VFD_3800_106
+,Bit14,,,%IX13.6,VFD_3800_106
+,Bit15,,,%IX13.7,VFD_3800_106
+,Temp Read,,Read Holding Registers,%IW7,VFD_3500_105
+,Temp Read[0],,0x0017,%IW7,VFD_3500_105
+,Bit0,,,%IX14.0,VFD_3500_105
+,Bit1,,,%IX14.1,VFD_3500_105
+,Bit2,,,%IX14.2,VFD_3500_105
+,Bit3,,,%IX14.3,VFD_3500_105
+,Bit4,,,%IX14.4,VFD_3500_105
+,Bit5,,,%IX14.5,VFD_3500_105
+,Bit6,,,%IX14.6,VFD_3500_105
+,Bit7,,,%IX14.7,VFD_3500_105
+,Bit8,,,%IX15.0,VFD_3500_105
+,Bit9,,,%IX15.1,VFD_3500_105
+,Bit10,,,%IX15.2,VFD_3500_105
+,Bit11,,,%IX15.3,VFD_3500_105
+,Bit12,,,%IX15.4,VFD_3500_105
+,Bit13,,,%IX15.5,VFD_3500_105
+,Bit14,,,%IX15.6,VFD_3500_105
+,Bit15,,,%IX15.7,VFD_3500_105
+,Temp Read,,Read Holding Registers,%IW8,VFD_3200_104
+,Temp Read[0],,0x0017,%IW8,VFD_3200_104
+,Bit0,,,%IX16.0,VFD_3200_104
+,Bit1,,,%IX16.1,VFD_3200_104
+,Bit2,,,%IX16.2,VFD_3200_104
+,Bit3,,,%IX16.3,VFD_3200_104
+,Bit4,,,%IX16.4,VFD_3200_104
+,Bit5,,,%IX16.5,VFD_3200_104
+,Bit6,,,%IX16.6,VFD_3200_104
+,Bit7,,,%IX16.7,VFD_3200_104
+,Bit8,,,%IX17.0,VFD_3200_104
+,Bit9,,,%IX17.1,VFD_3200_104
+,Bit10,,,%IX17.2,VFD_3200_104
+,Bit11,,,%IX17.3,VFD_3200_104
+,Bit12,,,%IX17.4,VFD_3200_104
+,Bit13,,,%IX17.5,VFD_3200_104
+,Bit14,,,%IX17.6,VFD_3200_104
+,Bit15,,,%IX17.7,VFD_3200_104
+,Temp Read,,Read Holding Registers,%IW9,VFD_3103_103
+,Temp Read[0],,0x0017,%IW9,VFD_3103_103
+,Bit0,,,%IX18.0,VFD_3103_103
+,Bit1,,,%IX18.1,VFD_3103_103
+,Bit2,,,%IX18.2,VFD_3103_103
+,Bit3,,,%IX18.3,VFD_3103_103
+,Bit4,,,%IX18.4,VFD_3103_103
+,Bit5,,,%IX18.5,VFD_3103_103
+,Bit6,,,%IX18.6,VFD_3103_103
+,Bit7,,,%IX18.7,VFD_3103_103
+,Bit8,,,%IX19.0,VFD_3103_103
+,Bit9,,,%IX19.1,VFD_3103_103
+,Bit10,,,%IX19.2,VFD_3103_103
+,Bit11,,,%IX19.3,VFD_3103_103
+,Bit12,,,%IX19.4,VFD_3103_103
+,Bit13,,,%IX19.5,VFD_3103_103
+,Bit14,,,%IX19.6,VFD_3103_103
+,Bit15,,,%IX19.7,VFD_3103_103
+,Temp Read,,Read Holding Registers,%IW10,VFD_3024_102
+,Temp Read[0],,0x0017,%IW10,VFD_3024_102
+,Bit0,,,%IX20.0,VFD_3024_102
+,Bit1,,,%IX20.1,VFD_3024_102
+,Bit2,,,%IX20.2,VFD_3024_102
+,Bit3,,,%IX20.3,VFD_3024_102
+,Bit4,,,%IX20.4,VFD_3024_102
+,Bit5,,,%IX20.5,VFD_3024_102
+,Bit6,,,%IX20.6,VFD_3024_102
+,Bit7,,,%IX20.7,VFD_3024_102
+,Bit8,,,%IX21.0,VFD_3024_102
+,Bit9,,,%IX21.1,VFD_3024_102
+,Bit10,,,%IX21.2,VFD_3024_102
+,Bit11,,,%IX21.3,VFD_3024_102
+,Bit12,,,%IX21.4,VFD_3024_102
+,Bit13,,,%IX21.5,VFD_3024_102
+,Bit14,,,%IX21.6,VFD_3024_102
+,Bit15,,,%IX21.7,VFD_3024_102
+,Temp Read,,Read Holding Registers,%IW11,VFD_3023_101
+,Temp Read[0],,0x0017,%IW11,VFD_3023_101
+,Bit0,,,%IX22.0,VFD_3023_101
+,Bit1,,,%IX22.1,VFD_3023_101
+,Bit2,,,%IX22.2,VFD_3023_101
+,Bit3,,,%IX22.3,VFD_3023_101
+,Bit4,,,%IX22.4,VFD_3023_101
+,Bit5,,,%IX22.5,VFD_3023_101
+,Bit6,,,%IX22.6,VFD_3023_101
+,Bit7,,,%IX22.7,VFD_3023_101
+,Bit8,,,%IX23.0,VFD_3023_101
+,Bit9,,,%IX23.1,VFD_3023_101
+,Bit10,,,%IX23.2,VFD_3023_101
+,Bit11,,,%IX23.3,VFD_3023_101
+,Bit12,,,%IX23.4,VFD_3023_101
+,Bit13,,,%IX23.5,VFD_3023_101
+,Bit14,,,%IX23.6,VFD_3023_101
+,Bit15,,,%IX23.7,VFD_3023_101

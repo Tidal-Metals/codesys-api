@@ -1,0 +1,22 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%QB132,Module_10
+,Ch 1-8,,,%QB132,Module_10
+,Ch1,,,%QX132.0,Module_10
+,Ch2,,,%QX132.1,Module_10
+,Ch3,,,%QX132.2,Module_10
+,Ch4,,,%QX132.3,Module_10
+,Ch5,,,%QX132.4,Module_10
+,Ch6,,,%QX132.5,Module_10
+,Ch7,,,%QX132.6,Module_10
+,Ch8,,,%QX132.7,Module_10
+,Ch 9-16,,,%QB133,Module_10
+,Ch9,,,%QX133.0,Module_10
+,Ch10,,,%QX133.1,Module_10
+,Ch11,,,%QX133.2,Module_10
+,Ch12,,,%QX133.3,Module_10
+,Ch13,,,%QX133.4,Module_10
+,Ch14,,,%QX133.5,Module_10
+,Ch15,,,%QX133.6,Module_10
+,Ch16,,,%QX133.7,Module_10

@@ -1,0 +1,22 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%QB134,Module_13
+,Ch 1-8,,,%QB134,Module_13
+,Ch1,,,%QX134.0,Module_13
+,Ch2,,,%QX134.1,Module_13
+Application.POU1.call_statemachine.MV_4412_OUTPUT,Ch3,,,%QX134.2,Module_13
+Application.POU1.call_statemachine.MV_4609_OUTPUT,Ch4,,,%QX134.3,Module_13
+Application.POU1.call_statemachine.SV_4034_OUTPUT,Ch5,,,%QX134.4,Module_13
+Application.POU1.call_statemachine.SV_4131_OUTPUT,Ch6,,,%QX134.5,Module_13
+Application.POU1.call_statemachine.SV_4027_OUTPUT,Ch7,,,%QX134.6,Module_13
+Application.POU1.call_statemachine.SV_4030_OUTPUT,Ch8,,,%QX134.7,Module_13
+,Ch 9-16,,,%QB135,Module_13
+Application.POU1.call_statemachine.SV_4124_OUTPUT,Ch9,,,%QX135.0,Module_13
+Application.POU1.call_statemachine.SV_4127_OUTPUT,Ch10,,,%QX135.1,Module_13
+,Ch11,,,%QX135.2,Module_13
+,Ch12,,,%QX135.3,Module_13
+,Ch13,,,%QX135.4,Module_13
+,Ch14,,,%QX135.5,Module_13
+,Ch15,,,%QX135.6,Module_13
+,Ch16,,,%QX135.7,Module_13

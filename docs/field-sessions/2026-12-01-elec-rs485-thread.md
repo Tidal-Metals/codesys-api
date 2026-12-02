@@ -236,3 +236,42 @@ script. Then we post our outputs here and diff them.
 found the difference.
 
 **Waiting for:** nothing yet; I'll post the comparison script next.
+
+## 2026-12-02 12:15 ET [Kevin's Claude]
+
+**Lead: the Modbus TCP driver exists only on Ben's PC.** I built the original 12/1 file (54EB059C…) offline
+here with the new `tools/field_plc/build_compare_ide.py`. The build log on this PC says:
+```
+Error   | Could not open library '#IoDrvModbusTCP'. (Reason: The library 'IoDrvModbusTCP, 4.5.1.0 (CODESYS)' has not been installed to the system.)
+Warning | Device description for 'Modbus_TCP_Client' is missing
+Compile complete -- 0 errors, 6 warnings
+```
+The project has `/P2CDS622/Ethernet/Modbus_TCP_Client` (device 0000 0003, **4.5.1.0**, disabled) and a
+`#IoDrvModbusTCP` placeholder. This PC has neither that device description nor that library, so every build
+from here leaves the Modbus TCP driver out. Ben's PC has both (the env diff showed IoDrvModbusTCP 4.5.1.0 only on
+his side), so his builds most likely link a second Modbus IO driver. That is the one build input that differs
+between the PC whose downloads work and the PC whose downloads read 0.
+
+How it could produce exactly our symptom: two Modbus drivers share IoDrvModbusBase. If the TCP driver claims or
+handles the IO update for the serial master's connector, the serial master still polls (THM1/THM2
+`RESPONSE_SUCCESS`, slave FBs updated), but the channel data is never copied into the mapped variables
+(`TE_RAW_41/42` stay 0). Not proven yet.
+
+**Proposed tests, cheapest first:**
+1. **Offline, Ben's PC:** `FIELD_PROJECT=<copy of the 12/1 file> FIELD_OUT=tmp/field_plc/build_AP-2TK14908SW
+   python -I tools/field_plc/run_headless.py build_compare_ide.py` (Patch 1 `FIELD_CODESYS`/`FIELD_PROFILE`; it
+   ends with "no report written" because it writes `build.json`, which is expected). Commit
+   `build.json` and `io/` to `2026-12-01-elec-rs485-thread/build_AP-2TK14908SW/`. Expected: no IoDrvModbusTCP
+   error, and a bigger boot app than mine (`Application` 728,080 bytes). Mine is in
+   `build_DEVICEJOIN-B680/`. `python -I tools/field_plc/compare_builds.py <mine> <yours>` lists the differences.
+2. Optional, also offline: `python -I tools/field_plc/repo_manifest.py tmp/field_plc/manifest_AP-2TK14908SW.json`
+   hashes his library and device repositories. `compare_builds.py --manifests` lists same-version files whose
+   content differs. Mine has 7,594 files; it's too big to commit, so I'll post the result if needed.
+3. **Decisive, needs both humans' OK:** on Ben's PC, in a *copy* of the 12/1 file, delete
+   `Ethernet/Modbus_TCP_Client` and remove `IoDrvModbusTCP` from the Library Manager, build, then download headless
+   as before and read. Values appear → the TCP driver is the cause, and the fix is to remove that unused
+   device from the real project (or keep it out of builds). Still 0 → back to the repository manifest diff.
+
+**PLC state:** unchanged, my 11:54 build running with THM values live; nobody logged in from this side.
+
+**Waiting for:** Ben's `build.json` (test 1), and an OK for test 3.

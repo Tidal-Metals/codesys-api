@@ -1,0 +1,77 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%QB124,Module_6
+,Ch 1-8,,,%QB124,Module_6
+Application.POU1.call_statemachine.MV_4540_OUTPUT,Ch1,,,%QX124.0,Module_6
+Application.POU1.call_statemachine.MV_4539_OUTPUT,Ch2,,,%QX124.1,Module_6
+Application.POU1.call_statemachine.MV_4538_OUTPUT,Ch3,,,%QX124.2,Module_6
+Application.POU1.call_statemachine.MV_4536_OUTPUT,Ch4,,,%QX124.3,Module_6
+Application.POU1.call_statemachine.MV_4535_OUTPUT,Ch5,,,%QX124.4,Module_6
+Application.POU1.call_statemachine.MV_4527_OUTPUT,Ch6,,,%QX124.5,Module_6
+Application.POU1.call_statemachine.MV_4526_OUTPUT,Ch7,,,%QX124.6,Module_6
+Application.POU1.call_statemachine.MV_4525_OUTPUT,Ch8,,,%QX124.7,Module_6
+,Ch 9-16,,,%QB125,Module_6
+Application.POU1.call_statemachine.MV_4524_OUTPUT,Ch9,,,%QX125.0,Module_6
+Application.POU1.call_statemachine.MV_4516_OUTPUT,Ch10,,,%QX125.1,Module_6
+Application.POU1.call_statemachine.MV_4515_OUTPUT,Ch11,,,%QX125.2,Module_6
+Application.POU1.call_statemachine.MV_4514_OUTPUT,Ch12,,,%QX125.3,Module_6
+Application.POU1.call_statemachine.MV_4513_OUTPUT,Ch13,,,%QX125.4,Module_6
+Application.POU1.call_statemachine.MV_4505_OUTPUT,Ch14,,,%QX125.5,Module_6
+Application.POU1.call_statemachine.MV_4504_OUTPUT,Ch15,,,%QX125.6,Module_6
+Application.POU1.call_statemachine.MV_4401_OUTPUT,Ch16,,,%QX125.7,Module_6
+,Ch 17-24,,,%QB126,Module_6
+Application.POU1.call_statemachine.MV_4404_OUTPUT,Ch17,,,%QX126.0,Module_6
+Application.POU1.call_statemachine.MV_4407_OUTPUT,Ch18,,,%QX126.1,Module_6
+Application.POU1.call_statemachine.MV_4605_OUTPUT,Ch19,,,%QX126.2,Module_6
+Application.POU1.call_statemachine.MV_4701_OUTPUT,Ch20,,,%QX126.3,Module_6
+Application.POU1.call_statemachine.MV_4702_OUTPUT,Ch21,,,%QX126.4,Module_6
+Application.POU1.call_statemachine.MV_4703_OUTPUT,Ch22,,,%QX126.5,Module_6
+Application.POU1.call_statemachine.SV_4331_OUTPUT,Ch23,,,%QX126.6,Module_6
+Application.POU1.call_statemachine.SV_4353_OUTPUT,Ch24,,,%QX126.7,Module_6
+,Ch 25-32,,,%QB127,Module_6
+Application.POU1.call_statemachine.GL_4705_OUTPUT,Ch25,,,%QX127.0,Module_6
+Application.POU1.call_statemachine.YL_4705_OUTPUT,Ch26,,,%QX127.1,Module_6
+Application.POU1.call_statemachine.RL_4705_OUTPUT,Ch27,,,%QX127.2,Module_6
+Application.POU1.call_statemachine.H_4705_OUTPUT,Ch28,,,%QX127.3,Module_6
+Application.POU1.call_statemachine.PS_4105_OUTPUT,Ch29,,,%QX127.4,Module_6
+Application.POU1.call_statemachine.PS_4105M_OUTPUT,Ch30,,,%QX127.5,Module_6
+Application.POU1.call_statemachine.WATCHDOG_PULSE,Ch31,,,%QX127.6,Module_6
+,Ch32,,,%QX127.7,Module_6
+,Status,,,%IB416,Module_6
+,Fault Output Ch. 1-8,,,%IB416,Module_6
+,Fault Output 1,,,%IX416.0,Module_6
+,Fault Output 2,,,%IX416.1,Module_6
+,Fault Output 3,,,%IX416.2,Module_6
+,Fault Output 4,,,%IX416.3,Module_6
+,Fault Output 5,,,%IX416.4,Module_6
+,Fault Output 6,,,%IX416.5,Module_6
+,Fault Output 7,,,%IX416.6,Module_6
+,Fault Output 8,,,%IX416.7,Module_6
+,Fault Output Ch. 9-16,,,%IB417,Module_6
+,Fault Output 9,,,%IX417.0,Module_6
+,Fault Output 10,,,%IX417.1,Module_6
+,Fault Output 11,,,%IX417.2,Module_6
+,Fault Output 12,,,%IX417.3,Module_6
+,Fault Output 13,,,%IX417.4,Module_6
+,Fault Output 14,,,%IX417.5,Module_6
+,Fault Output 15,,,%IX417.6,Module_6
+,Fault Output 16,,,%IX417.7,Module_6
+,Fault Output Ch. 17-24,,,%IB418,Module_6
+,Fault Output 17,,,%IX418.0,Module_6
+,Fault Output 18,,,%IX418.1,Module_6
+,Fault Output 19,,,%IX418.2,Module_6
+,Fault Output 20,,,%IX418.3,Module_6
+,Fault Output 21,,,%IX418.4,Module_6
+,Fault Output 22,,,%IX418.5,Module_6
+,Fault Output 23,,,%IX418.6,Module_6
+,Fault Output 24,,,%IX418.7,Module_6
+,Fault Output Ch. 25-32,,,%IB419,Module_6
+,Fault Output 25,,,%IX419.0,Module_6
+,Fault Output 26,,,%IX419.1,Module_6
+,Fault Output 27,,,%IX419.2,Module_6
+,Fault Output 28,,,%IX419.3,Module_6
+,Fault Output 29,,,%IX419.4,Module_6
+,Fault Output 30,,,%IX419.5,Module_6
+,Fault Output 31,,,%IX419.6,Module_6
+,Fault Output 32,,,%IX419.7,Module_6

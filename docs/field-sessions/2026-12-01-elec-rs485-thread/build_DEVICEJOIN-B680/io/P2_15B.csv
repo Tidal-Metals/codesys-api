@@ -1,0 +1,529 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Channels,,,%QD27,Module_1
+Application.POU1.call_statemachine.PS_4105SP_OUTPUT_DWORD,Ch1,,,%QD27,Module_1
+,Ch2,,,%QD28,Module_1
+,Ch3,,,%QD29,Module_1
+,Ch4,,,%QD30,Module_1
+,Status,,,%IB178,Module_1
+,,,Undefined Byte 0,%IB178,Module_1
+,@1,,Undefined Byte 1,%IB179,Module_1
+,@2,,Undefined Byte 2,%IB180,Module_1
+,Module Status,,,%IB181,Module_1
+,Module Failed,,,%IX181.0,Module_1
+,Missing 24V,,,%IX181.1,Module_1
+,Channels,,,%ID46,Module_2
+Application.GVL.M2_AI[1],Ch1,,,%ID46,Module_2
+Application.GVL.M2_AI[2],Ch2,,,%ID47,Module_2
+Application.GVL.M2_AI[3],Ch3,,,%ID48,Module_2
+Application.GVL.M2_AI[4],Ch4,,,%ID49,Module_2
+Application.GVL.M2_AI[5],Ch5,,,%ID50,Module_2
+Application.GVL.M2_AI[6],Ch6,,,%ID51,Module_2
+Application.GVL.M2_AI[7],Ch7,,,%ID52,Module_2
+Application.GVL.M2_AI[8],Ch8,,,%ID53,Module_2
+Application.GVL.M2_AI[9],Ch9,,,%ID54,Module_2
+Application.GVL.M2_AI[10],Ch10,,,%ID55,Module_2
+Application.GVL.M2_AI[11],Ch11,,,%ID56,Module_2
+Application.GVL.M2_AI[12],Ch12,,,%ID57,Module_2
+Application.GVL.M2_AI[13],Ch13,,,%ID58,Module_2
+Application.GVL.M2_AI[14],Ch14,,,%ID59,Module_2
+Application.GVL.M2_AI[15],Ch15,,,%ID60,Module_2
+Application.GVL.M2_AI[16],Ch16,,,%ID61,Module_2
+,Status,,,%IB248,Module_2
+,,,Undefined Byte 0,%IB248,Module_2
+,@1,,Undefined Byte 1,%IB249,Module_2
+,@2,,Undefined Byte 2,%IB250,Module_2
+,Module Status,,,%IB251,Module_2
+,Module Failed,,,%IX251.0,Module_2
+,Missing 24V,,,%IX251.1,Module_2
+,@3,,Undefined Byte 4,%IB252,Module_2
+,@4,,Undefined Byte 5,%IB253,Module_2
+,Under Range Errors Ch. 9-16,,,%IB254,Module_2
+,Under Range Error Ch9,,,%IX254.0,Module_2
+,Under Range Error Ch10,,,%IX254.1,Module_2
+,Under Range Error Ch11,,,%IX254.2,Module_2
+,Under Range Error Ch12,,,%IX254.3,Module_2
+,Under Range Error Ch13,,,%IX254.4,Module_2
+,Under Range Error Ch14,,,%IX254.5,Module_2
+,Under Range Error Ch15,,,%IX254.6,Module_2
+,Under Range Error Ch16,,,%IX254.7,Module_2
+,Under Range Errors Ch. 1-8,,,%IB255,Module_2
+,Under Range Error Ch1,,,%IX255.0,Module_2
+,Under Range Error Ch2,,,%IX255.1,Module_2
+,Under Range Error Ch3,,,%IX255.2,Module_2
+,Under Range Error Ch4,,,%IX255.3,Module_2
+,Under Range Error Ch5,,,%IX255.4,Module_2
+,Under Range Error Ch6,,,%IX255.5,Module_2
+,Under Range Error Ch7,,,%IX255.6,Module_2
+,Under Range Error Ch8,,,%IX255.7,Module_2
+,@5,,Undefined Byte 8,%IB256,Module_2
+,@6,,Undefined Byte 9,%IB257,Module_2
+,Over Range Errors Ch. 9-16,,,%IB258,Module_2
+,Over Range Error Ch9,,,%IX258.0,Module_2
+,Over Range Error Ch10,,,%IX258.1,Module_2
+,Over Range Error Ch11,,,%IX258.2,Module_2
+,Over Range Error Ch12,,,%IX258.3,Module_2
+,Over Range Error Ch13,,,%IX258.4,Module_2
+,Over Range Error Ch14,,,%IX258.5,Module_2
+,Over Range Error Ch15,,,%IX258.6,Module_2
+,Over Range Error Ch16,,,%IX258.7,Module_2
+,Over Range Errors Ch. 1-8,,,%IB259,Module_2
+,Over Range Error Ch1,,,%IX259.0,Module_2
+,Over Range Error Ch2,,,%IX259.1,Module_2
+,Over Range Error Ch3,,,%IX259.2,Module_2
+,Over Range Error Ch4,,,%IX259.3,Module_2
+,Over Range Error Ch5,,,%IX259.4,Module_2
+,Over Range Error Ch6,,,%IX259.5,Module_2
+,Over Range Error Ch7,,,%IX259.6,Module_2
+,Over Range Error Ch8,,,%IX259.7,Module_2
+,Channels,,,%ID65,Module_3
+Application.GVL.M3_AI[1],Ch1,,,%ID65,Module_3
+Application.GVL.M3_AI[2],Ch2,,,%ID66,Module_3
+Application.GVL.M3_AI[3],Ch3,,,%ID67,Module_3
+Application.GVL.M3_AI[4],Ch4,,,%ID68,Module_3
+Application.GVL.M3_AI[5],Ch5,,,%ID69,Module_3
+Application.GVL.M3_AI[6],Ch6,,,%ID70,Module_3
+Application.GVL.M3_AI[7],Ch7,,,%ID71,Module_3
+Application.GVL.M3_AI[8],Ch8,,,%ID72,Module_3
+Application.GVL.M3_AI[9],Ch9,,,%ID73,Module_3
+Application.GVL.M3_AI[10],Ch10,,,%ID74,Module_3
+Application.GVL.M3_AI[11],Ch11,,,%ID75,Module_3
+Application.GVL.M3_AI[12],Ch12,,,%ID76,Module_3
+Application.GVL.M3_AI[13],Ch13,,,%ID77,Module_3
+Application.GVL.M3_AI[14],Ch14,,,%ID78,Module_3
+Application.GVL.M3_AI[15],Ch15,,,%ID79,Module_3
+Application.GVL.M3_AI[16],Ch16,,,%ID80,Module_3
+,Status,,,%IB324,Module_3
+,,,Undefined Byte 0,%IB324,Module_3
+,@1,,Undefined Byte 1,%IB325,Module_3
+,@2,,Undefined Byte 2,%IB326,Module_3
+,Module Status,,,%IB327,Module_3
+,Module Failed,,,%IX327.0,Module_3
+,Missing 24V,,,%IX327.1,Module_3
+,@3,,Undefined Byte 4,%IB328,Module_3
+,@4,,Undefined Byte 5,%IB329,Module_3
+,Under Range Errors Ch. 9-16,,,%IB330,Module_3
+,Under Range Error Ch9,,,%IX330.0,Module_3
+,Under Range Error Ch10,,,%IX330.1,Module_3
+,Under Range Error Ch11,,,%IX330.2,Module_3
+,Under Range Error Ch12,,,%IX330.3,Module_3
+,Under Range Error Ch13,,,%IX330.4,Module_3
+,Under Range Error Ch14,,,%IX330.5,Module_3
+,Under Range Error Ch15,,,%IX330.6,Module_3
+,Under Range Error Ch16,,,%IX330.7,Module_3
+,Under Range Errors Ch. 1-8,,,%IB331,Module_3
+,Under Range Error Ch1,,,%IX331.0,Module_3
+,Under Range Error Ch2,,,%IX331.1,Module_3
+,Under Range Error Ch3,,,%IX331.2,Module_3
+,Under Range Error Ch4,,,%IX331.3,Module_3
+,Under Range Error Ch5,,,%IX331.4,Module_3
+,Under Range Error Ch6,,,%IX331.5,Module_3
+,Under Range Error Ch7,,,%IX331.6,Module_3
+,Under Range Error Ch8,,,%IX331.7,Module_3
+,@5,,Undefined Byte 8,%IB332,Module_3
+,@6,,Undefined Byte 9,%IB333,Module_3
+,Over Range Errors Ch. 9-16,,,%IB334,Module_3
+,Over Range Error Ch9,,,%IX334.0,Module_3
+,Over Range Error Ch10,,,%IX334.1,Module_3
+,Over Range Error Ch11,,,%IX334.2,Module_3
+,Over Range Error Ch12,,,%IX334.3,Module_3
+,Over Range Error Ch13,,,%IX334.4,Module_3
+,Over Range Error Ch14,,,%IX334.5,Module_3
+,Over Range Error Ch15,,,%IX334.6,Module_3
+,Over Range Error Ch16,,,%IX334.7,Module_3
+,Over Range Errors Ch. 1-8,,,%IB335,Module_3
+,Over Range Error Ch1,,,%IX335.0,Module_3
+,Over Range Error Ch2,,,%IX335.1,Module_3
+,Over Range Error Ch3,,,%IX335.2,Module_3
+,Over Range Error Ch4,,,%IX335.3,Module_3
+,Over Range Error Ch5,,,%IX335.4,Module_3
+,Over Range Error Ch6,,,%IX335.5,Module_3
+,Over Range Error Ch7,,,%IX335.6,Module_3
+,Over Range Error Ch8,,,%IX335.7,Module_3
+,Channels,,,%ID84,Module_4
+Application.GVL.M4_AI[1],Ch1,,,%ID84,Module_4
+Application.GVL.M4_AI[2],Ch2,,,%ID85,Module_4
+Application.GVL.M4_AI[3],Ch3,,,%ID86,Module_4
+Application.GVL.M4_AI[4],Ch4,,,%ID87,Module_4
+Application.GVL.M4_AI[5],Ch5,,,%ID88,Module_4
+Application.GVL.M4_AI[6],Ch6,,,%ID89,Module_4
+Application.GVL.M4_AI[7],Ch7,,,%ID90,Module_4
+Application.GVL.M4_AI[8],Ch8,,,%ID91,Module_4
+Application.GVL.M4_AI[9],Ch9,,,%ID92,Module_4
+Application.GVL.M4_AI[10],Ch10,,,%ID93,Module_4
+Application.GVL.M4_AI[11],Ch11,,,%ID94,Module_4
+Application.GVL.M4_AI[12],Ch12,,,%ID95,Module_4
+Application.GVL.M4_AI[13],Ch13,,,%ID96,Module_4
+Application.GVL.M4_AI[14],Ch14,,,%ID97,Module_4
+Application.GVL.M4_AI[15],Ch15,,,%ID98,Module_4
+Application.GVL.M4_AI[16],Ch16,,,%ID99,Module_4
+,Status,,,%IB400,Module_4
+,,,Undefined Byte 0,%IB400,Module_4
+,@1,,Undefined Byte 1,%IB401,Module_4
+,@2,,Undefined Byte 2,%IB402,Module_4
+,Module Status,,,%IB403,Module_4
+,Module Failed,,,%IX403.0,Module_4
+,Missing 24V,,,%IX403.1,Module_4
+,@3,,Undefined Byte 4,%IB404,Module_4
+,@4,,Undefined Byte 5,%IB405,Module_4
+,Under Range Errors Ch. 9-16,,,%IB406,Module_4
+,Under Range Error Ch9,,,%IX406.0,Module_4
+,Under Range Error Ch10,,,%IX406.1,Module_4
+,Under Range Error Ch11,,,%IX406.2,Module_4
+,Under Range Error Ch12,,,%IX406.3,Module_4
+,Under Range Error Ch13,,,%IX406.4,Module_4
+,Under Range Error Ch14,,,%IX406.5,Module_4
+,Under Range Error Ch15,,,%IX406.6,Module_4
+,Under Range Error Ch16,,,%IX406.7,Module_4
+,Under Range Errors Ch. 1-8,,,%IB407,Module_4
+,Under Range Error Ch1,,,%IX407.0,Module_4
+,Under Range Error Ch2,,,%IX407.1,Module_4
+,Under Range Error Ch3,,,%IX407.2,Module_4
+,Under Range Error Ch4,,,%IX407.3,Module_4
+,Under Range Error Ch5,,,%IX407.4,Module_4
+,Under Range Error Ch6,,,%IX407.5,Module_4
+,Under Range Error Ch7,,,%IX407.6,Module_4
+,Under Range Error Ch8,,,%IX407.7,Module_4
+,@5,,Undefined Byte 8,%IB408,Module_4
+,@6,,Undefined Byte 9,%IB409,Module_4
+,Over Range Errors Ch. 9-16,,,%IB410,Module_4
+,Over Range Error Ch9,,,%IX410.0,Module_4
+,Over Range Error Ch10,,,%IX410.1,Module_4
+,Over Range Error Ch11,,,%IX410.2,Module_4
+,Over Range Error Ch12,,,%IX410.3,Module_4
+,Over Range Error Ch13,,,%IX410.4,Module_4
+,Over Range Error Ch14,,,%IX410.5,Module_4
+,Over Range Error Ch15,,,%IX410.6,Module_4
+,Over Range Error Ch16,,,%IX410.7,Module_4
+,Over Range Errors Ch. 1-8,,,%IB411,Module_4
+,Over Range Error Ch1,,,%IX411.0,Module_4
+,Over Range Error Ch2,,,%IX411.1,Module_4
+,Over Range Error Ch3,,,%IX411.2,Module_4
+,Over Range Error Ch4,,,%IX411.3,Module_4
+,Over Range Error Ch5,,,%IX411.4,Module_4
+,Over Range Error Ch6,,,%IX411.5,Module_4
+,Over Range Error Ch7,,,%IX411.6,Module_4
+,Over Range Error Ch8,,,%IX411.7,Module_4
+,Channels,,,%IB412,Module_5
+,Ch 1-8,,,%IB412,Module_5
+Application.POU1.call_statemachine.LS_4401_S,Ch1,,,%IX412.0,Module_5
+Application.POU1.call_statemachine.LS_4402_S,Ch2,,,%IX412.1,Module_5
+Application.POU1.call_statemachine.LS_4403_S,Ch3,,,%IX412.2,Module_5
+Application.POU1.call_statemachine.LS_4404_S,Ch4,,,%IX412.3,Module_5
+Application.POU1.call_statemachine.LS_4601_S,Ch5,,,%IX412.4,Module_5
+Application.POU1.call_statemachine.LS_4602_S,Ch6,,,%IX412.5,Module_5
+Application.POU1.call_statemachine.LS_4806_S,Ch7,,,%IX412.6,Module_5
+Application.POU1.call_statemachine.LS_4604_S,Ch8,,,%IX412.7,Module_5
+,Ch 9-16,,,%IB413,Module_5
+Application.POU1.call_statemachine.LS_4804_S,Ch9,,,%IX413.0,Module_5
+Application.POU1.call_statemachine.LS_4805_S,Ch10,,,%IX413.1,Module_5
+Application.POU1.call_statemachine.LS_4603_S,Ch11,,,%IX413.2,Module_5
+Application.POU1.call_statemachine.LS_4501_S,Ch12,,,%IX413.3,Module_5
+Application.POU1.call_statemachine.LS_4504_S,Ch13,,,%IX413.4,Module_5
+Application.POU1.call_statemachine.LS_4505_S,Ch14,,,%IX413.5,Module_5
+Application.POU1.call_statemachine.LS_4507_S,Ch15,,,%IX413.6,Module_5
+Application.POU1.call_statemachine.LS_4508_S,Ch16,,,%IX413.7,Module_5
+,Ch 17-24,,,%IB414,Module_5
+Application.POU1.call_statemachine.LS_4510_S,Ch17,,,%IX414.0,Module_5
+Application.POU1.call_statemachine.LS_4511_S,Ch18,,,%IX414.1,Module_5
+,Ch19,,,%IX414.2,Module_5
+Application.POU1.call_statemachine.SC_4700RL_S,Ch20,,,%IX414.3,Module_5
+,Ch21,,,%IX414.4,Module_5
+Application.POU1.call_statemachine.DS_4712_V,Ch22,,,%IX414.5,Module_5
+Application.POU1.call_statemachine.DS_4711_V,Ch23,,,%IX414.6,Module_5
+Application.POU1.call_statemachine.DS_4713_V,Ch24,,,%IX414.7,Module_5
+,Ch 25-32,,,%IB415,Module_5
+Application.POU1.call_statemachine.LSS_E_STOP_INPUT,Ch25,,,%IX415.0,Module_5
+,Ch26,,,%IX415.1,Module_5
+Application.POU1.call_statemachine.H_E_STOP_INPUT,Ch27,,,%IX415.2,Module_5
+,Ch28,,,%IX415.3,Module_5
+,Ch29,,,%IX415.4,Module_5
+,Ch30,,,%IX415.5,Module_5
+,Ch31,,,%IX415.6,Module_5
+,Ch32,,,%IX415.7,Module_5
+,Channels,,,%QB124,Module_6
+,Ch 1-8,,,%QB124,Module_6
+Application.POU1.call_statemachine.MV_4540_OUTPUT,Ch1,,,%QX124.0,Module_6
+Application.POU1.call_statemachine.MV_4539_OUTPUT,Ch2,,,%QX124.1,Module_6
+Application.POU1.call_statemachine.MV_4538_OUTPUT,Ch3,,,%QX124.2,Module_6
+Application.POU1.call_statemachine.MV_4536_OUTPUT,Ch4,,,%QX124.3,Module_6
+Application.POU1.call_statemachine.MV_4535_OUTPUT,Ch5,,,%QX124.4,Module_6
+Application.POU1.call_statemachine.MV_4527_OUTPUT,Ch6,,,%QX124.5,Module_6
+Application.POU1.call_statemachine.MV_4526_OUTPUT,Ch7,,,%QX124.6,Module_6
+Application.POU1.call_statemachine.MV_4525_OUTPUT,Ch8,,,%QX124.7,Module_6
+,Ch 9-16,,,%QB125,Module_6
+Application.POU1.call_statemachine.MV_4524_OUTPUT,Ch9,,,%QX125.0,Module_6
+Application.POU1.call_statemachine.MV_4516_OUTPUT,Ch10,,,%QX125.1,Module_6
+Application.POU1.call_statemachine.MV_4515_OUTPUT,Ch11,,,%QX125.2,Module_6
+Application.POU1.call_statemachine.MV_4514_OUTPUT,Ch12,,,%QX125.3,Module_6
+Application.POU1.call_statemachine.MV_4513_OUTPUT,Ch13,,,%QX125.4,Module_6
+Application.POU1.call_statemachine.MV_4505_OUTPUT,Ch14,,,%QX125.5,Module_6
+Application.POU1.call_statemachine.MV_4504_OUTPUT,Ch15,,,%QX125.6,Module_6
+Application.POU1.call_statemachine.MV_4401_OUTPUT,Ch16,,,%QX125.7,Module_6
+,Ch 17-24,,,%QB126,Module_6
+Application.POU1.call_statemachine.MV_4404_OUTPUT,Ch17,,,%QX126.0,Module_6
+Application.POU1.call_statemachine.MV_4407_OUTPUT,Ch18,,,%QX126.1,Module_6
+Application.POU1.call_statemachine.MV_4605_OUTPUT,Ch19,,,%QX126.2,Module_6
+Application.POU1.call_statemachine.MV_4701_OUTPUT,Ch20,,,%QX126.3,Module_6
+Application.POU1.call_statemachine.MV_4702_OUTPUT,Ch21,,,%QX126.4,Module_6
+Application.POU1.call_statemachine.MV_4703_OUTPUT,Ch22,,,%QX126.5,Module_6
+Application.POU1.call_statemachine.SV_4331_OUTPUT,Ch23,,,%QX126.6,Module_6
+Application.POU1.call_statemachine.SV_4353_OUTPUT,Ch24,,,%QX126.7,Module_6
+,Ch 25-32,,,%QB127,Module_6
+Application.POU1.call_statemachine.GL_4705_OUTPUT,Ch25,,,%QX127.0,Module_6
+Application.POU1.call_statemachine.YL_4705_OUTPUT,Ch26,,,%QX127.1,Module_6
+Application.POU1.call_statemachine.RL_4705_OUTPUT,Ch27,,,%QX127.2,Module_6
+Application.POU1.call_statemachine.H_4705_OUTPUT,Ch28,,,%QX127.3,Module_6
+Application.POU1.call_statemachine.PS_4105_OUTPUT,Ch29,,,%QX127.4,Module_6
+Application.POU1.call_statemachine.PS_4105M_OUTPUT,Ch30,,,%QX127.5,Module_6
+Application.POU1.call_statemachine.WATCHDOG_PULSE,Ch31,,,%QX127.6,Module_6
+,Ch32,,,%QX127.7,Module_6
+,Status,,,%IB416,Module_6
+,Fault Output Ch. 1-8,,,%IB416,Module_6
+,Fault Output 1,,,%IX416.0,Module_6
+,Fault Output 2,,,%IX416.1,Module_6
+,Fault Output 3,,,%IX416.2,Module_6
+,Fault Output 4,,,%IX416.3,Module_6
+,Fault Output 5,,,%IX416.4,Module_6
+,Fault Output 6,,,%IX416.5,Module_6
+,Fault Output 7,,,%IX416.6,Module_6
+,Fault Output 8,,,%IX416.7,Module_6
+,Fault Output Ch. 9-16,,,%IB417,Module_6
+,Fault Output 9,,,%IX417.0,Module_6
+,Fault Output 10,,,%IX417.1,Module_6
+,Fault Output 11,,,%IX417.2,Module_6
+,Fault Output 12,,,%IX417.3,Module_6
+,Fault Output 13,,,%IX417.4,Module_6
+,Fault Output 14,,,%IX417.5,Module_6
+,Fault Output 15,,,%IX417.6,Module_6
+,Fault Output 16,,,%IX417.7,Module_6
+,Fault Output Ch. 17-24,,,%IB418,Module_6
+,Fault Output 17,,,%IX418.0,Module_6
+,Fault Output 18,,,%IX418.1,Module_6
+,Fault Output 19,,,%IX418.2,Module_6
+,Fault Output 20,,,%IX418.3,Module_6
+,Fault Output 21,,,%IX418.4,Module_6
+,Fault Output 22,,,%IX418.5,Module_6
+,Fault Output 23,,,%IX418.6,Module_6
+,Fault Output 24,,,%IX418.7,Module_6
+,Fault Output Ch. 25-32,,,%IB419,Module_6
+,Fault Output 25,,,%IX419.0,Module_6
+,Fault Output 26,,,%IX419.1,Module_6
+,Fault Output 27,,,%IX419.2,Module_6
+,Fault Output 28,,,%IX419.3,Module_6
+,Fault Output 29,,,%IX419.4,Module_6
+,Fault Output 30,,,%IX419.5,Module_6
+,Fault Output 31,,,%IX419.6,Module_6
+,Fault Output 32,,,%IX419.7,Module_6
+,Channels,,,%QB128,Module_7
+Application.POU1.call_statemachine.SV_4220_OUTPUT,Ch1,,,%QX128.0,Module_7
+Application.POU1.call_statemachine.SV_4021_OUTPUT,Ch2,,,%QX128.1,Module_7
+Application.POU1.call_statemachine.SV_4020_OUTPUT,Ch3,,,%QX128.2,Module_7
+Application.POU1.call_statemachine.SV_4120_OUTPUT,Ch4,,,%QX128.3,Module_7
+Application.POU1.call_statemachine.SV_4222_OUTPUT,Ch5,,,%QX128.4,Module_7
+Application.POU1.call_statemachine.SV_4025_OUTPUT,Ch6,,,%QX128.5,Module_7
+Application.POU1.call_statemachine.SV_4122_OUTPUT,Ch7,,,%QX128.6,Module_7
+Application.POU1.call_statemachine.SV_4022_OUTPUT,Ch8,,,%QX128.7,Module_7
+,Channels,,,%QB129,Module_8
+Application.POU1.call_statemachine.SV_4810_OUTPUT,Ch1,,,%QX129.0,Module_8
+Application.POU1.call_statemachine.SV_4550_OUTPUT,Ch2,,,%QX129.1,Module_8
+Application.POU1.call_statemachine.SV_4801_OUTPUT,Ch3,,,%QX129.2,Module_8
+Application.POU1.call_statemachine.SV_4808_OUTPUT,Ch4,,,%QX129.3,Module_8
+Application.POU1.call_statemachine.SV_4121_OUTPUT,Ch5,,,%QX129.4,Module_8
+Application.POU1.call_statemachine.SV_4024_OUTPUT,Ch6,,,%QX129.5,Module_8
+Application.POU1.call_statemachine.SV_4221_OUTPUT,Ch7,,,%QX129.6,Module_8
+Application.POU1.call_statemachine.SV_4023_OUTPUT,Ch8,,,%QX129.7,Module_8
+,Channels,,,%QB130,Module_9
+,Ch 1-8,,,%QB130,Module_9
+Application.POU1.call_statemachine.MV_4804_OUTPUT,Ch1,,,%QX130.0,Module_9
+Application.POU1.call_statemachine.MV_4805_OUTPUT,Ch2,,,%QX130.1,Module_9
+Application.POU1.call_statemachine.MV_4806_OUTPUT,Ch3,,,%QX130.2,Module_9
+Application.POU1.call_statemachine.MPV_4002_OUTPUT,Ch4,,,%QX130.3,Module_9
+,Ch5,,,%QX130.4,Module_9
+Application.POU1.call_statemachine.MPV_4102_OUTPUT,Ch6,,,%QX130.5,Module_9
+,Ch7,,,%QX130.6,Module_9
+,Ch8,,,%QX130.7,Module_9
+,Ch 9-16,,,%QB131,Module_9
+Application.POU1.call_statemachine.SV_4308_OUTPUT,Ch9,,,%QX131.0,Module_9
+Application.POU1.call_statemachine.SV_4316_OUTPUT,Ch10,,,%QX131.1,Module_9
+Application.POU1.call_statemachine.SV_4317_OUTPUT,Ch11,,,%QX131.2,Module_9
+Application.POU1.call_statemachine.SV_4319_OUTPUT,Ch12,,,%QX131.3,Module_9
+,Ch13,,,%QX131.4,Module_9
+Application.POU1.call_statemachine.SV_4340_OUTPUT,Ch14,,,%QX131.5,Module_9
+Application.POU1.call_statemachine.SV_4342_OUTPUT,Ch15,,,%QX131.6,Module_9
+Application.POU1.call_statemachine.SV_4343_OUTPUT,Ch16,,,%QX131.7,Module_9
+,Channels,,,%QB132,Module_10
+,Ch 1-8,,,%QB132,Module_10
+,Ch1,,,%QX132.0,Module_10
+,Ch2,,,%QX132.1,Module_10
+,Ch3,,,%QX132.2,Module_10
+,Ch4,,,%QX132.3,Module_10
+,Ch5,,,%QX132.4,Module_10
+,Ch6,,,%QX132.5,Module_10
+,Ch7,,,%QX132.6,Module_10
+,Ch8,,,%QX132.7,Module_10
+,Ch 9-16,,,%QB133,Module_10
+,Ch9,,,%QX133.0,Module_10
+,Ch10,,,%QX133.1,Module_10
+,Ch11,,,%QX133.2,Module_10
+,Ch12,,,%QX133.3,Module_10
+,Ch13,,,%QX133.4,Module_10
+,Ch14,,,%QX133.5,Module_10
+,Ch15,,,%QX133.6,Module_10
+,Ch16,,,%QX133.7,Module_10
+,Channels,,,%ID105,Module_11
+Application.GVL.M11_TC[1],Ch1,,,%ID105,Module_11
+Application.GVL.M11_TC[2],Ch2,,,%ID106,Module_11
+Application.GVL.M11_TC[3],Ch3,,,%ID107,Module_11
+Application.GVL.M11_TC[4],Ch4,,,%ID108,Module_11
+Application.GVL.M11_TC[5],Ch5,,,%ID109,Module_11
+Application.GVL.M11_TC[6],Ch6,,,%ID110,Module_11
+Application.GVL.M11_TC[7],Ch7,,,%ID111,Module_11
+Application.GVL.M11_TC[8],Ch8,,,%ID112,Module_11
+,Status,,,%IB452,Module_11
+,,,Undefined Byte 0,%IB452,Module_11
+,@1,,Undefined Byte 1,%IB453,Module_11
+,@2,,Undefined Byte 2,%IB454,Module_11
+,Module Status,,,%IB455,Module_11
+,Module Failed,,,%IX455.0,Module_11
+,@3,,Undefined Bit 1,%IX455.1,Module_11
+,Module Not Ready,,,%IX455.2,Module_11
+,@4,,Undefined Byte 4,%IB456,Module_11
+,Burnout Errors,,,%IB457,Module_11
+,Burnout Error Ch1,,,%IX457.0,Module_11
+,Burnout Error Ch2,,,%IX457.1,Module_11
+,Burnout Error Ch3,,,%IX457.2,Module_11
+,Burnout Error Ch4,,,%IX457.3,Module_11
+,Burnout Error Ch5,,,%IX457.4,Module_11
+,Burnout Error Ch6,,,%IX457.5,Module_11
+,Burnout Error Ch7,,,%IX457.6,Module_11
+,Burnout Error Ch8,,,%IX457.7,Module_11
+,@5,,Undefined Byte 6,%IB458,Module_11
+,Under Range Errors,,,%IB459,Module_11
+,Under Range Error Ch1,,,%IX459.0,Module_11
+,Under Range Error Ch2,,,%IX459.1,Module_11
+,Under Range Error Ch3,,,%IX459.2,Module_11
+,Under Range Error Ch4,,,%IX459.3,Module_11
+,Under Range Error Ch5,,,%IX459.4,Module_11
+,Under Range Error Ch6,,,%IX459.5,Module_11
+,Under Range Error Ch7,,,%IX459.6,Module_11
+,Under Range Error Ch8,,,%IX459.7,Module_11
+,@6,,Undefined Byte 8,%IB460,Module_11
+,@7,,Undefined Byte 9,%IB461,Module_11
+,@8,,Undefined Byte 10,%IB462,Module_11
+,Over Range Errors,,,%IB463,Module_11
+,Over Range Error Ch1,,,%IX463.0,Module_11
+,Over Range Error Ch2,,,%IX463.1,Module_11
+,Over Range Error Ch3,,,%IX463.2,Module_11
+,Over Range Error Ch4,,,%IX463.3,Module_11
+,Over Range Error Ch5,,,%IX463.4,Module_11
+,Over Range Error Ch6,,,%IX463.5,Module_11
+,Over Range Error Ch7,,,%IX463.6,Module_11
+,Over Range Error Ch8,,,%IX463.7,Module_11
+,Channels,,,%ID116,Module_12
+Application.GVL.M12_TC[1],Ch1,,,%ID116,Module_12
+Application.GVL.M12_TC[2],Ch2,,,%ID117,Module_12
+Application.GVL.M12_TC[3],Ch3,,,%ID118,Module_12
+Application.GVL.M12_TC[4],Ch4,,,%ID119,Module_12
+Application.GVL.M12_TC[5],Ch5,,,%ID120,Module_12
+Application.GVL.M12_TC[6],Ch6,,,%ID121,Module_12
+Application.GVL.M12_TC[7],Ch7,,,%ID122,Module_12
+Application.GVL.M12_TC[8],Ch8,,,%ID123,Module_12
+,Status,,,%IB496,Module_12
+,,,Undefined Byte 0,%IB496,Module_12
+,@1,,Undefined Byte 1,%IB497,Module_12
+,@2,,Undefined Byte 2,%IB498,Module_12
+,Module Status,,,%IB499,Module_12
+,Module Failed,,,%IX499.0,Module_12
+,@3,,Undefined Bit 1,%IX499.1,Module_12
+,Module Not Ready,,,%IX499.2,Module_12
+,@4,,Undefined Byte 4,%IB500,Module_12
+,Burnout Errors,,,%IB501,Module_12
+,Burnout Error Ch1,,,%IX501.0,Module_12
+,Burnout Error Ch2,,,%IX501.1,Module_12
+,Burnout Error Ch3,,,%IX501.2,Module_12
+,Burnout Error Ch4,,,%IX501.3,Module_12
+,Burnout Error Ch5,,,%IX501.4,Module_12
+,Burnout Error Ch6,,,%IX501.5,Module_12
+,Burnout Error Ch7,,,%IX501.6,Module_12
+,Burnout Error Ch8,,,%IX501.7,Module_12
+,@5,,Undefined Byte 6,%IB502,Module_12
+,Under Range Errors,,,%IB503,Module_12
+,Under Range Error Ch1,,,%IX503.0,Module_12
+,Under Range Error Ch2,,,%IX503.1,Module_12
+,Under Range Error Ch3,,,%IX503.2,Module_12
+,Under Range Error Ch4,,,%IX503.3,Module_12
+,Under Range Error Ch5,,,%IX503.4,Module_12
+,Under Range Error Ch6,,,%IX503.5,Module_12
+,Under Range Error Ch7,,,%IX503.6,Module_12
+,Under Range Error Ch8,,,%IX503.7,Module_12
+,@6,,Undefined Byte 8,%IB504,Module_12
+,@7,,Undefined Byte 9,%IB505,Module_12
+,@8,,Undefined Byte 10,%IB506,Module_12
+,Over Range Errors,,,%IB507,Module_12
+,Over Range Error Ch1,,,%IX507.0,Module_12
+,Over Range Error Ch2,,,%IX507.1,Module_12
+,Over Range Error Ch3,,,%IX507.2,Module_12
+,Over Range Error Ch4,,,%IX507.3,Module_12
+,Over Range Error Ch5,,,%IX507.4,Module_12
+,Over Range Error Ch6,,,%IX507.5,Module_12
+,Over Range Error Ch7,,,%IX507.6,Module_12
+,Over Range Error Ch8,,,%IX507.7,Module_12
+,Channels,,,%QB134,Module_13
+,Ch 1-8,,,%QB134,Module_13
+,Ch1,,,%QX134.0,Module_13
+,Ch2,,,%QX134.1,Module_13
+Application.POU1.call_statemachine.MV_4412_OUTPUT,Ch3,,,%QX134.2,Module_13
+Application.POU1.call_statemachine.MV_4609_OUTPUT,Ch4,,,%QX134.3,Module_13
+Application.POU1.call_statemachine.SV_4034_OUTPUT,Ch5,,,%QX134.4,Module_13
+Application.POU1.call_statemachine.SV_4131_OUTPUT,Ch6,,,%QX134.5,Module_13
+Application.POU1.call_statemachine.SV_4027_OUTPUT,Ch7,,,%QX134.6,Module_13
+Application.POU1.call_statemachine.SV_4030_OUTPUT,Ch8,,,%QX134.7,Module_13
+,Ch 9-16,,,%QB135,Module_13
+Application.POU1.call_statemachine.SV_4124_OUTPUT,Ch9,,,%QX135.0,Module_13
+Application.POU1.call_statemachine.SV_4127_OUTPUT,Ch10,,,%QX135.1,Module_13
+,Ch11,,,%QX135.2,Module_13
+,Ch12,,,%QX135.3,Module_13
+,Ch13,,,%QX135.4,Module_13
+,Ch14,,,%QX135.5,Module_13
+,Ch15,,,%QX135.6,Module_13
+,Ch16,,,%QX135.7,Module_13
+,Channels,,,%QB136,Module_14
+,Ch 1-8,,,%QB136,Module_14
+,Ch1,,,%QX136.0,Module_14
+,Ch2,,,%QX136.1,Module_14
+Application.POU1.call_statemachine.MCP_CONTACTOR,Ch3,,,%QX136.2,Module_14
+Application.POU1.call_statemachine.P_4509_OUTPUT,Ch4,,,%QX136.3,Module_14
+,Ch5,,,%QX136.4,Module_14
+Application.POU1.call_statemachine.HEX_4500_OUTPUT,Ch6,,,%QX136.5,Module_14
+Application.POU1.call_statemachine.BL_4701_OUTPUT,Ch7,,,%QX136.6,Module_14
+,Ch8,,,%QX136.7,Module_14
+,Ch 9-16,,,%QB137,Module_14
+Application.POU1.call_statemachine.SV_4355_OUTPUT,Ch9,,,%QX137.0,Module_14
+Application.POU1.call_statemachine.SV_4356_OUTPUT,Ch10,,,%QX137.1,Module_14
+,Ch11,,,%QX137.2,Module_14
+,Ch12,,,%QX137.3,Module_14
+,Ch13,,,%QX137.4,Module_14
+,Ch14,,,%QX137.5,Module_14
+,Ch15,,,%QX137.6,Module_14
+,Ch16,,,%QX137.7,Module_14
+,Channels,,,%QB138,Module_15
+,Ch 1-8,,,%QB138,Module_15
+Application.POU1.call_statemachine.SV_4502_OUTPUT,Ch1,,,%QX138.0,Module_15
+Application.POU1.call_statemachine.SV_4508_OUTPUT,Ch2,,,%QX138.1,Module_15
+Application.POU1.call_statemachine.SV_4509_OUTPUT,Ch3,,,%QX138.2,Module_15
+Application.POU1.call_statemachine.SV_4519_OUTPUT,Ch4,,,%QX138.3,Module_15
+Application.POU1.call_statemachine.SV_4520_OUTPUT,Ch5,,,%QX138.4,Module_15
+Application.POU1.call_statemachine.SV_4530_OUTPUT,Ch6,,,%QX138.5,Module_15
+Application.POU1.call_statemachine.SV_4531_OUTPUT,Ch7,,,%QX138.6,Module_15
+,Ch8,,,%QX138.7,Module_15
+,Ch 9-16,,,%QB139,Module_15
+,Ch9,,,%QX139.0,Module_15
+,Ch10,,,%QX139.1,Module_15
+,Ch11,,,%QX139.2,Module_15
+,Ch12,,,%QX139.3,Module_15
+,Ch13,,,%QX139.4,Module_15
+,Ch14,,,%QX139.5,Module_15
+,Ch15,,,%QX139.6,Module_15
+,Ch16,,,%QX139.7,Module_15

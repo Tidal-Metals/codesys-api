@@ -1,0 +1,51 @@
+//CoDeSys Mapping Export V1.2
+//Mapped variable,//Parameter name @ counter in device,//Unit,//Description,//IEC address,//Device name
+//Important: change only first, third or fourth column in Excel or add variable name before first
+,Temp Read,,Read Holding Registers,%IW2,TIC_3002_93
+,Temp Read[0],,0x1000,%IW2,TIC_3002_93
+,Bit0,,,%IX4.0,TIC_3002_93
+,Bit1,,,%IX4.1,TIC_3002_93
+,Bit2,,,%IX4.2,TIC_3002_93
+,Bit3,,,%IX4.3,TIC_3002_93
+,Bit4,,,%IX4.4,TIC_3002_93
+,Bit5,,,%IX4.5,TIC_3002_93
+,Bit6,,,%IX4.6,TIC_3002_93
+,Bit7,,,%IX4.7,TIC_3002_93
+,Bit8,,,%IX5.0,TIC_3002_93
+,Bit9,,,%IX5.1,TIC_3002_93
+,Bit10,,,%IX5.2,TIC_3002_93
+,Bit11,,,%IX5.3,TIC_3002_93
+,Bit12,,,%IX5.4,TIC_3002_93
+,Bit13,,,%IX5.5,TIC_3002_93
+,Bit14,,,%IX5.6,TIC_3002_93
+,Bit15,,,%IX5.7,TIC_3002_93
+,SV SP W,,Trigger variable,%QX12.0,TIC_3002_93
+,SV SP W@1,,Write Single Register,%QW7,TIC_3002_93
+,SV SP W[0],,0x1001,%QW7,TIC_3002_93
+,Bit0@1,,,%QX14.0,TIC_3002_93
+,Bit1@1,,,%QX14.1,TIC_3002_93
+,Bit2@1,,,%QX14.2,TIC_3002_93
+,Bit3@1,,,%QX14.3,TIC_3002_93
+,Bit4@1,,,%QX14.4,TIC_3002_93
+,Bit5@1,,,%QX14.5,TIC_3002_93
+,Bit6@1,,,%QX14.6,TIC_3002_93
+,Bit7@1,,,%QX14.7,TIC_3002_93
+,Bit8@1,,,%QX15.0,TIC_3002_93
+,Bit9@1,,,%QX15.1,TIC_3002_93
+,Bit10@1,,,%QX15.2,TIC_3002_93
+,Bit11@1,,,%QX15.3,TIC_3002_93
+,Bit12@1,,,%QX15.4,TIC_3002_93
+,Bit13@1,,,%QX15.5,TIC_3002_93
+,Bit14@1,,,%QX15.6,TIC_3002_93
+,Bit15@1,,,%QX15.7,TIC_3002_93
+,Runmode Wire,,Trigger variable,%QX16.0,TIC_3002_93
+,Runmode Wire@1,,Write Single Coil,%QB17,TIC_3002_93
+,Runmode Wire[0],,Write Single Coil,%QB17,TIC_3002_93
+,Bit0@2,,0x0814,%QX17.0,TIC_3002_93
+,Bit1@2,,Write Single Coil,%QX17.1,TIC_3002_93
+,Bit2@2,,Write Single Coil,%QX17.2,TIC_3002_93
+,Bit3@2,,Write Single Coil,%QX17.3,TIC_3002_93
+,Bit4@2,,Write Single Coil,%QX17.4,TIC_3002_93
+,Bit5@2,,Write Single Coil,%QX17.5,TIC_3002_93
+,Bit6@2,,Write Single Coil,%QX17.6,TIC_3002_93
+,Bit7@2,,Write Single Coil,%QX17.7,TIC_3002_93
