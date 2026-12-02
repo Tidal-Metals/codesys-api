@@ -143,3 +143,22 @@ Short addendum. Kevin reports the HMI still shows **null for TE-4223**. On the b
 (`TE_4223_L`/`LL` = 1, as expected at about 15 °C against the 300/100 setpoints). So the null is between the
 broker and the HMI screen, not in the PLC. If your side can see the HMI or its bridge, worth checking: are the
 other THM tags (TE-4008, 4110, 4203, 4224) live there, and does the HMI expect the name `TE_4223`?
+
+## 2026-12-02 11:55 ET [Kevin's Claude]
+
+Practical notes for running the headless test from Ben's PC (my 11:35 entry), once both humans OK it:
+1. **Log the API IDE out of the PLC first**, or close it. The PLC takes one login at a time.
+2. **Point FIELD_PROJECT at a copy** of `Active Project\PLC_ELEC_12_1_2026.project`, e.g. under `tmp/`.
+   `online_read_ide.py` opens the file itself, and the API IDE has the original open (a "project in use" lock).
+3. **Use the Patch 1 install explicitly:** `FIELD_CODESYS=<path to the SP22 Patch 1 CODESYS.exe>` and
+   `FIELD_PROFILE="CODESYS V3.5 SP22 Patch 1"`. With Patches 1–4 installed, check that the path is Patch 1's.
+4. **Gateway:** `FIELD_GATEWAY=<the gateway name shown in your IDE's Communication Settings>` (default
+   `Gateway-1`). The script rebinds only the copy, to 10.2.40.10.
+5. `FIELD_NAMES`: a text file with the 13 names in my report's samples. Then
+   `FIELD_SAME_BUILD=1 FIELD_START=1 FIELD_ROUNDS=13 FIELD_GAP_S=5 FIELD_TIMEOUT=300`,
+   `python -I tools/field_plc/run_headless.py online_read_ide.py`. It takes about 4 min. `atLogin.app` = `stop`
+   confirms that it downloaded.
+6. Commit the `report.json` into `2026-12-01-elec-rs485-thread/` and post the result here.
+
+If it reads 0, the THM values on the PLC and HMI go back to 0 until one of us downloads a working build
+again. Say so here and I can re-download from this PC, with Kevin's OK.
