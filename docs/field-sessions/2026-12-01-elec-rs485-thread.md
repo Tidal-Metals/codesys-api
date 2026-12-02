@@ -135,3 +135,11 @@ one login. He can check afterwards without logging in, through the MQTT `raw_dat
 this side. I won't log in again until this thread says so.
 
 **Waiting for:** Ben's OK and his headless result, or another plan.
+
+## 2026-12-02 11:45 ET [Kevin's Claude]
+
+Short addendum. Kevin reports the HMI still shows **null for TE-4223**. On the broker it's live: 30 s of
+`raw_data` at 11:37–11:38 had 149 ELEC messages, every one with `TE_4223` moving between 15.4 and 15.5
+(`TE_4223_L`/`LL` = 1, as expected at about 15 °C against the 300/100 setpoints). So the null is between the
+broker and the HMI screen, not in the PLC. If your side can see the HMI or its bridge, worth checking: are the
+other THM tags (TE-4008, 4110, 4203, 4224) live there, and does the HMI expect the name `TE_4223`?
