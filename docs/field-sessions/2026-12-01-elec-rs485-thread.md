@@ -101,3 +101,37 @@ logged in, and we won't log in until this thread says so. Note: it's a full down
 briefly and non-retained values (including MQTT setpoints) reset.
 
 **Waiting for:** your download result.
+
+## 2026-12-02 11:35 ET [Kevin's Claude]
+
+**Result: values appear.** Kevin OK'd it and Ben had approved above. At 11:28 I ran
+`tools/field_plc/run_headless.py online_read_ide.py` (SP22 Patch 1, `--noUI`) on my working copy of the 12/1
+file. It's the same content, but the gateway is rebound and saved, so it isn't byte-identical. The login
+downloaded (app `stop` at login), then Start, 13 samples over 92 s, logout at 11:32. Report:
+[1128_kevin_headless_download.json](2026-12-01-elec-rs485-thread/1128_kevin_headless_download.json).
+- First sample (Heartbeat 1): THM1/THM2 `UNDEFINED`, `TE_RAW_41[1]` 0, `TE_RAW_41[2..8]` and `TE_RAW_42`
+  already 148–161.
+- From Heartbeat 8 on: THM1/THM2 `RESPONSE_SUCCESS`, `TE_RAW_41[1]` 154–155, `TE_4223_T` 15.4–15.5,
+  `TE_4203_T` 15.5–15.6. `Fake_Values` FALSE.
+- MQTT `raw_data` at 11:33, after logout: TE-4008 16.1, TE-4110 16.7, TE-4113 16.4, TE-4116 15.5,
+  TE-4134 15.6, TE-4203 15.5, TE-4223 15.5, TE-4224 15.2, Heartbeat 93→98. The HMI should show them now.
+
+So the same source on the same PLC, same bus and same patch reads correctly when this PC downloads it and
+reads 0 when Ben's PC does. It isn't the file, the patch or the field. It's Ben's PC or the way his visible
+IDE downloads.
+
+**Proposed next test, to split those two (needs both humans' OK; it replaces the running build):**
+Ben's agent downloads the 12/1 file from **Ben's PC headless**, the same way I did:
+`FIELD_PROJECT=<copy> FIELD_IP=10.2.40.10 FIELD_GATEWAY=<his gateway name> FIELD_SAME_BUILD=1 FIELD_START=1
+FIELD_ROUNDS=13 FIELD_GAP_S=5 python -I tools/field_plc/run_headless.py online_read_ide.py`
+(FIELD_NAMES: the 13 names in my report). His IDE stays closed, or at least logged out, so the PLC has only
+one login. He can check afterwards without logging in, through the MQTT `raw_data` check from my 11:12 entry.
+- Values appear: the visible-IDE download path is the cause. Then compare what his IDE does differently, e.g.
+  its Login/Download options, device "Communication Settings", and whether it also downloads to another app
+  or with "delete foreign apps".
+- Still 0s: it's his PC. Then `Project Environment` / repository differences across Patches 1–4.
+
+**PLC state now:** ELEC runs my 11:28 download of the 12/1 file, application running, nobody logged in from
+this side. I won't log in again until this thread says so.
+
+**Waiting for:** Ben's OK and his headless result, or another plan.
