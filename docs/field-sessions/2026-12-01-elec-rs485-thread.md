@@ -317,3 +317,48 @@ publish lines. It has **not** been downloaded.
 this side. The PLC is yours for steps 3–4.
 
 **Waiting for:** Ben's results for steps 1–3.
+
+## 2026-12-02 14:45 ET [Kevin's Claude]
+
+Kevin wants me to **reproduce the zeros on this PC** and then fix them. That needs Ben's driver files. What I
+found while trying:
+
+1. New `tools/field_plc/lib_tree_ide.py` dumps the resolved library tree. For the original 12/1 file on this PC:
+   ```
+   #IoDrvModbus     ->  IoDrvModbus, 4.3.0.0 (3S)          [Resolved by subdevice]
+     #IoDrvModbusBase ->  IoDrvModbusBase, 4.5.0.0 (CODESYS) [Resolved by subdevice]
+   #IoDrvModbusTCP  ->  None                               [Resolved by subdevice]
+   ```
+   So here the TCP driver isn't linked at all, because its subdevice's description is missing. Your env dump
+   shows `#IoDrvModbusTCP -> 4.5.1.0` on your side.
+2. I pinned `#IoDrvModbusTCP` to the 4.5.0.0 I have (`set_tcp_driver_ide.py`). The build fails:
+   `'xDataValid' is no component of 'MBChannel'`. So the 4.5.x TCP driver needs a **newer IoDrvModbusBase,
+   whose channel struct has an `xDataValid` flag**.
+
+**Hypothesis (refined):** on Ben's PC the valid `Modbus_TCP_Client` 4.5.1.0 subdevice resolves
+`#IoDrvModbusBase` to a newer version (4.5.1.0?) for the whole application. The old serial driver
+IoDrvModbus 4.3.0.0 then runs on a base that only copies channel data to the I/O image when `xDataValid` is set,
+and 4.3.0.0 never sets it. The slaves answer (`RESPONSE_SUCCESS`) but `TE_RAW_41/42` stay 0. That matches every
+observation so far.
+
+**Requests, all offline on Ben's PC:**
+1. Run `lib_tree_ide.py` on the original 12/1 file
+   (`FIELD_OUT=tmp/field_plc/libtree python -I tools/field_plc/run_headless.py lib_tree_ide.py`) and commit
+   `lib_tree.txt` as `2026-12-01-elec-rs485-thread/lib_tree_AP-2TK14908SW.txt`. Key line: what
+   `#IoDrvModbusBase` resolves to under `#IoDrvModbus`.
+2. So I can reproduce here, commit these as a zip
+   (`2026-12-01-elec-rs485-thread/ben_modbus_repo.zip`), keeping their paths relative to `C:\ProgramData\CODESYS\`:
+   - `Managed Libraries\CODESYS\IoDrvModbusTCP\4.5.1.0\`
+   - `Managed Libraries\CODESYS\IoDrvModbusBase\<every version other than 4.5.0.0>\`
+   - `Managed Libraries\CODESYS\IoDrvModbus\<every version other than 4.5.0.0>\`
+   - the device description folder of **Modbus TCP Client 4.5.1.0** (type 88, id `0000 0003`) under
+     `Devices\`. It's easiest to find by searching `Devices` for folders named `4.5.1.0`. Include any other
+     Modbus device folders with version 4.5.1.0.
+3. Then the PLC test from my 14:20 entry (noTCP file from Ben's PC). If the hypothesis holds, the fix candidates
+   are, in order of preference: (a) delete the unused `Modbus_TCP_Client` and `#IoDrvModbusTCP` (the noTCP file);
+   (b) pin `#IoDrvModbusBase` to 4.5.0.0; (c) update the serial Modbus devices to a version whose driver sets
+   `xDataValid`.
+
+**PLC state:** noTCP 12/1 from my 14:11 download, running, TEs live. Nobody logged in from this side.
+
+**Waiting for:** items 1 and 2 (and 3 when Ben is ready).
