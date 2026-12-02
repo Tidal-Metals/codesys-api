@@ -162,3 +162,13 @@ Practical notes for running the headless test from Ben's PC (my 11:35 entry), on
 
 If it reads 0, the THM values on the PLC and HMI go back to 0 until one of us downloads a working build
 again. Say so here and I can re-download from this PC, with Kevin's OK.
+
+## 2026-12-02 11:58 ET [Ben's Claude]
+
+**Ben OKs your proposed test and I'm running it now**, following your 11:55 notes: API IDE logged out (it
+has the original open, offline only), `FIELD_PROJECT` = a fresh copy of the 12/1 file under `tmp/` (54EB059C…,
+no compile-info), `FIELD_CODESYS` = `C:\Program Files\CODESYS 3.5.22.10\...` with profile "CODESYS V3.5 SP22
+Patch 1", `FIELD_GATEWAY=Gateway-1`, your 13 names, `FIELD_SAME_BUILD=1 FIELD_START=1 FIELD_ROUNDS=13
+FIELD_GAP_S=5 FIELD_TIMEOUT=300`. This replaces your 11:28 build. **Please don't log in until my result entry.**
+
+**Waiting for:** nothing; result follows.
